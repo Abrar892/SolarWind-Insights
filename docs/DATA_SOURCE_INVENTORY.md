@@ -1,0 +1,14 @@
+# Data Source Inventory — Pakistan Solar & Energy Cost Intelligence Platform
+
+**Last Updated:** 2026-12-02
+
+| ID | Source | Subject | URL / Endpoint | Retrieval Date | Coverage & Range | Format & Units | Records | License | Status |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **DS-01** | **NASA POWER** | Daily solar irradiance (`ALLSKY_SFC_SW_DWN`, `CLRSKY_SFC_SW_DWN`), temp, humidity, wind, precip | `https://power.larc.nasa.gov/api/temporal/daily/point` | 2026-12-02 | 7 cities (Lahore, Karachi, Islamabad, Faisalabad, Multan, Peshawar, Quetta); 2019–2024 | JSON; kWh/m²/day, °C, %, m/s, mm/day | 15,344 | Public Domain (NASA) | **Integrated** (`Fact_Solar_Radiation`, `Fact_Weather`) |
+| **DS-01b** | **NASA POWER (9 cities)** | Additional cities (Sialkot, Gujranwala, Sargodha, Hyderabad, Sukkur, Bahawalpur, Abbottabad, Gilgit, Muzaffarabad) | `https://power.larc.nasa.gov/api/temporal/daily/point` | 2026-12-02 | 9 cities; 2019–2024 | JSON | 0 | Public Domain (NASA) | **Blocked (SSL)** — MSYS2 Python SSL CA verification failed; retry with Windows Python/certifi |
+| **DS-02** | **World Bank Open Data** | Pakistan energy access, renewable %, power consumption, population, GDP/capita | `https://api.worldbank.org/v2/country/PAK/indicator/...` | 2026-12-02 | Pakistan (`PAK`); 2000–2024 (Annual) | JSON; %, kWh/capita, USD | 150 | CC BY 4.0 | **Validated** (`gold_pakistan_world_bank_annual.csv`) |
+| **DS-03** | **State Bank of Pakistan (via Repo B)** | Monthly electricity generation by source (Hydel, Coal, Gas, RLNG, Nuclear, Solar, Wind, Bagasse, Iran Import) | `research/repository_b/DATASET/dataset.csv` | 2026-12-02 | Pakistan; Jul 2012–Jun 2024 (Monthly) | CSV; GWh | 1,872 | GPL-3.0 (Repo B) / SBP Public | **Integrated** (`Fact_Energy_Generation`) |
+| **DS-04** | **EC JRC EDGAR (via Repo B)** | Historical fossil CO2 emissions totals for Pakistan | `research/repository_b/DATASET/EDGAR_CO2.xlsx` | 2026-12-02 | Pakistan (`PAK`); 1970–2023 (Annual) | XLSX → CSV; Mt CO2/yr | 54 | CC BY 4.0 (EC JRC) | **Integrated** (`Fact_Emissions`) |
+| **DS-05** | **Repo B SARIMA Forecast** | 15-year model-generated solar generation forecast | `research/repository_b/DATASET/forecast_15_years.csv` | 2026-12-02 | Pakistan; 2024–2039 (Monthly) | CSV; GWh (Forecast) | 180 | GPL-3.0 | **Accessed (Kept Separate)** — Not mixed with historicals |
+| **DS-06** | **NEPRA / DISCOs** | Official tariff schedules, fixed/variable charges, net-metering/prosumer rules | `https://nepra.org.pk/Legal.php` | — | Pakistan DISCOs | PDF / HTML | — | Public Regulatory | **Discovered / Pending** (4 provisional schedules in `Dim_Tariff`) |
+| **DS-07** | **PMD / IRENA / GEM / PBS / Market Quotes** | Ground weather, installed capacity, power plants, dated solar equipment prices | `pmd.gov.pk`, `irena.org`, `globalenergymonitor.org`, `pbs.gov.pk` | — | Pakistan | Various | — | Various | **Discovered / Pending** |

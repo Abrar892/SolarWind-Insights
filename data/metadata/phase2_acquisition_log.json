@@ -1,0 +1,124 @@
+{
+  "run_at": "2026-12-06T12:21:17.987692+00:00",
+  "source_a_esmap": {
+    "status": "accessed",
+    "total_resources": 26,
+    "downloaded": [
+      {
+        "url": "https://energydata.info/dataset/df745222-d876-49d8-8997-2158080b2326/resource/54d28c35-f944-452f-a3be-0d334cb013eb/download/solar-measurementspakistanbahawalpurwb-esmapqc.csv",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://energydata.info/dataset/df745222-d876-49d8-8997-2158080b2326/resource/3fb68e9d-071a-4e77-918b-01af74df0d9f/download/solar-measurementspakistanhyderabadwb-esmapqc.csv",
+        "error": "IncompleteRead(1851392 bytes read, 5659422 more expected)"
+      },
+      {
+        "url": "https://energydata.info/dataset/df745222-d876-49d8-8997-2158080b2326/resource/e86f63db-b24a-4467-9d7a-f1cca9e8e512/download/solar-measurementspakistanhyderabadwb-esmapheader.xlsx",
+        "file": "C:\\Users\\User\\Desktop\\DWIB\\pakistan-energy-intelligence\\data\\raw\\esmap_pakistan\\Solar-Measurements_Pakistan_Hyderabad_WB-ESMAP_Header.xls",
+        "bytes": 12886
+      }
+    ]
+  },
+  "source_b_wattey": {
+    "status": "accessed_page",
+    "links_found": 2,
+    "downloaded": [
+      {
+        "url": "https://alioahmed.com/data/wattey-production-observations-2026-08.csv",
+        "file": "C:\\Users\\User\\Desktop\\DWIB\\pakistan-energy-intelligence\\data\\raw\\wattey\\wattey-production-observations-2026-08.csv",
+        "bytes": 3924
+      },
+      {
+        "url": "https://alioahmed.com/data/spc-performance-observations-2026-08.csv",
+        "file": "C:\\Users\\User\\Desktop\\DWIB\\pakistan-energy-intelligence\\data\\raw\\wattey\\spc-performance-observations-2026-08.csv",
+        "bytes": 2205
+      }
+    ]
+  },
+  "source_c_wattlyst": {
+    "status": "accessed_page",
+    "links_found": 1,
+    "downloaded": [
+      {
+        "url": "https://wattlyst.com/data/pakistan-solar-price-tracker.csv",
+        "file": "C:\\Users\\User\\Desktop\\DWIB\\pakistan-energy-intelligence\\data\\raw\\wattlyst\\pakistan-solar-price-tracker.csv",
+        "bytes": 1281
+      }
+    ]
+  },
+  "source_d_energy_access": {
+    "status": "accessed",
+    "total_resources": 3,
+    "downloaded": [
+      {
+        "url": "https://datacatalogfiles.worldbank.org/ddh-published/0040445/DR0050424/householdsurveydatappaf.xlsx",
+        "file": "C:\\Users\\User\\Desktop\\DWIB\\pakistan-energy-intelligence\\data\\raw\\energy_access_survey\\HouseholdPanel_SurveyData_PPAF.xls",
+        "bytes": 7041564
+      },
+      {
+        "url": "https://datacatalogfiles.worldbank.org/ddh-published/0040445/DR0050422/pakistanenergyaccesshouseholdpanelsurveydata.csv",
+        "file": "C:\\Users\\User\\Desktop\\DWIB\\pakistan-energy-intelligence\\data\\raw\\energy_access_survey\\Pakistan_EnergyAccess_HouseholdPanel_SurveyData.csv",
+        "bytes": 3414616
+      },
+      {
+        "url": "https://datacatalogfiles.worldbank.org/ddh-published/0040445/DR0050423/codedefinition.xlsx",
+        "file": "C:\\Users\\User\\Desktop\\DWIB\\pakistan-energy-intelligence\\data\\raw\\energy_access_survey\\Code_Definition.xls",
+        "bytes": 12755
+      }
+    ]
+  },
+  "source_f_adaad": {
+    "status": "accessed_page",
+    "links_found": 12,
+    "downloaded": [
+      {
+        "url": "https://adaad.org/data/2026-11/solar_fig4_fig5_companies.csv",
+        "file": "C:\\Users\\User\\Desktop\\DWIB\\pakistan-energy-intelligence\\data\\raw\\adaad\\solar_fig4_fig5_companies.csv",
+        "bytes": 2062
+      },
+      {
+        "url": "https://adaad.org/data/2026-11/solar_fig2_sales_by_year.csv",
+        "file": "C:\\Users\\User\\Desktop\\DWIB\\pakistan-energy-intelligence\\data\\raw\\adaad\\solar_fig2_sales_by_year.csv",
+        "bytes": 560
+      },
+      {
+        "url": "https://adaad.org/data/2026-11/solar_fig2_sales_by_company_category.csv",
+        "file": "C:\\Users\\User\\Desktop\\DWIB\\pakistan-energy-intelligence\\data\\raw\\adaad\\solar_fig2_sales_by_company_category.csv",
+        "bytes": 5183
+      },
+      {
+        "url": "https://adaad.org/data/2026-11/solar_fig3_generator_invoices.csv",
+        "file": "C:\\Users\\User\\Desktop\\DWIB\\pakistan-energy-intelligence\\data\\raw\\adaad\\solar_fig3_generator_invoices.csv",
+        "bytes": 555
+      },
+      {
+        "url": "https://adaad.org/data/2026-11/solar_fig8_fig9_tehsils.csv",
+        "file": "C:\\Users\\User\\Desktop\\DWIB\\pakistan-energy-intelligence\\data\\raw\\adaad\\solar_fig8_fig9_tehsils.csv",
+        "bytes": 116251
+      }
+    ]
+  },
+  "source_g_darbar_disco": {
+    "status": "accessed_page",
+    "links_found": 1,
+    "downloaded": [
+      {
+        "url": "https://darbar.adaad.org/data/warehouse/nepra_disco_annual.parquet",
+        "file": "C:\\Users\\User\\Desktop\\DWIB\\pakistan-energy-intelligence\\data\\raw\\adaad_disco\\nepra_disco_annual.parquet",
+        "bytes": 168943
+      }
+    ]
+  },
+  "source_h_nepra_per": {
+    "status": "downloaded",
+    "url": "https://nepra.org.pk/M%26E/PER/Distribution/2026/PER%202024-25%20Distribution%20Companies.pdf",
+    "file": "C:\\Users\\User\\Desktop\\DWIB\\pakistan-energy-intelligence\\data\\raw\\nepra\\PER_2024_25_Distribution_Companies.pdf",
+    "bytes": 1563742
+  },
+  "source_i_psa_q3": {
+    "status": "downloaded",
+    "url": "https://www.pakistansolarassociation.org/wp-content/uploads/2026/10/PSA-Solar-PV-Import-Report-Q3-2026.pdf",
+    "file": "C:\\Users\\User\\Desktop\\DWIB\\pakistan-energy-intelligence\\data\\raw\\pakistan_trade\\PSA_Solar_PV_Import_Report_Q3_2026.pdf",
+    "bytes": 592803
+  }
+}
