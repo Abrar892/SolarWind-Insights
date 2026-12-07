@@ -1,0 +1,22 @@
+category,metric,value,unit,notes
+scale,sites monitored,94,count,SPC monitors these; it did not install them all (GoodWe's 20 sites onboarded 2026-08-25)
+scale,inverters,118,count,inverter devices monitored
+scale,cloud platforms unified,7,count,seven inverter clouds; six manufacturers (Solarman is a white-label platform)
+scale,capacity recorded,4561,kW,approx 4.6 MW recorded; a floor - some sites are under-recorded
+scale,generation tracked,1931,MWh,1.93 GWh cumulative metered daily generation since go-live
+scale,days live,207,days,since 2026-01-30
+scale,readings held,2686978,count,approx 2.7 million; 30-day rolling retention window
+strings,total DC string inputs on hardware,1091,count,sum of per-inverter maximum DC string/MPPT inputs
+strings,strings monitored,906,count,distinct strings reporting live in the 30-day window (14-day: 860)
+strings,strings scored on the settled day,582,count,2026-08-24; excludes GoodWe just onboarded
+performance,best string performance,119,percent,95th percentile; peer-relative (100% = matches neighbours) - NOT a performance ratio
+performance,median string performance,100,percent,the typical string performs as expected vs its peers
+performance,weakest string performance,0,percent,5th percentile - the dead/faulted strings the platform flags
+performance,strings scored per day,582,count,settled day 2026-08-24
+faults,performance verification (warning),50,count,strings measurably behind peers but still producing (IEC 62446-1 vocabulary)
+faults,module and string power (critical),86,count,strings severely behind peers
+faults,continuity/polarity and communication,not available,,event/connectivity states - not settled-day scored; point-in-time read on request
+availability,daylight-gated availability,84.6,percent,average string daylight availability on the settled day 2026-08-24
+data quality,false criticals suppressed,not available,,log-derived at ingest; refused before storage, so not a stored count
+data quality,failed-sensor out-of-range readings,not available,,the write-gate rejects impossible readings (e.g. approx 998 A) before storage
+data quality,replayed readings refused,not available,,refused at ingest and logged; not a stored database count

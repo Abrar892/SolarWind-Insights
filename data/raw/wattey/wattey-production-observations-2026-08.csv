@@ -1,0 +1,52 @@
+category,metric,value,unit,notes
+scale,meters deployed,43,count,registered in production
+scale,organisations,19,count,with meters assigned
+scale,energy measured net,1918068,kWh,1.92 GWh; import minus export for solar/net meters; verified pull cutoff 2026-08-25T19:00Z
+scale,energy measured gross,2149730,kWh,2.15 GWh throughput; counts exported solar as if consumed; reference only
+scale,grid import,2023583,kWh,
+scale,solar / grid export,107406,kWh,
+scale,generator energy,1892,kWh,2 dedicated generator meters
+scale,days of continuous data,284,days,2025-11-15 to 2026-08-25; verified continuous
+scale,raw telemetry rows,2296322,count,all stored telemetry
+scale,readings stored,767859,count,
+scale,readings per day,9733,count,portfolio average over the last 30 days
+scale,highest instantaneous load,635.76,kW,corroborated portfolio peak; three-phase balanced (205/226/205 kW); 21649 samples. Previously published 711 kW and 904.4 kW were sensor artefacts and are retired
+scale,busiest single portfolio day,31234.90,kWh,2026-07-30
+scale,largest single site to date,460827,kWh,lifetime; anonymised
+peak-hour exposure,lowest site,8.9,percent,share of grid import inside the tariff peak window (90 days)
+peak-hour exposure,portfolio average unweighted,18.7,percent,mean across 20 sites
+peak-hour exposure,portfolio average energy-weighted,20.1,percent,
+peak-hour exposure,highest site,32.5,percent,
+peak-hour exposure,spread,3.7,x,nearly fourfold variation between sites
+overnight,highest overnight vs own average,182.3,percent,midnight-6AM average hourly draw vs the site's own all-hours average
+overnight,one site draw in the 3 AM hour,228.76,kWh,90-day average draw in the 3 AM hour; anonymised
+solar offset,weakest system,2.7,percent,export as a share of gross grid import over 90 days; systems under 1% excluded
+solar offset,best system,232.2,percent,a genuine net exporter - sends back 2.3x what it draws; confirmed by wiring audit
+solar offset,largest exporter by volume,45699.02,kWh,in 90 days; anonymised
+solar offset,systems excluded under 1 percent,4,count,of 17 net meters; not functioning as solar
+load factor,median site,48.6,percent,average load vs the site's own 95th-percentile peak (31 sites)
+load factor,most efficient,77.7,percent,
+load factor,least efficient,8.8,percent,
+weekend,highest,128.2,percent,weekend consumption as a share of weekday; this site draws more at the weekend
+weekend,lowest,16.1,percent,
+demand spike,one site typical draw,61.82,kW,typical draw over the preceding 12 hours; anonymised
+demand spike,peak event,96.53,kW,1.56x that site's typical draw; the alert fires on the ratio not a threshold
+data honesty,energy aged out of raw retention,213180,kWh,11 percent of lifetime; survives in the hourly aggregate; raw kept 90 days
+enrichment,peak window share,20.1,percent,portfolio-aggregate share of grid import in the tariff peak window
+enrichment,off-peak window share,79.9,percent,
+enrichment,sites below 0.90 power factor,15,count,of 29 sites with enough loaded samples
+enrichment,energy by class - standard grid,1168666,kWh,net; lifetime
+enrichment,energy by class - solar / net-metered,747510,kWh,net; lifetime
+enrichment,energy by class - dedicated generator,1892,kWh,net; lifetime
+enrichment,source mix grid/solar/generator,not available,,meters do not measure solar generation directly; not computable
+enrichment,sector distribution,not available,,the platform stores no sector field
+monthly energy,2025-11,5480,kWh,net PKT month; partial (platform started 15 Nov)
+monthly energy,2025-12,48905,kWh,net
+monthly energy,2026-01,607851,kWh,net; three large industrial meters were live then
+monthly energy,2026-02,55341,kWh,net
+monthly energy,2026-03,114683,kWh,net
+monthly energy,2026-04,123314,kWh,net
+monthly energy,2026-05,128597,kWh,net
+monthly energy,2026-06,110113,kWh,net
+monthly energy,2026-07,268716,kWh,net
+monthly energy,2026-08,455069,kWh,net; partial month (1-25 Aug)
