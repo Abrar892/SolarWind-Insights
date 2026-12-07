@@ -1,0 +1,19 @@
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Secrets & environment files
+.env
+*.pem
+*.key
+
+# Temporary backups & OS files
+*.bak
+.DS_Store
+Thumbs.db
+
+# Reference clone with Windows-invalid filename (reproduce/README:md); documented in docs/
+research/repository_a/
