@@ -1,0 +1,1201 @@
+lead_id,customer_id,lead_source,salesperson_id,city,created_date,status,est_capacity_kw
+LEAD-0001,CUST-0308,Google Search,EMP-012,Quetta,2025-10-15,Converted,10
+LEAD-0002,CUST-0125,Google Search,EMP-013,Multan,2024-05-22,Quoted,10
+LEAD-0003,CUST-0568,B2B Outreach,EMP-006,Hyderabad,2025-04-23,Converted,30
+LEAD-0004,CUST-0089,Facebook/Instagram Ads,EMP-005,Islamabad,2025-02-11,Lost,50
+LEAD-0005,CUST-0421,Walk-in,EMP-014,Sialkot,2025-08-11,Quoted,5
+LEAD-0006,CUST-0076,Walk-in,EMP-008,Islamabad,2025-06-13,New,15
+LEAD-0007,CUST-0565,B2B Outreach,EMP-003,Islamabad,2024-05-12,New,20
+LEAD-0008,CUST-0057,Facebook/Instagram Ads,EMP-009,Quetta,2024-06-05,New,15
+LEAD-0009,CUST-0231,Referral,EMP-009,Islamabad,2024-10-17,Converted,5
+LEAD-0010,CUST-0565,Referral,EMP-003,Faisalabad,2025-10-02,Converted,15
+LEAD-0011,CUST-0515,Google Search,EMP-010,Bahawalpur,2025-08-17,Quoted,10
+LEAD-0012,CUST-0346,B2B Outreach,EMP-001,Islamabad,2024-01-30,Lost,5
+LEAD-0013,CUST-0591,Referral,EMP-011,Lahore,2024-08-03,New,30
+LEAD-0014,CUST-0032,Walk-in,EMP-015,Peshawar,2025-10-04,Lost,30
+LEAD-0015,CUST-0310,Walk-in,EMP-004,Faisalabad,2025-02-19,Lost,15
+LEAD-0016,CUST-0062,Google Search,EMP-008,Hyderabad,2025-03-01,Converted,20
+LEAD-0017,CUST-0148,Referral,EMP-014,Hyderabad,2024-11-22,Converted,50
+LEAD-0018,CUST-0134,Referral,EMP-009,Multan,2025-07-29,New,5
+LEAD-0019,CUST-0126,Referral,EMP-008,Multan,2024-09-10,Converted,10
+LEAD-0020,CUST-0394,B2B Outreach,EMP-007,Karachi,2024-09-11,Converted,10
+LEAD-0021,CUST-0321,Google Search,EMP-013,Multan,2024-06-12,New,20
+LEAD-0022,CUST-0316,Walk-in,EMP-001,Quetta,2024-04-02,Quoted,20
+LEAD-0023,CUST-0247,Google Search,EMP-010,Quetta,2024-12-27,Quoted,5
+LEAD-0024,CUST-0482,Referral,EMP-009,Lahore,2024-01-09,Converted,5
+LEAD-0025,CUST-0271,Referral,EMP-013,Peshawar,2025-02-16,Converted,15
+LEAD-0026,CUST-0584,B2B Outreach,EMP-004,Lahore,2025-01-06,Quoted,30
+LEAD-0027,CUST-0517,Walk-in,EMP-013,Faisalabad,2025-07-17,Converted,15
+LEAD-0028,CUST-0122,Google Search,EMP-002,Bahawalpur,2025-02-07,Lost,15
+LEAD-0029,CUST-0375,Google Search,EMP-004,Multan,2025-09-08,Quoted,30
+LEAD-0030,CUST-0047,Facebook/Instagram Ads,EMP-003,Peshawar,2024-12-07,Quoted,20
+LEAD-0031,CUST-0528,Google Search,EMP-006,Quetta,2025-09-19,Quoted,15
+LEAD-0032,CUST-0307,B2B Outreach,EMP-006,Islamabad,2025-06-03,Quoted,30
+LEAD-0033,CUST-0577,Referral,EMP-008,Quetta,2024-01-18,Quoted,15
+LEAD-0034,CUST-0427,B2B Outreach,EMP-005,Multan,2025-10-06,Lost,5
+LEAD-0035,CUST-0593,B2B Outreach,EMP-004,Bahawalpur,2024-02-22,Quoted,30
+LEAD-0036,CUST-0390,Google Search,EMP-014,Hyderabad,2024-09-05,Converted,5
+LEAD-0037,CUST-0113,Google Search,EMP-001,Bahawalpur,2025-03-27,New,15
+LEAD-0038,CUST-0209,Walk-in,EMP-009,Peshawar,2025-09-18,Converted,20
+LEAD-0039,CUST-0142,B2B Outreach,EMP-004,Sialkot,2025-07-28,Lost,15
+LEAD-0040,CUST-0386,Referral,EMP-003,Gujranwala,2025-04-15,Quoted,30
+LEAD-0041,CUST-0271,B2B Outreach,EMP-008,Multan,2024-07-15,Quoted,10
+LEAD-0042,CUST-0231,Referral,EMP-013,Faisalabad,2024-10-22,Quoted,50
+LEAD-0043,CUST-0501,Referral,EMP-008,Rawalpindi,2024-12-23,Lost,30
+LEAD-0044,CUST-0125,B2B Outreach,EMP-011,Sialkot,2025-07-10,Converted,20
+LEAD-0045,CUST-0150,Referral,EMP-001,Peshawar,2024-10-21,Lost,50
+LEAD-0046,CUST-0453,Referral,EMP-012,Karachi,2025-05-05,Quoted,10
+LEAD-0047,CUST-0278,B2B Outreach,EMP-012,Rawalpindi,2024-10-05,Lost,10
+LEAD-0048,CUST-0246,Google Search,EMP-001,Karachi,2025-06-27,Lost,10
+LEAD-0049,CUST-0103,Walk-in,EMP-006,Gujranwala,2025-04-28,Converted,5
+LEAD-0050,CUST-0006,B2B Outreach,EMP-015,Gujranwala,2024-06-10,Lost,20
+LEAD-0051,CUST-0488,Walk-in,EMP-011,Gujranwala,2024-07-23,New,15
+LEAD-0052,CUST-0061,Facebook/Instagram Ads,EMP-011,Multan,2025-08-10,Converted,10
+LEAD-0053,CUST-0039,Google Search,EMP-007,Quetta,2024-06-29,Lost,5
+LEAD-0054,CUST-0191,Referral,EMP-015,Peshawar,2024-02-08,Lost,5
+LEAD-0055,CUST-0110,Referral,EMP-005,Faisalabad,2025-04-10,Quoted,50
+LEAD-0056,CUST-0138,B2B Outreach,EMP-008,Quetta,2024-10-06,Quoted,10
+LEAD-0057,CUST-0470,Referral,EMP-012,Karachi,2024-07-09,Quoted,5
+LEAD-0058,CUST-0303,B2B Outreach,EMP-011,Sialkot,2024-07-16,Quoted,10
+LEAD-0059,CUST-0416,Walk-in,EMP-009,Bahawalpur,2024-12-01,New,5
+LEAD-0060,CUST-0190,Google Search,EMP-008,Peshawar,2024-11-27,Lost,10
+LEAD-0061,CUST-0242,Walk-in,EMP-013,Lahore,2024-09-30,Converted,15
+LEAD-0062,CUST-0587,Facebook/Instagram Ads,EMP-005,Faisalabad,2025-10-31,Lost,15
+LEAD-0063,CUST-0122,Walk-in,EMP-005,Sialkot,2024-06-12,Converted,20
+LEAD-0064,CUST-0319,Facebook/Instagram Ads,EMP-011,Gujranwala,2024-10-29,Quoted,15
+LEAD-0065,CUST-0137,Walk-in,EMP-003,Bahawalpur,2025-04-10,Converted,50
+LEAD-0066,CUST-0563,Walk-in,EMP-013,Bahawalpur,2025-07-04,Quoted,50
+LEAD-0067,CUST-0084,B2B Outreach,EMP-008,Rawalpindi,2025-06-24,Lost,50
+LEAD-0068,CUST-0578,Facebook/Instagram Ads,EMP-001,Multan,2025-07-14,Converted,30
+LEAD-0069,CUST-0154,Google Search,EMP-006,Rawalpindi,2025-06-16,Quoted,20
+LEAD-0070,CUST-0598,Walk-in,EMP-002,Karachi,2025-06-06,Lost,20
+LEAD-0071,CUST-0526,Walk-in,EMP-008,Lahore,2025-07-31,Quoted,5
+LEAD-0072,CUST-0316,Facebook/Instagram Ads,EMP-007,Quetta,2024-09-17,Quoted,5
+LEAD-0073,CUST-0075,Facebook/Instagram Ads,EMP-007,Sialkot,2024-12-18,Converted,50
+LEAD-0074,CUST-0062,Facebook/Instagram Ads,EMP-015,Karachi,2025-04-28,Quoted,5
+LEAD-0075,CUST-0139,Walk-in,EMP-006,Faisalabad,2025-01-26,Quoted,20
+LEAD-0076,CUST-0553,Google Search,EMP-011,Peshawar,2024-12-22,Quoted,5
+LEAD-0077,CUST-0403,B2B Outreach,EMP-003,Islamabad,2024-08-16,New,5
+LEAD-0078,CUST-0475,B2B Outreach,EMP-007,Lahore,2025-06-28,New,20
+LEAD-0079,CUST-0355,Google Search,EMP-005,Rawalpindi,2024-07-12,Converted,50
+LEAD-0080,CUST-0430,B2B Outreach,EMP-013,Karachi,2024-01-17,Converted,10
+LEAD-0081,CUST-0035,Walk-in,EMP-010,Rawalpindi,2024-02-19,Converted,10
+LEAD-0082,CUST-0450,Google Search,EMP-009,Sialkot,2024-08-10,Converted,5
+LEAD-0083,CUST-0297,Google Search,EMP-014,Islamabad,2025-08-12,Quoted,15
+LEAD-0084,CUST-0329,Google Search,EMP-005,Bahawalpur,2024-05-26,Lost,50
+LEAD-0085,CUST-0308,Referral,EMP-001,Quetta,2025-07-24,Converted,30
+LEAD-0086,CUST-0438,B2B Outreach,EMP-008,Sialkot,2024-02-18,New,15
+LEAD-0087,CUST-0538,Referral,EMP-012,Gujranwala,2025-03-02,Lost,20
+LEAD-0088,CUST-0189,B2B Outreach,EMP-008,Islamabad,2024-09-03,Converted,10
+LEAD-0089,CUST-0148,Walk-in,EMP-015,Faisalabad,2024-02-29,New,30
+LEAD-0090,CUST-0571,B2B Outreach,EMP-003,Peshawar,2025-02-01,New,10
+LEAD-0091,CUST-0081,Walk-in,EMP-014,Faisalabad,2025-01-14,Converted,5
+LEAD-0092,CUST-0196,Facebook/Instagram Ads,EMP-005,Quetta,2025-01-21,Lost,50
+LEAD-0093,CUST-0075,Google Search,EMP-013,Bahawalpur,2025-08-24,Lost,50
+LEAD-0094,CUST-0491,Google Search,EMP-014,Gujranwala,2024-12-06,Quoted,15
+LEAD-0095,CUST-0195,Facebook/Instagram Ads,EMP-012,Lahore,2025-05-05,Converted,10
+LEAD-0096,CUST-0210,Walk-in,EMP-015,Sialkot,2024-09-02,Lost,30
+LEAD-0097,CUST-0390,Walk-in,EMP-009,Multan,2025-10-26,Lost,15
+LEAD-0098,CUST-0526,Walk-in,EMP-008,Faisalabad,2024-04-10,Converted,50
+LEAD-0099,CUST-0328,Google Search,EMP-006,Hyderabad,2024-11-16,Lost,20
+LEAD-0100,CUST-0227,Google Search,EMP-001,Lahore,2024-09-24,Quoted,30
+LEAD-0101,CUST-0428,Referral,EMP-003,Bahawalpur,2024-07-19,Quoted,15
+LEAD-0102,CUST-0252,Walk-in,EMP-009,Rawalpindi,2025-11-01,Quoted,50
+LEAD-0103,CUST-0501,Walk-in,EMP-008,Multan,2024-06-21,Converted,50
+LEAD-0104,CUST-0560,Walk-in,EMP-003,Multan,2025-07-09,Converted,50
+LEAD-0105,CUST-0077,Facebook/Instagram Ads,EMP-013,Lahore,2024-01-07,Quoted,20
+LEAD-0106,CUST-0237,Facebook/Instagram Ads,EMP-012,Islamabad,2024-06-03,Lost,5
+LEAD-0107,CUST-0383,Facebook/Instagram Ads,EMP-010,Rawalpindi,2025-10-15,Quoted,50
+LEAD-0108,CUST-0500,Facebook/Instagram Ads,EMP-001,Bahawalpur,2025-06-28,New,30
+LEAD-0109,CUST-0543,Referral,EMP-009,Peshawar,2024-10-20,Converted,5
+LEAD-0110,CUST-0441,Google Search,EMP-002,Quetta,2024-04-08,Lost,30
+LEAD-0111,CUST-0540,Referral,EMP-014,Islamabad,2024-12-28,Converted,15
+LEAD-0112,CUST-0416,Walk-in,EMP-010,Peshawar,2024-09-06,Converted,50
+LEAD-0113,CUST-0083,Facebook/Instagram Ads,EMP-002,Rawalpindi,2025-02-19,Converted,20
+LEAD-0114,CUST-0058,Facebook/Instagram Ads,EMP-012,Peshawar,2024-06-24,Quoted,5
+LEAD-0115,CUST-0340,B2B Outreach,EMP-014,Hyderabad,2024-04-07,Lost,30
+LEAD-0116,CUST-0581,Walk-in,EMP-005,Lahore,2024-02-17,Converted,5
+LEAD-0117,CUST-0557,B2B Outreach,EMP-011,Gujranwala,2024-02-03,New,10
+LEAD-0118,CUST-0213,B2B Outreach,EMP-003,Multan,2025-02-11,Converted,5
+LEAD-0119,CUST-0247,B2B Outreach,EMP-014,Faisalabad,2025-02-02,Converted,50
+LEAD-0120,CUST-0144,Facebook/Instagram Ads,EMP-009,Quetta,2024-12-20,Quoted,5
+LEAD-0121,CUST-0078,Referral,EMP-010,Karachi,2025-09-20,Quoted,30
+LEAD-0122,CUST-0335,Facebook/Instagram Ads,EMP-011,Peshawar,2024-10-06,New,20
+LEAD-0123,CUST-0567,Walk-in,EMP-007,Hyderabad,2024-07-09,Converted,50
+LEAD-0124,CUST-0088,B2B Outreach,EMP-005,Bahawalpur,2024-09-09,Lost,50
+LEAD-0125,CUST-0158,Walk-in,EMP-012,Karachi,2025-10-11,Converted,10
+LEAD-0126,CUST-0370,Facebook/Instagram Ads,EMP-002,Sialkot,2024-01-06,Quoted,15
+LEAD-0127,CUST-0277,Facebook/Instagram Ads,EMP-003,Hyderabad,2024-03-30,Quoted,10
+LEAD-0128,CUST-0569,B2B Outreach,EMP-007,Peshawar,2024-04-15,Quoted,5
+LEAD-0129,CUST-0096,B2B Outreach,EMP-010,Karachi,2024-11-28,Quoted,20
+LEAD-0130,CUST-0398,Facebook/Instagram Ads,EMP-012,Lahore,2025-07-26,Converted,10
+LEAD-0131,CUST-0390,Google Search,EMP-003,Bahawalpur,2024-10-02,Quoted,15
+LEAD-0132,CUST-0065,Google Search,EMP-007,Faisalabad,2024-10-09,Quoted,20
+LEAD-0133,CUST-0079,Referral,EMP-005,Faisalabad,2024-09-09,Quoted,50
+LEAD-0134,CUST-0201,Walk-in,EMP-002,Gujranwala,2024-05-18,Quoted,15
+LEAD-0135,CUST-0341,B2B Outreach,EMP-007,Lahore,2024-12-03,New,20
+LEAD-0136,CUST-0140,Referral,EMP-006,Multan,2025-09-09,Quoted,50
+LEAD-0137,CUST-0182,Walk-in,EMP-006,Rawalpindi,2024-10-25,Quoted,50
+LEAD-0138,CUST-0590,Google Search,EMP-006,Sialkot,2025-01-20,Lost,15
+LEAD-0139,CUST-0578,Google Search,EMP-010,Peshawar,2025-07-12,Quoted,10
+LEAD-0140,CUST-0028,Walk-in,EMP-012,Gujranwala,2024-08-02,Lost,20
+LEAD-0141,CUST-0071,Walk-in,EMP-011,Faisalabad,2025-05-26,Lost,10
+LEAD-0142,CUST-0259,Google Search,EMP-012,Gujranwala,2025-03-09,Converted,20
+LEAD-0143,CUST-0491,B2B Outreach,EMP-007,Karachi,2025-07-01,Quoted,30
+LEAD-0144,CUST-0038,Referral,EMP-012,Sialkot,2025-07-03,Quoted,30
+LEAD-0145,CUST-0112,Google Search,EMP-011,Gujranwala,2025-11-11,New,15
+LEAD-0146,CUST-0046,B2B Outreach,EMP-011,Islamabad,2025-10-24,Lost,20
+LEAD-0147,CUST-0441,Facebook/Instagram Ads,EMP-001,Multan,2024-04-10,New,15
+LEAD-0148,CUST-0532,B2B Outreach,EMP-010,Rawalpindi,2025-08-12,Quoted,10
+LEAD-0149,CUST-0475,B2B Outreach,EMP-012,Hyderabad,2025-05-27,Quoted,10
+LEAD-0150,CUST-0495,Facebook/Instagram Ads,EMP-005,Multan,2025-03-01,New,5
+LEAD-0151,CUST-0146,Referral,EMP-005,Karachi,2024-12-17,Lost,20
+LEAD-0152,CUST-0357,Walk-in,EMP-002,Rawalpindi,2025-03-24,Quoted,50
+LEAD-0153,CUST-0069,Referral,EMP-001,Sialkot,2024-04-27,Quoted,5
+LEAD-0154,CUST-0169,Google Search,EMP-009,Multan,2024-06-27,Lost,30
+LEAD-0155,CUST-0437,Walk-in,EMP-004,Islamabad,2025-02-18,Quoted,50
+LEAD-0156,CUST-0443,Walk-in,EMP-001,Islamabad,2025-09-20,Converted,10
+LEAD-0157,CUST-0399,Facebook/Instagram Ads,EMP-012,Hyderabad,2024-08-07,Lost,10
+LEAD-0158,CUST-0065,B2B Outreach,EMP-002,Faisalabad,2025-07-03,Lost,10
+LEAD-0159,CUST-0469,Facebook/Instagram Ads,EMP-005,Multan,2025-05-16,Converted,30
+LEAD-0160,CUST-0398,B2B Outreach,EMP-007,Gujranwala,2025-08-24,Converted,5
+LEAD-0161,CUST-0469,B2B Outreach,EMP-003,Multan,2024-10-31,Quoted,30
+LEAD-0162,CUST-0138,Referral,EMP-002,Bahawalpur,2024-09-01,Converted,15
+LEAD-0163,CUST-0145,B2B Outreach,EMP-007,Karachi,2025-03-04,Converted,30
+LEAD-0164,CUST-0434,Google Search,EMP-008,Islamabad,2025-10-12,Quoted,30
+LEAD-0165,CUST-0178,B2B Outreach,EMP-003,Sialkot,2025-05-16,New,15
+LEAD-0166,CUST-0462,B2B Outreach,EMP-001,Islamabad,2025-01-02,Converted,5
+LEAD-0167,CUST-0394,B2B Outreach,EMP-009,Hyderabad,2025-10-30,Converted,20
+LEAD-0168,CUST-0426,Walk-in,EMP-008,Peshawar,2024-06-20,Lost,5
+LEAD-0169,CUST-0226,Referral,EMP-001,Bahawalpur,2024-10-08,Converted,10
+LEAD-0170,CUST-0469,B2B Outreach,EMP-012,Quetta,2025-05-22,Converted,30
+LEAD-0171,CUST-0117,Referral,EMP-013,Quetta,2025-07-10,Converted,15
+LEAD-0172,CUST-0043,Walk-in,EMP-009,Quetta,2024-08-11,Lost,20
+LEAD-0173,CUST-0254,Referral,EMP-014,Karachi,2024-02-03,Lost,20
+LEAD-0174,CUST-0090,Walk-in,EMP-014,Faisalabad,2024-04-30,Quoted,10
+LEAD-0175,CUST-0360,B2B Outreach,EMP-011,Rawalpindi,2025-03-14,Lost,10
+LEAD-0176,CUST-0212,Google Search,EMP-013,Bahawalpur,2024-03-01,Converted,30
+LEAD-0177,CUST-0552,Google Search,EMP-006,Multan,2024-10-26,Quoted,15
+LEAD-0178,CUST-0527,Facebook/Instagram Ads,EMP-003,Bahawalpur,2025-02-25,Converted,5
+LEAD-0179,CUST-0130,Google Search,EMP-004,Faisalabad,2024-05-29,New,50
+LEAD-0180,CUST-0403,Walk-in,EMP-003,Multan,2025-08-14,Lost,50
+LEAD-0181,CUST-0385,Walk-in,EMP-002,Faisalabad,2025-10-10,Lost,5
+LEAD-0182,CUST-0285,Referral,EMP-008,Peshawar,2025-05-14,Quoted,15
+LEAD-0183,CUST-0096,Walk-in,EMP-011,Bahawalpur,2025-11-11,Converted,50
+LEAD-0184,CUST-0548,Walk-in,EMP-004,Multan,2025-03-15,New,10
+LEAD-0185,CUST-0291,Referral,EMP-009,Hyderabad,2025-08-14,Converted,10
+LEAD-0186,CUST-0352,Facebook/Instagram Ads,EMP-001,Bahawalpur,2024-04-11,New,50
+LEAD-0187,CUST-0162,Walk-in,EMP-008,Hyderabad,2024-01-01,Converted,20
+LEAD-0188,CUST-0136,Referral,EMP-003,Rawalpindi,2024-10-07,New,5
+LEAD-0189,CUST-0085,Referral,EMP-011,Gujranwala,2025-10-26,Quoted,10
+LEAD-0190,CUST-0313,Google Search,EMP-007,Lahore,2025-11-02,Quoted,5
+LEAD-0191,CUST-0219,Walk-in,EMP-002,Sialkot,2024-05-15,Converted,30
+LEAD-0192,CUST-0456,Facebook/Instagram Ads,EMP-001,Rawalpindi,2024-12-17,Quoted,5
+LEAD-0193,CUST-0490,Facebook/Instagram Ads,EMP-004,Peshawar,2025-01-27,Lost,5
+LEAD-0194,CUST-0106,Referral,EMP-006,Sialkot,2024-11-02,Lost,10
+LEAD-0195,CUST-0137,Google Search,EMP-002,Peshawar,2025-06-27,Lost,30
+LEAD-0196,CUST-0169,Walk-in,EMP-006,Lahore,2024-08-06,Lost,50
+LEAD-0197,CUST-0422,B2B Outreach,EMP-011,Sialkot,2025-03-29,Converted,10
+LEAD-0198,CUST-0144,Facebook/Instagram Ads,EMP-010,Karachi,2025-01-28,New,15
+LEAD-0199,CUST-0144,Google Search,EMP-005,Peshawar,2025-10-22,Converted,5
+LEAD-0200,CUST-0292,Facebook/Instagram Ads,EMP-014,Rawalpindi,2025-11-05,Quoted,15
+LEAD-0201,CUST-0522,Google Search,EMP-012,Rawalpindi,2025-02-05,Quoted,15
+LEAD-0202,CUST-0246,Walk-in,EMP-007,Gujranwala,2024-04-25,Converted,10
+LEAD-0203,CUST-0073,B2B Outreach,EMP-015,Hyderabad,2024-01-13,Lost,15
+LEAD-0204,CUST-0583,Walk-in,EMP-006,Multan,2025-07-13,Converted,50
+LEAD-0205,CUST-0075,Facebook/Instagram Ads,EMP-010,Islamabad,2024-03-10,Lost,5
+LEAD-0206,CUST-0062,Walk-in,EMP-009,Faisalabad,2024-10-20,Converted,50
+LEAD-0207,CUST-0426,Walk-in,EMP-012,Sialkot,2025-02-15,Quoted,5
+LEAD-0208,CUST-0157,Referral,EMP-002,Gujranwala,2024-11-13,Quoted,5
+LEAD-0209,CUST-0160,B2B Outreach,EMP-006,Quetta,2025-02-04,New,30
+LEAD-0210,CUST-0068,Referral,EMP-012,Gujranwala,2025-03-23,Lost,50
+LEAD-0211,CUST-0089,Walk-in,EMP-002,Rawalpindi,2025-04-09,Converted,30
+LEAD-0212,CUST-0180,Facebook/Instagram Ads,EMP-001,Bahawalpur,2024-05-20,Converted,50
+LEAD-0213,CUST-0356,B2B Outreach,EMP-009,Lahore,2024-09-22,Converted,10
+LEAD-0214,CUST-0276,Facebook/Instagram Ads,EMP-013,Multan,2024-01-31,Converted,15
+LEAD-0215,CUST-0066,Referral,EMP-012,Peshawar,2025-08-13,Converted,50
+LEAD-0216,CUST-0524,Referral,EMP-001,Karachi,2025-05-26,Quoted,30
+LEAD-0217,CUST-0262,Facebook/Instagram Ads,EMP-015,Islamabad,2025-08-10,Quoted,50
+LEAD-0218,CUST-0522,Facebook/Instagram Ads,EMP-001,Sialkot,2024-01-13,Converted,10
+LEAD-0219,CUST-0393,Google Search,EMP-003,Lahore,2024-02-06,Quoted,30
+LEAD-0220,CUST-0430,Google Search,EMP-006,Sialkot,2024-09-11,Lost,20
+LEAD-0221,CUST-0080,B2B Outreach,EMP-006,Sialkot,2024-05-02,Converted,30
+LEAD-0222,CUST-0184,Google Search,EMP-013,Gujranwala,2025-06-12,New,5
+LEAD-0223,CUST-0477,Referral,EMP-013,Peshawar,2024-11-14,Converted,15
+LEAD-0224,CUST-0009,Referral,EMP-004,Karachi,2024-10-25,Quoted,30
+LEAD-0225,CUST-0249,Walk-in,EMP-006,Faisalabad,2025-08-28,Lost,20
+LEAD-0226,CUST-0560,Google Search,EMP-003,Rawalpindi,2024-01-07,Lost,20
+LEAD-0227,CUST-0355,Facebook/Instagram Ads,EMP-006,Lahore,2024-01-02,Converted,50
+LEAD-0228,CUST-0315,Facebook/Instagram Ads,EMP-004,Peshawar,2025-06-26,Lost,10
+LEAD-0229,CUST-0062,Google Search,EMP-012,Peshawar,2024-10-13,Quoted,5
+LEAD-0230,CUST-0533,Walk-in,EMP-012,Lahore,2025-01-16,New,20
+LEAD-0231,CUST-0098,B2B Outreach,EMP-003,Sialkot,2025-10-14,Converted,20
+LEAD-0232,CUST-0064,Walk-in,EMP-011,Karachi,2024-05-13,Lost,10
+LEAD-0233,CUST-0323,Walk-in,EMP-012,Faisalabad,2024-11-30,Converted,15
+LEAD-0234,CUST-0077,Google Search,EMP-003,Hyderabad,2025-08-21,Converted,5
+LEAD-0235,CUST-0461,Walk-in,EMP-006,Islamabad,2025-02-20,Converted,5
+LEAD-0236,CUST-0213,Walk-in,EMP-005,Quetta,2025-04-19,Quoted,15
+LEAD-0237,CUST-0312,B2B Outreach,EMP-001,Karachi,2024-08-08,Converted,15
+LEAD-0238,CUST-0255,Referral,EMP-007,Islamabad,2025-06-09,Converted,5
+LEAD-0239,CUST-0179,Facebook/Instagram Ads,EMP-007,Gujranwala,2025-04-08,Converted,30
+LEAD-0240,CUST-0097,Walk-in,EMP-002,Sialkot,2024-05-23,Quoted,5
+LEAD-0241,CUST-0228,Google Search,EMP-004,Lahore,2025-02-14,Converted,15
+LEAD-0242,CUST-0087,B2B Outreach,EMP-010,Gujranwala,2024-09-22,Lost,5
+LEAD-0243,CUST-0203,Walk-in,EMP-013,Lahore,2024-05-11,New,5
+LEAD-0244,CUST-0473,Facebook/Instagram Ads,EMP-003,Multan,2025-08-10,Converted,20
+LEAD-0245,CUST-0031,Walk-in,EMP-011,Sialkot,2025-03-12,Quoted,10
+LEAD-0246,CUST-0192,Referral,EMP-005,Multan,2025-04-01,Converted,10
+LEAD-0247,CUST-0252,Referral,EMP-008,Lahore,2025-02-25,Lost,30
+LEAD-0248,CUST-0287,Walk-in,EMP-003,Hyderabad,2025-03-05,Converted,10
+LEAD-0249,CUST-0539,Google Search,EMP-011,Gujranwala,2025-07-10,New,5
+LEAD-0250,CUST-0368,Walk-in,EMP-009,Peshawar,2025-05-11,Lost,15
+LEAD-0251,CUST-0398,Referral,EMP-003,Bahawalpur,2024-01-27,Quoted,15
+LEAD-0252,CUST-0288,Facebook/Instagram Ads,EMP-013,Bahawalpur,2025-04-28,Converted,30
+LEAD-0253,CUST-0239,Google Search,EMP-002,Multan,2024-09-10,Lost,50
+LEAD-0254,CUST-0058,Google Search,EMP-010,Rawalpindi,2025-02-01,Converted,15
+LEAD-0255,CUST-0326,Referral,EMP-015,Islamabad,2025-08-28,Converted,5
+LEAD-0256,CUST-0582,B2B Outreach,EMP-003,Sialkot,2025-07-30,Lost,10
+LEAD-0257,CUST-0180,Walk-in,EMP-001,Hyderabad,2024-04-02,Quoted,5
+LEAD-0258,CUST-0021,B2B Outreach,EMP-008,Rawalpindi,2024-01-01,Lost,15
+LEAD-0259,CUST-0134,Referral,EMP-012,Bahawalpur,2024-06-30,Converted,15
+LEAD-0260,CUST-0146,Facebook/Instagram Ads,EMP-014,Lahore,2025-06-22,Converted,15
+LEAD-0261,CUST-0406,B2B Outreach,EMP-002,Karachi,2024-12-10,Quoted,15
+LEAD-0262,CUST-0162,Walk-in,EMP-013,Multan,2025-10-16,Converted,20
+LEAD-0263,CUST-0576,B2B Outreach,EMP-013,Gujranwala,2024-12-31,Converted,10
+LEAD-0264,CUST-0180,Walk-in,EMP-005,Gujranwala,2024-10-28,Lost,10
+LEAD-0265,CUST-0587,Walk-in,EMP-014,Islamabad,2025-08-04,Lost,5
+LEAD-0266,CUST-0227,B2B Outreach,EMP-002,Islamabad,2025-05-23,Lost,10
+LEAD-0267,CUST-0244,Referral,EMP-006,Multan,2024-06-20,Lost,50
+LEAD-0268,CUST-0344,Walk-in,EMP-001,Karachi,2024-09-28,Lost,10
+LEAD-0269,CUST-0359,Referral,EMP-013,Rawalpindi,2024-04-20,Lost,50
+LEAD-0270,CUST-0449,Walk-in,EMP-003,Lahore,2025-02-27,Converted,20
+LEAD-0271,CUST-0385,Facebook/Instagram Ads,EMP-014,Peshawar,2025-05-05,Quoted,30
+LEAD-0272,CUST-0231,Google Search,EMP-008,Gujranwala,2024-03-16,Lost,5
+LEAD-0273,CUST-0268,Facebook/Instagram Ads,EMP-002,Faisalabad,2024-12-16,Converted,10
+LEAD-0274,CUST-0077,B2B Outreach,EMP-015,Peshawar,2024-04-05,Converted,15
+LEAD-0275,CUST-0495,Facebook/Instagram Ads,EMP-007,Bahawalpur,2025-10-31,New,10
+LEAD-0276,CUST-0161,Facebook/Instagram Ads,EMP-002,Bahawalpur,2024-12-05,New,10
+LEAD-0277,CUST-0568,B2B Outreach,EMP-005,Rawalpindi,2025-11-07,Quoted,15
+LEAD-0278,CUST-0051,Walk-in,EMP-010,Faisalabad,2025-07-16,Converted,20
+LEAD-0279,CUST-0004,Walk-in,EMP-002,Islamabad,2024-10-28,Converted,50
+LEAD-0280,CUST-0205,Facebook/Instagram Ads,EMP-001,Gujranwala,2024-07-30,Lost,10
+LEAD-0281,CUST-0084,Walk-in,EMP-014,Gujranwala,2024-04-28,Converted,15
+LEAD-0282,CUST-0272,Facebook/Instagram Ads,EMP-011,Peshawar,2025-07-11,Quoted,20
+LEAD-0283,CUST-0391,Referral,EMP-003,Islamabad,2025-04-01,Quoted,5
+LEAD-0284,CUST-0270,Google Search,EMP-014,Faisalabad,2024-10-02,Quoted,30
+LEAD-0285,CUST-0100,Facebook/Instagram Ads,EMP-011,Lahore,2024-12-18,Converted,30
+LEAD-0286,CUST-0233,B2B Outreach,EMP-001,Peshawar,2025-01-31,New,30
+LEAD-0287,CUST-0487,B2B Outreach,EMP-015,Peshawar,2024-08-29,New,20
+LEAD-0288,CUST-0036,B2B Outreach,EMP-010,Faisalabad,2025-06-13,Converted,30
+LEAD-0289,CUST-0151,Facebook/Instagram Ads,EMP-013,Gujranwala,2025-04-04,New,10
+LEAD-0290,CUST-0198,Google Search,EMP-001,Islamabad,2025-03-09,New,5
+LEAD-0291,CUST-0152,B2B Outreach,EMP-005,Gujranwala,2024-11-23,Quoted,50
+LEAD-0292,CUST-0570,Walk-in,EMP-009,Karachi,2024-11-29,Converted,15
+LEAD-0293,CUST-0013,B2B Outreach,EMP-010,Quetta,2025-06-19,Quoted,20
+LEAD-0294,CUST-0152,B2B Outreach,EMP-010,Karachi,2025-08-19,Quoted,5
+LEAD-0295,CUST-0104,Referral,EMP-014,Karachi,2025-07-02,Quoted,15
+LEAD-0296,CUST-0498,B2B Outreach,EMP-010,Peshawar,2025-04-29,Converted,5
+LEAD-0297,CUST-0148,B2B Outreach,EMP-010,Islamabad,2025-02-15,Converted,5
+LEAD-0298,CUST-0340,Google Search,EMP-001,Peshawar,2025-05-01,New,15
+LEAD-0299,CUST-0311,Referral,EMP-005,Multan,2025-05-18,Converted,50
+LEAD-0300,CUST-0234,Google Search,EMP-005,Gujranwala,2025-03-29,Converted,15
+LEAD-0301,CUST-0092,Google Search,EMP-008,Faisalabad,2024-08-04,Lost,20
+LEAD-0302,CUST-0529,Referral,EMP-014,Sialkot,2024-02-27,Quoted,30
+LEAD-0303,CUST-0519,Walk-in,EMP-003,Islamabad,2025-06-20,Converted,30
+LEAD-0304,CUST-0206,Facebook/Instagram Ads,EMP-004,Lahore,2024-02-03,Converted,20
+LEAD-0305,CUST-0204,Referral,EMP-006,Lahore,2025-04-20,New,30
+LEAD-0306,CUST-0127,Facebook/Instagram Ads,EMP-004,Peshawar,2025-01-16,Lost,20
+LEAD-0307,CUST-0486,B2B Outreach,EMP-009,Bahawalpur,2024-12-24,Quoted,15
+LEAD-0308,CUST-0265,Facebook/Instagram Ads,EMP-005,Islamabad,2024-01-29,Lost,20
+LEAD-0309,CUST-0586,Google Search,EMP-014,Lahore,2024-08-14,Converted,50
+LEAD-0310,CUST-0276,Walk-in,EMP-009,Rawalpindi,2024-01-21,Lost,50
+LEAD-0311,CUST-0136,Google Search,EMP-010,Lahore,2024-01-09,Quoted,10
+LEAD-0312,CUST-0313,Referral,EMP-007,Faisalabad,2025-01-20,Lost,15
+LEAD-0313,CUST-0478,Referral,EMP-011,Hyderabad,2025-06-17,Converted,30
+LEAD-0314,CUST-0008,B2B Outreach,EMP-011,Peshawar,2025-01-18,Lost,30
+LEAD-0315,CUST-0290,Referral,EMP-011,Gujranwala,2024-04-20,Lost,20
+LEAD-0316,CUST-0284,Referral,EMP-014,Karachi,2024-10-10,Quoted,15
+LEAD-0317,CUST-0306,Google Search,EMP-003,Gujranwala,2025-06-13,Lost,10
+LEAD-0318,CUST-0414,Referral,EMP-011,Lahore,2024-05-23,Lost,50
+LEAD-0319,CUST-0303,Referral,EMP-015,Lahore,2025-03-04,Lost,20
+LEAD-0320,CUST-0598,B2B Outreach,EMP-014,Peshawar,2024-07-13,Lost,15
+LEAD-0321,CUST-0548,Walk-in,EMP-015,Sialkot,2025-01-02,Lost,30
+LEAD-0322,CUST-0572,Google Search,EMP-005,Faisalabad,2024-04-09,Lost,20
+LEAD-0323,CUST-0573,Google Search,EMP-011,Islamabad,2024-12-09,Lost,50
+LEAD-0324,CUST-0229,Referral,EMP-007,Karachi,2024-12-05,Converted,15
+LEAD-0325,CUST-0475,Facebook/Instagram Ads,EMP-008,Faisalabad,2024-02-24,Lost,50
+LEAD-0326,CUST-0073,Walk-in,EMP-015,Bahawalpur,2024-07-18,Lost,30
+LEAD-0327,CUST-0391,B2B Outreach,EMP-005,Karachi,2025-02-27,New,5
+LEAD-0328,CUST-0206,Referral,EMP-007,Islamabad,2025-08-06,Converted,20
+LEAD-0329,CUST-0185,Facebook/Instagram Ads,EMP-008,Islamabad,2024-12-06,Converted,50
+LEAD-0330,CUST-0060,Facebook/Instagram Ads,EMP-008,Islamabad,2024-10-07,Converted,10
+LEAD-0331,CUST-0163,Walk-in,EMP-013,Islamabad,2024-03-31,Quoted,10
+LEAD-0332,CUST-0440,Walk-in,EMP-007,Bahawalpur,2025-05-03,Quoted,20
+LEAD-0333,CUST-0205,Referral,EMP-001,Lahore,2024-11-25,Converted,30
+LEAD-0334,CUST-0005,Google Search,EMP-004,Rawalpindi,2024-12-18,Converted,15
+LEAD-0335,CUST-0516,B2B Outreach,EMP-005,Islamabad,2024-06-20,Converted,5
+LEAD-0336,CUST-0298,Walk-in,EMP-012,Lahore,2025-06-16,Converted,30
+LEAD-0337,CUST-0138,Referral,EMP-015,Quetta,2025-05-16,Quoted,15
+LEAD-0338,CUST-0414,Facebook/Instagram Ads,EMP-004,Rawalpindi,2024-08-17,Converted,50
+LEAD-0339,CUST-0023,B2B Outreach,EMP-009,Islamabad,2024-06-22,Converted,5
+LEAD-0340,CUST-0039,Walk-in,EMP-015,Multan,2025-10-17,Lost,15
+LEAD-0341,CUST-0050,Facebook/Instagram Ads,EMP-011,Quetta,2024-01-21,Lost,5
+LEAD-0342,CUST-0455,Walk-in,EMP-002,Sialkot,2025-07-14,Converted,15
+LEAD-0343,CUST-0211,Facebook/Instagram Ads,EMP-005,Hyderabad,2025-03-06,Lost,50
+LEAD-0344,CUST-0277,B2B Outreach,EMP-010,Karachi,2024-05-20,Lost,20
+LEAD-0345,CUST-0121,Referral,EMP-002,Karachi,2024-04-18,Quoted,20
+LEAD-0346,CUST-0270,B2B Outreach,EMP-004,Rawalpindi,2025-01-01,Lost,50
+LEAD-0347,CUST-0041,B2B Outreach,EMP-008,Peshawar,2024-07-31,Converted,50
+LEAD-0348,CUST-0003,Facebook/Instagram Ads,EMP-011,Hyderabad,2024-04-01,Quoted,5
+LEAD-0349,CUST-0153,Facebook/Instagram Ads,EMP-013,Bahawalpur,2025-06-07,Lost,5
+LEAD-0350,CUST-0263,Google Search,EMP-008,Sialkot,2024-10-30,Lost,15
+LEAD-0351,CUST-0179,Facebook/Instagram Ads,EMP-014,Hyderabad,2024-10-24,Converted,15
+LEAD-0352,CUST-0119,Facebook/Instagram Ads,EMP-014,Gujranwala,2024-02-16,Converted,5
+LEAD-0353,CUST-0175,Referral,EMP-006,Islamabad,2025-03-24,Lost,30
+LEAD-0354,CUST-0096,Referral,EMP-014,Faisalabad,2024-12-16,New,10
+LEAD-0355,CUST-0468,Referral,EMP-014,Karachi,2025-01-29,Quoted,50
+LEAD-0356,CUST-0171,Facebook/Instagram Ads,EMP-003,Hyderabad,2024-03-01,Lost,10
+LEAD-0357,CUST-0495,B2B Outreach,EMP-011,Karachi,2025-03-24,Quoted,10
+LEAD-0358,CUST-0368,B2B Outreach,EMP-001,Bahawalpur,2024-05-13,Quoted,20
+LEAD-0359,CUST-0422,Walk-in,EMP-001,Hyderabad,2024-03-05,Converted,15
+LEAD-0360,CUST-0538,B2B Outreach,EMP-012,Gujranwala,2025-08-01,Converted,10
+LEAD-0361,CUST-0532,B2B Outreach,EMP-012,Gujranwala,2025-09-25,New,5
+LEAD-0362,CUST-0255,Walk-in,EMP-006,Peshawar,2025-11-10,Lost,50
+LEAD-0363,CUST-0572,B2B Outreach,EMP-001,Gujranwala,2024-01-12,Quoted,50
+LEAD-0364,CUST-0481,Walk-in,EMP-014,Islamabad,2024-06-18,Quoted,5
+LEAD-0365,CUST-0339,Referral,EMP-001,Hyderabad,2025-06-03,Converted,10
+LEAD-0366,CUST-0413,Google Search,EMP-002,Quetta,2025-04-15,Lost,20
+LEAD-0367,CUST-0511,Walk-in,EMP-006,Bahawalpur,2024-05-01,Quoted,20
+LEAD-0368,CUST-0106,Walk-in,EMP-007,Sialkot,2024-02-06,Lost,30
+LEAD-0369,CUST-0094,B2B Outreach,EMP-010,Quetta,2025-10-14,Converted,15
+LEAD-0370,CUST-0468,Referral,EMP-006,Quetta,2024-02-25,Quoted,10
+LEAD-0371,CUST-0485,Referral,EMP-012,Hyderabad,2025-04-08,Quoted,5
+LEAD-0372,CUST-0228,Facebook/Instagram Ads,EMP-006,Karachi,2024-12-29,Lost,50
+LEAD-0373,CUST-0383,Facebook/Instagram Ads,EMP-001,Faisalabad,2024-06-17,Quoted,20
+LEAD-0374,CUST-0420,Facebook/Instagram Ads,EMP-005,Islamabad,2025-09-17,Lost,10
+LEAD-0375,CUST-0403,Google Search,EMP-008,Rawalpindi,2024-07-14,Converted,50
+LEAD-0376,CUST-0425,Facebook/Instagram Ads,EMP-015,Multan,2025-10-10,Converted,50
+LEAD-0377,CUST-0462,Walk-in,EMP-011,Bahawalpur,2025-08-26,Converted,30
+LEAD-0378,CUST-0005,B2B Outreach,EMP-012,Islamabad,2024-02-19,New,30
+LEAD-0379,CUST-0495,B2B Outreach,EMP-013,Peshawar,2024-06-30,Lost,50
+LEAD-0380,CUST-0132,Facebook/Instagram Ads,EMP-007,Bahawalpur,2025-11-04,Converted,30
+LEAD-0381,CUST-0517,Walk-in,EMP-007,Bahawalpur,2025-09-15,New,50
+LEAD-0382,CUST-0352,Referral,EMP-008,Rawalpindi,2024-05-16,Converted,10
+LEAD-0383,CUST-0525,Referral,EMP-014,Peshawar,2025-07-14,Lost,15
+LEAD-0384,CUST-0567,Google Search,EMP-004,Sialkot,2024-08-02,Lost,30
+LEAD-0385,CUST-0354,Google Search,EMP-012,Sialkot,2025-10-27,Converted,10
+LEAD-0386,CUST-0331,Facebook/Instagram Ads,EMP-013,Quetta,2024-12-26,Quoted,30
+LEAD-0387,CUST-0428,B2B Outreach,EMP-005,Hyderabad,2025-03-08,Lost,5
+LEAD-0388,CUST-0391,Google Search,EMP-001,Quetta,2024-02-27,Converted,10
+LEAD-0389,CUST-0165,Referral,EMP-011,Faisalabad,2024-09-13,Lost,10
+LEAD-0390,CUST-0303,Google Search,EMP-013,Lahore,2025-07-08,Lost,5
+LEAD-0391,CUST-0105,B2B Outreach,EMP-014,Multan,2025-07-29,Lost,10
+LEAD-0392,CUST-0399,Google Search,EMP-009,Sialkot,2024-10-21,Lost,50
+LEAD-0393,CUST-0391,Walk-in,EMP-007,Gujranwala,2024-11-16,Converted,30
+LEAD-0394,CUST-0258,Google Search,EMP-010,Lahore,2025-03-29,Converted,10
+LEAD-0395,CUST-0377,B2B Outreach,EMP-009,Gujranwala,2025-09-09,Lost,10
+LEAD-0396,CUST-0302,Walk-in,EMP-003,Sialkot,2024-03-17,New,10
+LEAD-0397,CUST-0123,Walk-in,EMP-001,Islamabad,2025-03-14,Lost,15
+LEAD-0398,CUST-0165,B2B Outreach,EMP-014,Quetta,2024-09-18,Converted,5
+LEAD-0399,CUST-0159,Facebook/Instagram Ads,EMP-003,Multan,2024-11-26,Quoted,30
+LEAD-0400,CUST-0309,Walk-in,EMP-013,Lahore,2025-08-09,Lost,30
+LEAD-0401,CUST-0326,B2B Outreach,EMP-004,Multan,2024-07-07,Converted,30
+LEAD-0402,CUST-0164,Walk-in,EMP-009,Karachi,2025-07-03,Lost,20
+LEAD-0403,CUST-0219,Referral,EMP-006,Karachi,2025-01-04,Quoted,15
+LEAD-0404,CUST-0544,Walk-in,EMP-009,Rawalpindi,2025-10-26,New,5
+LEAD-0405,CUST-0457,Google Search,EMP-015,Karachi,2025-10-19,Lost,30
+LEAD-0406,CUST-0041,Referral,EMP-007,Bahawalpur,2024-04-26,Converted,20
+LEAD-0407,CUST-0290,Facebook/Instagram Ads,EMP-015,Faisalabad,2025-06-13,Quoted,15
+LEAD-0408,CUST-0457,Walk-in,EMP-001,Quetta,2024-10-30,Lost,50
+LEAD-0409,CUST-0085,Facebook/Instagram Ads,EMP-003,Rawalpindi,2025-07-04,Converted,30
+LEAD-0410,CUST-0216,Google Search,EMP-014,Lahore,2025-03-10,Lost,5
+LEAD-0411,CUST-0446,Facebook/Instagram Ads,EMP-012,Rawalpindi,2024-06-06,Quoted,5
+LEAD-0412,CUST-0039,Facebook/Instagram Ads,EMP-002,Hyderabad,2024-02-25,Lost,10
+LEAD-0413,CUST-0589,Google Search,EMP-015,Faisalabad,2024-09-21,Quoted,20
+LEAD-0414,CUST-0415,Walk-in,EMP-006,Peshawar,2024-01-18,Quoted,20
+LEAD-0415,CUST-0007,B2B Outreach,EMP-002,Gujranwala,2025-08-22,Converted,5
+LEAD-0416,CUST-0367,B2B Outreach,EMP-002,Sialkot,2024-10-23,Lost,50
+LEAD-0417,CUST-0289,Walk-in,EMP-007,Faisalabad,2025-02-08,Lost,50
+LEAD-0418,CUST-0547,Google Search,EMP-003,Lahore,2025-02-04,Quoted,30
+LEAD-0419,CUST-0148,Referral,EMP-011,Faisalabad,2025-10-25,New,15
+LEAD-0420,CUST-0569,Google Search,EMP-002,Lahore,2024-02-12,Quoted,5
+LEAD-0421,CUST-0551,B2B Outreach,EMP-002,Bahawalpur,2024-11-08,Lost,10
+LEAD-0422,CUST-0353,Google Search,EMP-007,Sialkot,2025-10-23,Lost,30
+LEAD-0423,CUST-0227,B2B Outreach,EMP-014,Islamabad,2024-09-15,Converted,10
+LEAD-0424,CUST-0581,Facebook/Instagram Ads,EMP-014,Karachi,2025-07-16,Converted,20
+LEAD-0425,CUST-0298,Facebook/Instagram Ads,EMP-005,Gujranwala,2024-04-10,Quoted,10
+LEAD-0426,CUST-0339,Referral,EMP-003,Sialkot,2025-11-02,Lost,10
+LEAD-0427,CUST-0072,Google Search,EMP-006,Karachi,2025-05-12,Converted,20
+LEAD-0428,CUST-0314,B2B Outreach,EMP-003,Multan,2025-08-02,Lost,30
+LEAD-0429,CUST-0439,Google Search,EMP-001,Multan,2024-11-16,Lost,10
+LEAD-0430,CUST-0447,Referral,EMP-014,Rawalpindi,2025-01-03,Lost,10
+LEAD-0431,CUST-0492,Walk-in,EMP-008,Gujranwala,2025-01-02,Lost,15
+LEAD-0432,CUST-0180,B2B Outreach,EMP-002,Hyderabad,2024-10-14,Quoted,10
+LEAD-0433,CUST-0079,Facebook/Instagram Ads,EMP-015,Quetta,2024-01-20,Converted,30
+LEAD-0434,CUST-0596,B2B Outreach,EMP-007,Gujranwala,2025-08-27,Converted,10
+LEAD-0435,CUST-0557,B2B Outreach,EMP-008,Lahore,2025-10-31,Quoted,10
+LEAD-0436,CUST-0298,Google Search,EMP-008,Multan,2025-05-28,Quoted,30
+LEAD-0437,CUST-0515,Facebook/Instagram Ads,EMP-011,Karachi,2024-09-01,Quoted,30
+LEAD-0438,CUST-0527,Google Search,EMP-008,Gujranwala,2024-06-12,Converted,10
+LEAD-0439,CUST-0150,Walk-in,EMP-006,Bahawalpur,2024-02-11,New,10
+LEAD-0440,CUST-0271,Referral,EMP-004,Hyderabad,2024-02-13,Converted,50
+LEAD-0441,CUST-0370,Walk-in,EMP-008,Rawalpindi,2025-04-10,Quoted,5
+LEAD-0442,CUST-0332,Facebook/Instagram Ads,EMP-012,Lahore,2025-06-17,New,50
+LEAD-0443,CUST-0270,B2B Outreach,EMP-009,Faisalabad,2025-08-06,Lost,10
+LEAD-0444,CUST-0375,B2B Outreach,EMP-011,Peshawar,2024-03-20,Lost,30
+LEAD-0445,CUST-0229,B2B Outreach,EMP-007,Faisalabad,2024-12-27,Quoted,15
+LEAD-0446,CUST-0007,B2B Outreach,EMP-015,Hyderabad,2024-05-22,Lost,20
+LEAD-0447,CUST-0527,Referral,EMP-004,Islamabad,2024-06-02,Converted,10
+LEAD-0448,CUST-0122,Google Search,EMP-007,Islamabad,2024-12-04,Quoted,50
+LEAD-0449,CUST-0491,Walk-in,EMP-004,Karachi,2025-08-27,Quoted,10
+LEAD-0450,CUST-0023,Google Search,EMP-001,Gujranwala,2024-05-10,Lost,30
+LEAD-0451,CUST-0525,Facebook/Instagram Ads,EMP-015,Bahawalpur,2025-08-09,Converted,10
+LEAD-0452,CUST-0185,B2B Outreach,EMP-007,Lahore,2025-09-05,Converted,30
+LEAD-0453,CUST-0291,Facebook/Instagram Ads,EMP-004,Gujranwala,2025-04-04,Converted,30
+LEAD-0454,CUST-0175,Google Search,EMP-014,Hyderabad,2025-02-24,New,30
+LEAD-0455,CUST-0187,B2B Outreach,EMP-011,Islamabad,2025-06-07,Lost,15
+LEAD-0456,CUST-0351,Walk-in,EMP-010,Islamabad,2025-08-27,Lost,5
+LEAD-0457,CUST-0136,Facebook/Instagram Ads,EMP-001,Rawalpindi,2024-07-26,Quoted,30
+LEAD-0458,CUST-0154,B2B Outreach,EMP-002,Quetta,2024-06-30,Lost,20
+LEAD-0459,CUST-0545,B2B Outreach,EMP-013,Bahawalpur,2024-04-30,Lost,5
+LEAD-0460,CUST-0553,Facebook/Instagram Ads,EMP-015,Hyderabad,2025-10-26,Lost,20
+LEAD-0461,CUST-0045,B2B Outreach,EMP-007,Quetta,2024-08-22,Quoted,20
+LEAD-0462,CUST-0590,Facebook/Instagram Ads,EMP-007,Peshawar,2024-05-17,Quoted,15
+LEAD-0463,CUST-0086,Referral,EMP-010,Hyderabad,2025-07-10,Lost,20
+LEAD-0464,CUST-0008,B2B Outreach,EMP-009,Faisalabad,2024-04-30,Converted,30
+LEAD-0465,CUST-0211,Referral,EMP-007,Lahore,2025-01-05,Quoted,5
+LEAD-0466,CUST-0600,Referral,EMP-005,Islamabad,2025-07-02,Quoted,20
+LEAD-0467,CUST-0283,Walk-in,EMP-013,Bahawalpur,2024-07-27,Quoted,20
+LEAD-0468,CUST-0495,Google Search,EMP-006,Quetta,2025-07-26,Lost,30
+LEAD-0469,CUST-0315,B2B Outreach,EMP-006,Hyderabad,2025-02-11,Converted,50
+LEAD-0470,CUST-0122,Google Search,EMP-008,Islamabad,2024-06-14,New,5
+LEAD-0471,CUST-0347,B2B Outreach,EMP-010,Rawalpindi,2024-02-23,Quoted,10
+LEAD-0472,CUST-0006,Facebook/Instagram Ads,EMP-014,Peshawar,2024-05-28,New,20
+LEAD-0473,CUST-0066,Referral,EMP-004,Bahawalpur,2025-01-14,Quoted,5
+LEAD-0474,CUST-0394,Walk-in,EMP-010,Bahawalpur,2025-11-02,Converted,30
+LEAD-0475,CUST-0059,Google Search,EMP-011,Faisalabad,2025-05-21,Lost,20
+LEAD-0476,CUST-0531,Referral,EMP-004,Lahore,2024-02-04,Converted,30
+LEAD-0477,CUST-0238,B2B Outreach,EMP-003,Quetta,2024-02-06,Quoted,15
+LEAD-0478,CUST-0162,Facebook/Instagram Ads,EMP-005,Rawalpindi,2025-02-13,Lost,15
+LEAD-0479,CUST-0206,B2B Outreach,EMP-001,Gujranwala,2024-03-11,Quoted,5
+LEAD-0480,CUST-0573,B2B Outreach,EMP-006,Quetta,2024-12-21,Converted,15
+LEAD-0481,CUST-0200,Walk-in,EMP-015,Rawalpindi,2025-02-17,Lost,30
+LEAD-0482,CUST-0417,B2B Outreach,EMP-002,Lahore,2025-07-26,Converted,5
+LEAD-0483,CUST-0120,B2B Outreach,EMP-005,Quetta,2025-07-04,Converted,30
+LEAD-0484,CUST-0387,B2B Outreach,EMP-008,Faisalabad,2024-09-06,Lost,15
+LEAD-0485,CUST-0029,Walk-in,EMP-002,Hyderabad,2024-09-21,Lost,5
+LEAD-0486,CUST-0226,Google Search,EMP-013,Peshawar,2024-11-19,Lost,20
+LEAD-0487,CUST-0010,Referral,EMP-004,Multan,2024-10-21,Quoted,5
+LEAD-0488,CUST-0351,Facebook/Instagram Ads,EMP-009,Peshawar,2024-07-01,Lost,20
+LEAD-0489,CUST-0588,Referral,EMP-003,Multan,2024-07-13,Quoted,20
+LEAD-0490,CUST-0248,Referral,EMP-004,Sialkot,2024-08-22,Converted,10
+LEAD-0491,CUST-0365,Google Search,EMP-013,Rawalpindi,2024-04-19,Lost,5
+LEAD-0492,CUST-0505,B2B Outreach,EMP-001,Karachi,2025-07-08,Lost,5
+LEAD-0493,CUST-0323,Walk-in,EMP-015,Hyderabad,2025-08-11,Quoted,15
+LEAD-0494,CUST-0524,Referral,EMP-007,Hyderabad,2024-08-15,Converted,30
+LEAD-0495,CUST-0434,Walk-in,EMP-009,Islamabad,2024-02-03,Converted,30
+LEAD-0496,CUST-0179,Walk-in,EMP-002,Multan,2025-06-14,Quoted,20
+LEAD-0497,CUST-0013,Google Search,EMP-007,Multan,2025-08-17,Lost,5
+LEAD-0498,CUST-0266,Google Search,EMP-009,Multan,2024-09-26,Quoted,10
+LEAD-0499,CUST-0352,Referral,EMP-003,Faisalabad,2025-05-25,Quoted,20
+LEAD-0500,CUST-0382,Referral,EMP-014,Rawalpindi,2025-02-14,Quoted,15
+LEAD-0501,CUST-0135,B2B Outreach,EMP-011,Hyderabad,2024-08-22,Converted,5
+LEAD-0502,CUST-0242,B2B Outreach,EMP-007,Sialkot,2025-01-25,Converted,10
+LEAD-0503,CUST-0154,Walk-in,EMP-013,Islamabad,2024-01-10,Lost,10
+LEAD-0504,CUST-0530,B2B Outreach,EMP-012,Peshawar,2024-11-19,Quoted,20
+LEAD-0505,CUST-0582,Facebook/Instagram Ads,EMP-007,Faisalabad,2024-04-11,Converted,50
+LEAD-0506,CUST-0261,Walk-in,EMP-014,Islamabad,2025-10-06,Converted,5
+LEAD-0507,CUST-0267,Referral,EMP-006,Hyderabad,2025-07-27,Lost,30
+LEAD-0508,CUST-0422,Facebook/Instagram Ads,EMP-006,Faisalabad,2025-09-12,Quoted,10
+LEAD-0509,CUST-0552,Google Search,EMP-013,Bahawalpur,2024-10-18,Quoted,15
+LEAD-0510,CUST-0500,Walk-in,EMP-015,Multan,2024-03-21,Lost,20
+LEAD-0511,CUST-0149,Google Search,EMP-011,Bahawalpur,2024-12-11,Converted,20
+LEAD-0512,CUST-0415,Facebook/Instagram Ads,EMP-002,Gujranwala,2024-06-14,Lost,15
+LEAD-0513,CUST-0299,Referral,EMP-010,Rawalpindi,2025-10-22,Converted,20
+LEAD-0514,CUST-0372,B2B Outreach,EMP-009,Faisalabad,2025-04-06,New,20
+LEAD-0515,CUST-0024,Google Search,EMP-012,Islamabad,2024-08-28,Converted,50
+LEAD-0516,CUST-0082,Google Search,EMP-003,Faisalabad,2025-02-10,New,5
+LEAD-0517,CUST-0485,B2B Outreach,EMP-001,Karachi,2024-01-27,Converted,20
+LEAD-0518,CUST-0086,Facebook/Instagram Ads,EMP-005,Quetta,2025-09-24,Lost,10
+LEAD-0519,CUST-0400,Referral,EMP-004,Karachi,2024-09-10,Lost,50
+LEAD-0520,CUST-0130,Google Search,EMP-009,Faisalabad,2024-06-23,Quoted,5
+LEAD-0521,CUST-0334,Walk-in,EMP-008,Lahore,2025-07-07,Lost,15
+LEAD-0522,CUST-0553,Google Search,EMP-010,Quetta,2025-09-03,Quoted,20
+LEAD-0523,CUST-0578,Walk-in,EMP-009,Gujranwala,2025-10-17,Lost,50
+LEAD-0524,CUST-0356,Walk-in,EMP-009,Quetta,2024-08-20,Converted,5
+LEAD-0525,CUST-0423,Referral,EMP-003,Hyderabad,2024-11-06,Converted,5
+LEAD-0526,CUST-0140,Referral,EMP-005,Lahore,2025-04-25,Quoted,30
+LEAD-0527,CUST-0504,Walk-in,EMP-005,Lahore,2024-01-10,Lost,20
+LEAD-0528,CUST-0008,B2B Outreach,EMP-006,Faisalabad,2024-07-12,Lost,20
+LEAD-0529,CUST-0256,Google Search,EMP-012,Quetta,2025-10-23,Quoted,20
+LEAD-0530,CUST-0082,Walk-in,EMP-011,Peshawar,2024-09-02,Converted,30
+LEAD-0531,CUST-0279,Referral,EMP-011,Bahawalpur,2025-06-28,Lost,15
+LEAD-0532,CUST-0071,Google Search,EMP-003,Peshawar,2024-10-23,Converted,5
+LEAD-0533,CUST-0464,Referral,EMP-012,Gujranwala,2025-09-29,Quoted,20
+LEAD-0534,CUST-0156,Facebook/Instagram Ads,EMP-009,Rawalpindi,2024-01-23,Converted,10
+LEAD-0535,CUST-0129,Walk-in,EMP-012,Karachi,2024-01-09,Converted,10
+LEAD-0536,CUST-0506,Google Search,EMP-006,Karachi,2025-03-06,Converted,15
+LEAD-0537,CUST-0475,Facebook/Instagram Ads,EMP-006,Hyderabad,2024-03-23,New,10
+LEAD-0538,CUST-0402,Facebook/Instagram Ads,EMP-009,Lahore,2025-04-26,Converted,10
+LEAD-0539,CUST-0257,Walk-in,EMP-014,Rawalpindi,2024-01-13,New,5
+LEAD-0540,CUST-0454,Google Search,EMP-012,Sialkot,2024-02-04,Converted,10
+LEAD-0541,CUST-0097,B2B Outreach,EMP-011,Hyderabad,2024-08-01,Lost,20
+LEAD-0542,CUST-0320,Referral,EMP-003,Peshawar,2025-10-06,Lost,50
+LEAD-0543,CUST-0563,B2B Outreach,EMP-002,Lahore,2024-09-16,Lost,20
+LEAD-0544,CUST-0370,Facebook/Instagram Ads,EMP-014,Gujranwala,2024-08-11,Converted,5
+LEAD-0545,CUST-0333,Facebook/Instagram Ads,EMP-003,Rawalpindi,2024-10-09,Lost,30
+LEAD-0546,CUST-0249,Facebook/Instagram Ads,EMP-001,Karachi,2025-08-18,Quoted,50
+LEAD-0547,CUST-0159,Referral,EMP-013,Hyderabad,2024-04-01,Lost,10
+LEAD-0548,CUST-0347,Facebook/Instagram Ads,EMP-001,Islamabad,2024-12-30,Quoted,50
+LEAD-0549,CUST-0110,Google Search,EMP-008,Islamabad,2024-08-26,Lost,15
+LEAD-0550,CUST-0356,Walk-in,EMP-012,Quetta,2024-07-16,Lost,5
+LEAD-0551,CUST-0138,Referral,EMP-015,Sialkot,2024-02-10,Quoted,20
+LEAD-0552,CUST-0302,B2B Outreach,EMP-012,Sialkot,2025-05-16,Quoted,10
+LEAD-0553,CUST-0357,Referral,EMP-012,Bahawalpur,2025-04-24,Converted,15
+LEAD-0554,CUST-0568,Google Search,EMP-002,Bahawalpur,2025-06-27,New,10
+LEAD-0555,CUST-0270,B2B Outreach,EMP-006,Hyderabad,2025-04-09,Converted,5
+LEAD-0556,CUST-0190,Facebook/Instagram Ads,EMP-010,Gujranwala,2025-01-07,Quoted,30
+LEAD-0557,CUST-0065,B2B Outreach,EMP-014,Rawalpindi,2025-01-31,Converted,10
+LEAD-0558,CUST-0565,Google Search,EMP-010,Quetta,2024-10-16,Lost,15
+LEAD-0559,CUST-0114,Facebook/Instagram Ads,EMP-009,Peshawar,2025-11-05,Lost,5
+LEAD-0560,CUST-0133,Google Search,EMP-014,Lahore,2024-02-02,Lost,10
+LEAD-0561,CUST-0102,Facebook/Instagram Ads,EMP-010,Karachi,2025-10-19,Quoted,20
+LEAD-0562,CUST-0263,Facebook/Instagram Ads,EMP-006,Gujranwala,2024-08-14,Quoted,30
+LEAD-0563,CUST-0214,Walk-in,EMP-015,Sialkot,2024-03-22,Converted,20
+LEAD-0564,CUST-0572,Walk-in,EMP-014,Gujranwala,2025-01-12,Converted,50
+LEAD-0565,CUST-0273,B2B Outreach,EMP-001,Lahore,2024-03-13,Lost,15
+LEAD-0566,CUST-0532,Facebook/Instagram Ads,EMP-002,Karachi,2024-08-24,New,30
+LEAD-0567,CUST-0539,Google Search,EMP-010,Peshawar,2025-10-02,Converted,10
+LEAD-0568,CUST-0426,Facebook/Instagram Ads,EMP-013,Quetta,2025-10-15,Lost,30
+LEAD-0569,CUST-0438,Facebook/Instagram Ads,EMP-003,Multan,2024-07-03,Lost,30
+LEAD-0570,CUST-0162,B2B Outreach,EMP-010,Peshawar,2025-03-29,Quoted,15
+LEAD-0571,CUST-0333,Referral,EMP-007,Multan,2025-10-10,Quoted,20
+LEAD-0572,CUST-0247,B2B Outreach,EMP-009,Sialkot,2024-08-07,Converted,20
+LEAD-0573,CUST-0261,Referral,EMP-008,Quetta,2025-04-03,New,20
+LEAD-0574,CUST-0292,B2B Outreach,EMP-001,Lahore,2025-06-14,Lost,10
+LEAD-0575,CUST-0228,Google Search,EMP-014,Faisalabad,2024-11-18,Converted,5
+LEAD-0576,CUST-0567,B2B Outreach,EMP-009,Sialkot,2025-08-07,Lost,30
+LEAD-0577,CUST-0472,Referral,EMP-003,Islamabad,2024-05-21,Converted,15
+LEAD-0578,CUST-0256,Google Search,EMP-005,Multan,2024-11-03,New,5
+LEAD-0579,CUST-0223,Facebook/Instagram Ads,EMP-012,Bahawalpur,2024-11-28,Quoted,20
+LEAD-0580,CUST-0591,Facebook/Instagram Ads,EMP-010,Islamabad,2025-10-19,Quoted,15
+LEAD-0581,CUST-0591,Walk-in,EMP-002,Lahore,2024-02-27,Lost,15
+LEAD-0582,CUST-0445,Walk-in,EMP-015,Multan,2024-05-03,New,10
+LEAD-0583,CUST-0012,Walk-in,EMP-001,Sialkot,2024-11-08,Lost,30
+LEAD-0584,CUST-0579,Google Search,EMP-006,Lahore,2025-05-29,Converted,50
+LEAD-0585,CUST-0403,Walk-in,EMP-013,Rawalpindi,2025-09-01,Converted,30
+LEAD-0586,CUST-0443,Referral,EMP-013,Quetta,2025-02-07,Converted,10
+LEAD-0587,CUST-0488,B2B Outreach,EMP-012,Islamabad,2024-02-20,Quoted,30
+LEAD-0588,CUST-0409,B2B Outreach,EMP-007,Peshawar,2024-05-13,Converted,10
+LEAD-0589,CUST-0500,Walk-in,EMP-011,Hyderabad,2025-08-08,Quoted,10
+LEAD-0590,CUST-0537,Google Search,EMP-004,Quetta,2024-03-14,Lost,15
+LEAD-0591,CUST-0590,Facebook/Instagram Ads,EMP-002,Peshawar,2025-02-27,Converted,20
+LEAD-0592,CUST-0329,Referral,EMP-010,Multan,2025-11-02,Quoted,5
+LEAD-0593,CUST-0359,B2B Outreach,EMP-014,Faisalabad,2025-03-28,Converted,30
+LEAD-0594,CUST-0240,Google Search,EMP-011,Islamabad,2025-01-17,Quoted,10
+LEAD-0595,CUST-0116,Facebook/Instagram Ads,EMP-004,Sialkot,2025-09-27,New,10
+LEAD-0596,CUST-0114,Referral,EMP-008,Faisalabad,2025-04-27,Converted,5
+LEAD-0597,CUST-0551,Google Search,EMP-004,Multan,2025-07-13,Converted,30
+LEAD-0598,CUST-0145,Facebook/Instagram Ads,EMP-007,Faisalabad,2025-08-19,Quoted,50
+LEAD-0599,CUST-0175,Facebook/Instagram Ads,EMP-005,Quetta,2024-07-24,Converted,50
+LEAD-0600,CUST-0477,Facebook/Instagram Ads,EMP-002,Bahawalpur,2025-02-01,Converted,50
+LEAD-0601,CUST-0369,Facebook/Instagram Ads,EMP-001,Faisalabad,2024-10-26,Lost,50
+LEAD-0602,CUST-0390,B2B Outreach,EMP-012,Peshawar,2024-04-11,Converted,15
+LEAD-0603,CUST-0545,Facebook/Instagram Ads,EMP-003,Hyderabad,2024-07-22,New,30
+LEAD-0604,CUST-0023,Facebook/Instagram Ads,EMP-004,Hyderabad,2025-06-26,Quoted,15
+LEAD-0605,CUST-0161,Facebook/Instagram Ads,EMP-006,Multan,2024-12-26,Quoted,15
+LEAD-0606,CUST-0514,Referral,EMP-013,Gujranwala,2024-03-04,Converted,50
+LEAD-0607,CUST-0031,B2B Outreach,EMP-005,Faisalabad,2024-08-18,New,10
+LEAD-0608,CUST-0141,Facebook/Instagram Ads,EMP-012,Multan,2025-01-26,New,30
+LEAD-0609,CUST-0233,Walk-in,EMP-004,Gujranwala,2025-08-09,Lost,10
+LEAD-0610,CUST-0338,Walk-in,EMP-009,Peshawar,2024-05-14,New,10
+LEAD-0611,CUST-0555,Google Search,EMP-014,Gujranwala,2024-05-21,Converted,15
+LEAD-0612,CUST-0537,Google Search,EMP-007,Sialkot,2024-05-28,Lost,50
+LEAD-0613,CUST-0326,Facebook/Instagram Ads,EMP-009,Bahawalpur,2025-06-29,New,50
+LEAD-0614,CUST-0150,Facebook/Instagram Ads,EMP-013,Karachi,2024-11-22,Converted,20
+LEAD-0615,CUST-0281,Google Search,EMP-013,Peshawar,2024-07-11,Converted,5
+LEAD-0616,CUST-0274,B2B Outreach,EMP-010,Islamabad,2025-09-19,Converted,10
+LEAD-0617,CUST-0027,Referral,EMP-002,Bahawalpur,2025-05-03,Converted,10
+LEAD-0618,CUST-0481,Referral,EMP-003,Quetta,2025-01-31,Lost,20
+LEAD-0619,CUST-0198,Google Search,EMP-001,Hyderabad,2025-02-22,Converted,5
+LEAD-0620,CUST-0228,Google Search,EMP-013,Faisalabad,2024-07-28,New,5
+LEAD-0621,CUST-0450,B2B Outreach,EMP-008,Islamabad,2024-11-28,New,20
+LEAD-0622,CUST-0043,B2B Outreach,EMP-012,Rawalpindi,2025-01-24,Quoted,50
+LEAD-0623,CUST-0586,B2B Outreach,EMP-009,Multan,2025-06-21,Quoted,50
+LEAD-0624,CUST-0534,Facebook/Instagram Ads,EMP-008,Sialkot,2025-04-12,Lost,5
+LEAD-0625,CUST-0406,Facebook/Instagram Ads,EMP-009,Rawalpindi,2025-01-31,Quoted,30
+LEAD-0626,CUST-0195,Referral,EMP-008,Gujranwala,2025-02-11,New,15
+LEAD-0627,CUST-0433,Referral,EMP-010,Faisalabad,2024-02-25,Quoted,50
+LEAD-0628,CUST-0475,Walk-in,EMP-002,Quetta,2025-05-27,New,5
+LEAD-0629,CUST-0560,Google Search,EMP-007,Islamabad,2025-02-27,Lost,15
+LEAD-0630,CUST-0465,B2B Outreach,EMP-015,Hyderabad,2024-07-25,Converted,20
+LEAD-0631,CUST-0168,Facebook/Instagram Ads,EMP-002,Karachi,2024-04-26,Converted,50
+LEAD-0632,CUST-0088,B2B Outreach,EMP-012,Hyderabad,2025-01-28,Lost,50
+LEAD-0633,CUST-0164,Walk-in,EMP-009,Quetta,2025-01-24,Lost,5
+LEAD-0634,CUST-0580,Google Search,EMP-003,Islamabad,2024-05-28,New,10
+LEAD-0635,CUST-0316,Referral,EMP-012,Sialkot,2025-04-01,Converted,15
+LEAD-0636,CUST-0135,Google Search,EMP-001,Gujranwala,2025-09-29,Converted,15
+LEAD-0637,CUST-0511,B2B Outreach,EMP-013,Lahore,2024-01-06,Quoted,30
+LEAD-0638,CUST-0488,Walk-in,EMP-007,Hyderabad,2025-03-28,Converted,5
+LEAD-0639,CUST-0251,B2B Outreach,EMP-005,Bahawalpur,2025-09-26,Lost,50
+LEAD-0640,CUST-0213,Facebook/Instagram Ads,EMP-003,Quetta,2024-05-31,Lost,5
+LEAD-0641,CUST-0149,Facebook/Instagram Ads,EMP-011,Gujranwala,2025-08-14,Quoted,30
+LEAD-0642,CUST-0090,Facebook/Instagram Ads,EMP-002,Faisalabad,2025-03-02,Quoted,10
+LEAD-0643,CUST-0587,B2B Outreach,EMP-003,Islamabad,2025-04-11,Lost,50
+LEAD-0644,CUST-0037,Facebook/Instagram Ads,EMP-013,Bahawalpur,2024-11-02,Quoted,15
+LEAD-0645,CUST-0070,Walk-in,EMP-014,Multan,2025-07-17,New,5
+LEAD-0646,CUST-0125,Referral,EMP-006,Faisalabad,2025-06-23,Quoted,20
+LEAD-0647,CUST-0215,B2B Outreach,EMP-001,Quetta,2024-04-21,Converted,30
+LEAD-0648,CUST-0542,Facebook/Instagram Ads,EMP-008,Sialkot,2025-09-11,New,50
+LEAD-0649,CUST-0325,Referral,EMP-009,Faisalabad,2025-08-11,Quoted,30
+LEAD-0650,CUST-0577,Walk-in,EMP-009,Multan,2025-10-09,New,20
+LEAD-0651,CUST-0239,Referral,EMP-004,Hyderabad,2024-01-02,Lost,5
+LEAD-0652,CUST-0121,Google Search,EMP-013,Lahore,2025-09-22,Quoted,20
+LEAD-0653,CUST-0359,B2B Outreach,EMP-013,Peshawar,2025-10-14,Converted,10
+LEAD-0654,CUST-0289,Referral,EMP-013,Lahore,2024-03-10,Lost,15
+LEAD-0655,CUST-0332,Facebook/Instagram Ads,EMP-002,Faisalabad,2024-12-07,Quoted,15
+LEAD-0656,CUST-0030,Google Search,EMP-004,Peshawar,2024-12-04,Lost,15
+LEAD-0657,CUST-0486,Facebook/Instagram Ads,EMP-011,Gujranwala,2024-05-19,Quoted,20
+LEAD-0658,CUST-0550,Referral,EMP-008,Islamabad,2025-02-27,Lost,50
+LEAD-0659,CUST-0307,B2B Outreach,EMP-012,Lahore,2024-11-19,Lost,30
+LEAD-0660,CUST-0592,Referral,EMP-013,Quetta,2024-12-28,Converted,5
+LEAD-0661,CUST-0032,Referral,EMP-007,Islamabad,2025-10-03,Converted,30
+LEAD-0662,CUST-0399,Google Search,EMP-010,Islamabad,2024-04-29,Quoted,15
+LEAD-0663,CUST-0033,Referral,EMP-007,Sialkot,2024-03-29,New,20
+LEAD-0664,CUST-0310,Google Search,EMP-009,Rawalpindi,2024-11-05,Quoted,10
+LEAD-0665,CUST-0039,Google Search,EMP-015,Karachi,2024-04-04,Quoted,20
+LEAD-0666,CUST-0495,B2B Outreach,EMP-003,Quetta,2024-07-13,Converted,15
+LEAD-0667,CUST-0537,Referral,EMP-013,Hyderabad,2024-12-01,Lost,10
+LEAD-0668,CUST-0529,Google Search,EMP-004,Karachi,2024-02-07,Lost,20
+LEAD-0669,CUST-0535,Facebook/Instagram Ads,EMP-001,Peshawar,2024-11-14,Lost,5
+LEAD-0670,CUST-0090,Referral,EMP-008,Gujranwala,2024-02-17,Lost,5
+LEAD-0671,CUST-0320,Facebook/Instagram Ads,EMP-010,Quetta,2024-11-15,Lost,50
+LEAD-0672,CUST-0198,Referral,EMP-005,Rawalpindi,2025-06-29,Converted,15
+LEAD-0673,CUST-0280,Google Search,EMP-003,Hyderabad,2024-10-07,Lost,5
+LEAD-0674,CUST-0574,B2B Outreach,EMP-002,Lahore,2024-07-30,New,30
+LEAD-0675,CUST-0278,Google Search,EMP-012,Multan,2024-10-17,Quoted,30
+LEAD-0676,CUST-0319,B2B Outreach,EMP-015,Rawalpindi,2024-12-12,Converted,30
+LEAD-0677,CUST-0030,Walk-in,EMP-015,Hyderabad,2024-02-21,Converted,5
+LEAD-0678,CUST-0437,Walk-in,EMP-003,Peshawar,2025-09-02,Converted,30
+LEAD-0679,CUST-0457,B2B Outreach,EMP-006,Gujranwala,2024-11-15,Lost,15
+LEAD-0680,CUST-0547,Facebook/Instagram Ads,EMP-015,Rawalpindi,2025-04-21,Lost,30
+LEAD-0681,CUST-0480,Facebook/Instagram Ads,EMP-008,Islamabad,2024-11-13,Converted,50
+LEAD-0682,CUST-0477,Walk-in,EMP-004,Gujranwala,2024-08-17,Lost,10
+LEAD-0683,CUST-0373,Walk-in,EMP-003,Bahawalpur,2024-12-04,Converted,15
+LEAD-0684,CUST-0067,Walk-in,EMP-002,Hyderabad,2024-12-25,Quoted,20
+LEAD-0685,CUST-0290,Referral,EMP-010,Hyderabad,2025-08-11,Lost,10
+LEAD-0686,CUST-0110,Referral,EMP-009,Quetta,2025-10-27,Converted,5
+LEAD-0687,CUST-0411,B2B Outreach,EMP-007,Faisalabad,2024-09-01,Quoted,30
+LEAD-0688,CUST-0494,Walk-in,EMP-002,Rawalpindi,2024-12-14,Quoted,10
+LEAD-0689,CUST-0446,B2B Outreach,EMP-013,Sialkot,2024-12-16,Lost,30
+LEAD-0690,CUST-0080,B2B Outreach,EMP-014,Sialkot,2025-05-13,Converted,5
+LEAD-0691,CUST-0334,B2B Outreach,EMP-002,Bahawalpur,2025-03-31,Lost,10
+LEAD-0692,CUST-0072,B2B Outreach,EMP-002,Faisalabad,2025-09-02,New,20
+LEAD-0693,CUST-0063,Facebook/Instagram Ads,EMP-004,Multan,2024-05-22,Quoted,30
+LEAD-0694,CUST-0151,Google Search,EMP-008,Gujranwala,2025-06-28,Lost,15
+LEAD-0695,CUST-0458,Google Search,EMP-004,Peshawar,2024-11-20,Lost,15
+LEAD-0696,CUST-0312,Walk-in,EMP-012,Bahawalpur,2024-12-18,Lost,5
+LEAD-0697,CUST-0523,Walk-in,EMP-014,Bahawalpur,2024-05-10,Converted,15
+LEAD-0698,CUST-0563,Facebook/Instagram Ads,EMP-001,Lahore,2025-07-27,Quoted,15
+LEAD-0699,CUST-0032,Google Search,EMP-007,Karachi,2025-08-27,New,20
+LEAD-0700,CUST-0392,Walk-in,EMP-007,Gujranwala,2025-03-21,Converted,30
+LEAD-0701,CUST-0487,Google Search,EMP-004,Rawalpindi,2025-07-22,Lost,20
+LEAD-0702,CUST-0158,Referral,EMP-014,Multan,2024-05-08,Lost,10
+LEAD-0703,CUST-0017,Google Search,EMP-012,Lahore,2025-05-13,Converted,50
+LEAD-0704,CUST-0140,Facebook/Instagram Ads,EMP-003,Peshawar,2025-10-19,New,20
+LEAD-0705,CUST-0436,B2B Outreach,EMP-003,Hyderabad,2025-04-10,New,30
+LEAD-0706,CUST-0461,Walk-in,EMP-006,Peshawar,2024-08-19,Quoted,10
+LEAD-0707,CUST-0592,Walk-in,EMP-014,Peshawar,2024-08-30,Lost,50
+LEAD-0708,CUST-0560,B2B Outreach,EMP-006,Quetta,2024-02-04,Converted,5
+LEAD-0709,CUST-0378,Facebook/Instagram Ads,EMP-010,Bahawalpur,2025-05-08,Quoted,50
+LEAD-0710,CUST-0540,Referral,EMP-008,Karachi,2025-06-13,Converted,5
+LEAD-0711,CUST-0091,Google Search,EMP-008,Quetta,2025-10-07,New,50
+LEAD-0712,CUST-0080,B2B Outreach,EMP-013,Gujranwala,2025-08-16,New,15
+LEAD-0713,CUST-0352,B2B Outreach,EMP-013,Bahawalpur,2024-01-12,Converted,20
+LEAD-0714,CUST-0481,B2B Outreach,EMP-012,Hyderabad,2024-12-05,Quoted,20
+LEAD-0715,CUST-0302,Referral,EMP-003,Multan,2024-02-06,New,50
+LEAD-0716,CUST-0578,Referral,EMP-001,Bahawalpur,2025-10-06,Lost,20
+LEAD-0717,CUST-0053,Referral,EMP-013,Bahawalpur,2025-10-01,Converted,5
+LEAD-0718,CUST-0130,B2B Outreach,EMP-002,Faisalabad,2024-10-11,Quoted,15
+LEAD-0719,CUST-0282,Referral,EMP-001,Islamabad,2024-04-24,Lost,30
+LEAD-0720,CUST-0155,Walk-in,EMP-006,Islamabad,2024-06-28,New,15
+LEAD-0721,CUST-0186,B2B Outreach,EMP-014,Sialkot,2024-02-03,Converted,15
+LEAD-0722,CUST-0158,Walk-in,EMP-013,Karachi,2025-02-26,New,20
+LEAD-0723,CUST-0172,Google Search,EMP-010,Rawalpindi,2024-12-19,Lost,5
+LEAD-0724,CUST-0119,Facebook/Instagram Ads,EMP-003,Gujranwala,2025-04-20,Converted,20
+LEAD-0725,CUST-0546,Google Search,EMP-007,Hyderabad,2025-02-03,Converted,20
+LEAD-0726,CUST-0446,Facebook/Instagram Ads,EMP-005,Faisalabad,2025-04-04,Converted,20
+LEAD-0727,CUST-0543,Facebook/Instagram Ads,EMP-002,Gujranwala,2025-06-28,Converted,50
+LEAD-0728,CUST-0443,B2B Outreach,EMP-015,Multan,2025-10-29,New,15
+LEAD-0729,CUST-0101,Referral,EMP-011,Multan,2025-08-21,Converted,20
+LEAD-0730,CUST-0248,B2B Outreach,EMP-013,Hyderabad,2024-07-18,Lost,30
+LEAD-0731,CUST-0185,Referral,EMP-009,Multan,2024-01-11,Lost,50
+LEAD-0732,CUST-0013,Walk-in,EMP-002,Lahore,2025-06-21,Lost,5
+LEAD-0733,CUST-0225,Referral,EMP-005,Gujranwala,2024-07-16,Quoted,5
+LEAD-0734,CUST-0059,B2B Outreach,EMP-011,Lahore,2024-08-10,Lost,30
+LEAD-0735,CUST-0123,Facebook/Instagram Ads,EMP-014,Gujranwala,2025-09-11,Converted,10
+LEAD-0736,CUST-0580,Google Search,EMP-015,Peshawar,2024-04-23,Lost,50
+LEAD-0737,CUST-0479,Facebook/Instagram Ads,EMP-011,Islamabad,2025-04-09,Converted,15
+LEAD-0738,CUST-0332,Referral,EMP-003,Peshawar,2024-03-16,Lost,15
+LEAD-0739,CUST-0341,Facebook/Instagram Ads,EMP-005,Lahore,2024-09-28,Quoted,10
+LEAD-0740,CUST-0206,B2B Outreach,EMP-007,Hyderabad,2024-07-01,Converted,50
+LEAD-0741,CUST-0554,Walk-in,EMP-004,Hyderabad,2025-09-20,Converted,50
+LEAD-0742,CUST-0266,Facebook/Instagram Ads,EMP-001,Karachi,2024-03-15,New,5
+LEAD-0743,CUST-0457,Facebook/Instagram Ads,EMP-015,Bahawalpur,2025-05-24,Lost,10
+LEAD-0744,CUST-0039,Walk-in,EMP-005,Gujranwala,2024-06-04,Lost,50
+LEAD-0745,CUST-0589,Facebook/Instagram Ads,EMP-009,Multan,2025-05-17,New,20
+LEAD-0746,CUST-0072,B2B Outreach,EMP-004,Peshawar,2024-01-04,Quoted,20
+LEAD-0747,CUST-0494,Facebook/Instagram Ads,EMP-010,Sialkot,2025-07-02,Lost,15
+LEAD-0748,CUST-0411,Facebook/Instagram Ads,EMP-011,Multan,2025-10-24,Lost,5
+LEAD-0749,CUST-0349,Facebook/Instagram Ads,EMP-014,Multan,2025-04-15,Quoted,15
+LEAD-0750,CUST-0568,Facebook/Instagram Ads,EMP-007,Gujranwala,2025-11-07,Converted,10
+LEAD-0751,CUST-0110,Referral,EMP-008,Faisalabad,2024-03-27,Lost,50
+LEAD-0752,CUST-0144,Facebook/Instagram Ads,EMP-004,Hyderabad,2024-01-26,Lost,50
+LEAD-0753,CUST-0399,Facebook/Instagram Ads,EMP-013,Bahawalpur,2025-07-07,Converted,50
+LEAD-0754,CUST-0461,Facebook/Instagram Ads,EMP-001,Faisalabad,2024-12-13,Quoted,5
+LEAD-0755,CUST-0044,Walk-in,EMP-002,Multan,2024-08-04,Lost,50
+LEAD-0756,CUST-0550,Google Search,EMP-012,Gujranwala,2025-08-16,Quoted,10
+LEAD-0757,CUST-0145,Walk-in,EMP-011,Karachi,2024-01-20,Converted,20
+LEAD-0758,CUST-0134,Facebook/Instagram Ads,EMP-003,Bahawalpur,2025-10-09,Converted,5
+LEAD-0759,CUST-0100,Walk-in,EMP-010,Faisalabad,2024-06-23,Lost,30
+LEAD-0760,CUST-0109,Facebook/Instagram Ads,EMP-008,Karachi,2025-09-01,Lost,30
+LEAD-0761,CUST-0208,Walk-in,EMP-006,Rawalpindi,2025-02-15,Converted,15
+LEAD-0762,CUST-0590,B2B Outreach,EMP-003,Karachi,2024-11-25,New,10
+LEAD-0763,CUST-0344,Facebook/Instagram Ads,EMP-002,Lahore,2024-10-07,Lost,10
+LEAD-0764,CUST-0379,B2B Outreach,EMP-003,Peshawar,2025-03-25,Converted,10
+LEAD-0765,CUST-0103,B2B Outreach,EMP-007,Bahawalpur,2024-06-10,Converted,5
+LEAD-0766,CUST-0008,Google Search,EMP-015,Hyderabad,2024-04-01,Converted,50
+LEAD-0767,CUST-0291,Walk-in,EMP-012,Gujranwala,2025-05-02,Lost,50
+LEAD-0768,CUST-0278,B2B Outreach,EMP-008,Islamabad,2025-02-25,Converted,10
+LEAD-0769,CUST-0039,B2B Outreach,EMP-003,Islamabad,2025-05-26,Lost,30
+LEAD-0770,CUST-0309,Referral,EMP-007,Karachi,2024-01-05,Lost,30
+LEAD-0771,CUST-0543,Facebook/Instagram Ads,EMP-010,Rawalpindi,2025-01-05,Converted,30
+LEAD-0772,CUST-0214,Referral,EMP-001,Quetta,2024-07-17,Converted,5
+LEAD-0773,CUST-0486,Walk-in,EMP-003,Islamabad,2024-06-12,Lost,50
+LEAD-0774,CUST-0373,Referral,EMP-004,Lahore,2025-03-21,Converted,15
+LEAD-0775,CUST-0465,Facebook/Instagram Ads,EMP-002,Multan,2024-02-23,Lost,30
+LEAD-0776,CUST-0030,Walk-in,EMP-009,Islamabad,2024-04-28,Converted,5
+LEAD-0777,CUST-0594,Referral,EMP-007,Rawalpindi,2024-07-22,Lost,50
+LEAD-0778,CUST-0236,Facebook/Instagram Ads,EMP-006,Gujranwala,2024-08-21,New,5
+LEAD-0779,CUST-0205,Walk-in,EMP-015,Rawalpindi,2024-08-13,Lost,5
+LEAD-0780,CUST-0056,Walk-in,EMP-003,Hyderabad,2024-08-09,Lost,30
+LEAD-0781,CUST-0383,Google Search,EMP-008,Hyderabad,2024-07-17,Converted,50
+LEAD-0782,CUST-0208,Referral,EMP-003,Multan,2024-02-02,New,50
+LEAD-0783,CUST-0140,Facebook/Instagram Ads,EMP-014,Bahawalpur,2025-04-21,Converted,20
+LEAD-0784,CUST-0352,Google Search,EMP-015,Peshawar,2024-10-29,Converted,30
+LEAD-0785,CUST-0175,B2B Outreach,EMP-009,Islamabad,2024-08-23,Lost,5
+LEAD-0786,CUST-0501,Google Search,EMP-010,Peshawar,2025-04-29,New,20
+LEAD-0787,CUST-0439,Google Search,EMP-004,Faisalabad,2024-12-01,Converted,20
+LEAD-0788,CUST-0153,B2B Outreach,EMP-015,Bahawalpur,2024-01-06,Converted,20
+LEAD-0789,CUST-0482,B2B Outreach,EMP-001,Lahore,2025-03-11,Converted,30
+LEAD-0790,CUST-0101,Walk-in,EMP-008,Peshawar,2024-09-03,Quoted,5
+LEAD-0791,CUST-0417,Google Search,EMP-003,Quetta,2025-01-02,Lost,15
+LEAD-0792,CUST-0093,Facebook/Instagram Ads,EMP-008,Rawalpindi,2024-11-08,Lost,10
+LEAD-0793,CUST-0585,B2B Outreach,EMP-001,Sialkot,2025-04-10,Quoted,20
+LEAD-0794,CUST-0416,Google Search,EMP-013,Islamabad,2025-01-14,New,50
+LEAD-0795,CUST-0002,Facebook/Instagram Ads,EMP-007,Hyderabad,2024-12-06,Lost,30
+LEAD-0796,CUST-0277,B2B Outreach,EMP-009,Lahore,2025-08-12,Converted,10
+LEAD-0797,CUST-0344,Facebook/Instagram Ads,EMP-009,Gujranwala,2025-01-07,Converted,5
+LEAD-0798,CUST-0477,B2B Outreach,EMP-001,Karachi,2025-01-09,Quoted,15
+LEAD-0799,CUST-0069,B2B Outreach,EMP-012,Islamabad,2024-07-28,Lost,10
+LEAD-0800,CUST-0117,Walk-in,EMP-012,Multan,2025-08-17,Converted,50
+LEAD-0801,CUST-0231,Referral,EMP-006,Rawalpindi,2024-09-30,Lost,30
+LEAD-0802,CUST-0056,Facebook/Instagram Ads,EMP-006,Gujranwala,2024-12-19,Quoted,20
+LEAD-0803,CUST-0126,Walk-in,EMP-012,Hyderabad,2025-06-28,Quoted,50
+LEAD-0804,CUST-0463,B2B Outreach,EMP-006,Quetta,2024-03-08,New,10
+LEAD-0805,CUST-0401,Google Search,EMP-005,Hyderabad,2024-03-19,Converted,5
+LEAD-0806,CUST-0152,Walk-in,EMP-003,Islamabad,2024-07-28,Converted,30
+LEAD-0807,CUST-0427,B2B Outreach,EMP-015,Gujranwala,2024-05-15,Converted,20
+LEAD-0808,CUST-0022,Referral,EMP-004,Multan,2024-03-05,Quoted,5
+LEAD-0809,CUST-0533,Referral,EMP-007,Rawalpindi,2025-08-15,Lost,15
+LEAD-0810,CUST-0335,Walk-in,EMP-010,Gujranwala,2025-06-26,Lost,30
+LEAD-0811,CUST-0581,Google Search,EMP-015,Hyderabad,2024-11-09,Quoted,10
+LEAD-0812,CUST-0381,Referral,EMP-013,Faisalabad,2024-02-18,Converted,10
+LEAD-0813,CUST-0171,B2B Outreach,EMP-015,Multan,2024-06-13,Converted,50
+LEAD-0814,CUST-0180,Google Search,EMP-003,Quetta,2024-08-31,Converted,5
+LEAD-0815,CUST-0589,Google Search,EMP-008,Lahore,2024-09-23,New,15
+LEAD-0816,CUST-0036,Referral,EMP-006,Islamabad,2024-05-31,Converted,15
+LEAD-0817,CUST-0167,B2B Outreach,EMP-005,Hyderabad,2024-05-04,Quoted,5
+LEAD-0818,CUST-0149,Walk-in,EMP-015,Peshawar,2024-11-23,New,10
+LEAD-0819,CUST-0560,B2B Outreach,EMP-006,Lahore,2025-10-24,New,50
+LEAD-0820,CUST-0297,B2B Outreach,EMP-011,Faisalabad,2024-05-30,Quoted,30
+LEAD-0821,CUST-0453,Referral,EMP-012,Sialkot,2024-04-25,New,50
+LEAD-0822,CUST-0143,B2B Outreach,EMP-002,Hyderabad,2024-11-11,New,5
+LEAD-0823,CUST-0226,Walk-in,EMP-006,Peshawar,2024-04-04,Lost,15
+LEAD-0824,CUST-0200,B2B Outreach,EMP-009,Lahore,2024-08-15,Lost,15
+LEAD-0825,CUST-0552,Walk-in,EMP-011,Rawalpindi,2024-03-30,Converted,30
+LEAD-0826,CUST-0326,B2B Outreach,EMP-010,Peshawar,2025-06-07,Converted,5
+LEAD-0827,CUST-0152,Walk-in,EMP-006,Gujranwala,2025-01-30,Quoted,15
+LEAD-0828,CUST-0360,Referral,EMP-008,Lahore,2025-07-28,Converted,5
+LEAD-0829,CUST-0455,Walk-in,EMP-013,Rawalpindi,2025-03-29,Lost,15
+LEAD-0830,CUST-0435,Walk-in,EMP-003,Islamabad,2025-08-24,Lost,30
+LEAD-0831,CUST-0311,Walk-in,EMP-014,Karachi,2025-06-21,Converted,15
+LEAD-0832,CUST-0385,Facebook/Instagram Ads,EMP-001,Karachi,2025-02-23,New,50
+LEAD-0833,CUST-0570,Walk-in,EMP-012,Faisalabad,2025-08-04,Quoted,10
+LEAD-0834,CUST-0391,Referral,EMP-009,Rawalpindi,2025-05-17,Converted,5
+LEAD-0835,CUST-0312,Walk-in,EMP-009,Faisalabad,2025-04-19,Lost,10
+LEAD-0836,CUST-0158,Referral,EMP-005,Lahore,2025-10-17,Lost,50
+LEAD-0837,CUST-0295,Walk-in,EMP-003,Hyderabad,2025-05-18,Converted,50
+LEAD-0838,CUST-0123,Referral,EMP-008,Gujranwala,2024-03-09,Converted,30
+LEAD-0839,CUST-0493,B2B Outreach,EMP-007,Sialkot,2024-09-21,Quoted,50
+LEAD-0840,CUST-0123,Referral,EMP-009,Gujranwala,2025-08-12,Quoted,5
+LEAD-0841,CUST-0060,Google Search,EMP-006,Faisalabad,2025-04-17,Converted,50
+LEAD-0842,CUST-0055,Referral,EMP-006,Islamabad,2025-03-05,Quoted,50
+LEAD-0843,CUST-0299,B2B Outreach,EMP-011,Multan,2024-03-19,Converted,30
+LEAD-0844,CUST-0188,Facebook/Instagram Ads,EMP-010,Rawalpindi,2024-06-20,Lost,30
+LEAD-0845,CUST-0309,Referral,EMP-011,Multan,2025-01-06,New,5
+LEAD-0846,CUST-0148,Facebook/Instagram Ads,EMP-003,Quetta,2025-06-14,Lost,15
+LEAD-0847,CUST-0422,Referral,EMP-015,Multan,2024-06-15,Lost,5
+LEAD-0848,CUST-0227,Google Search,EMP-013,Rawalpindi,2025-07-26,Converted,30
+LEAD-0849,CUST-0539,B2B Outreach,EMP-012,Sialkot,2025-07-18,Lost,50
+LEAD-0850,CUST-0079,Facebook/Instagram Ads,EMP-014,Karachi,2024-05-14,Quoted,5
+LEAD-0851,CUST-0372,Google Search,EMP-014,Hyderabad,2025-03-28,Quoted,30
+LEAD-0852,CUST-0351,Google Search,EMP-012,Quetta,2024-11-07,Lost,5
+LEAD-0853,CUST-0228,Google Search,EMP-014,Sialkot,2024-05-25,Lost,50
+LEAD-0854,CUST-0215,Google Search,EMP-002,Rawalpindi,2025-03-11,Converted,50
+LEAD-0855,CUST-0496,Walk-in,EMP-001,Karachi,2024-07-20,Converted,5
+LEAD-0856,CUST-0526,B2B Outreach,EMP-001,Lahore,2025-04-25,Lost,5
+LEAD-0857,CUST-0309,Facebook/Instagram Ads,EMP-013,Faisalabad,2024-04-08,Converted,5
+LEAD-0858,CUST-0205,Google Search,EMP-011,Bahawalpur,2024-12-25,Converted,5
+LEAD-0859,CUST-0285,B2B Outreach,EMP-006,Karachi,2024-12-26,Converted,10
+LEAD-0860,CUST-0248,B2B Outreach,EMP-010,Quetta,2024-03-10,Lost,5
+LEAD-0861,CUST-0542,Google Search,EMP-012,Bahawalpur,2024-07-15,Lost,15
+LEAD-0862,CUST-0551,Facebook/Instagram Ads,EMP-012,Islamabad,2024-04-11,New,10
+LEAD-0863,CUST-0487,Referral,EMP-012,Quetta,2025-08-26,New,10
+LEAD-0864,CUST-0110,Google Search,EMP-014,Hyderabad,2024-12-29,Lost,20
+LEAD-0865,CUST-0234,Walk-in,EMP-002,Peshawar,2024-11-17,Converted,5
+LEAD-0866,CUST-0140,Walk-in,EMP-013,Hyderabad,2025-01-04,Converted,50
+LEAD-0867,CUST-0042,Facebook/Instagram Ads,EMP-006,Faisalabad,2025-05-20,Quoted,5
+LEAD-0868,CUST-0320,Walk-in,EMP-004,Peshawar,2025-07-21,Converted,20
+LEAD-0869,CUST-0439,Google Search,EMP-014,Faisalabad,2024-03-12,New,20
+LEAD-0870,CUST-0014,Walk-in,EMP-011,Gujranwala,2024-04-17,Quoted,20
+LEAD-0871,CUST-0088,Facebook/Instagram Ads,EMP-003,Hyderabad,2025-02-08,Quoted,20
+LEAD-0872,CUST-0105,Google Search,EMP-002,Sialkot,2025-01-07,Lost,10
+LEAD-0873,CUST-0414,Facebook/Instagram Ads,EMP-004,Multan,2025-03-10,Converted,50
+LEAD-0874,CUST-0596,B2B Outreach,EMP-005,Hyderabad,2025-10-21,Converted,20
+LEAD-0875,CUST-0415,Walk-in,EMP-009,Multan,2024-10-12,Quoted,10
+LEAD-0876,CUST-0257,Walk-in,EMP-008,Hyderabad,2024-08-24,Converted,50
+LEAD-0877,CUST-0055,Facebook/Instagram Ads,EMP-008,Islamabad,2024-01-28,Converted,10
+LEAD-0878,CUST-0335,Google Search,EMP-005,Peshawar,2025-09-28,Lost,30
+LEAD-0879,CUST-0533,Walk-in,EMP-013,Karachi,2025-04-22,Lost,10
+LEAD-0880,CUST-0503,B2B Outreach,EMP-005,Faisalabad,2025-07-09,Lost,15
+LEAD-0881,CUST-0033,Walk-in,EMP-015,Quetta,2024-05-01,Quoted,20
+LEAD-0882,CUST-0386,Walk-in,EMP-008,Hyderabad,2024-02-06,Converted,5
+LEAD-0883,CUST-0311,Google Search,EMP-008,Islamabad,2025-03-17,Quoted,10
+LEAD-0884,CUST-0500,Facebook/Instagram Ads,EMP-010,Faisalabad,2025-05-17,Lost,50
+LEAD-0885,CUST-0586,Walk-in,EMP-008,Quetta,2025-07-29,Lost,10
+LEAD-0886,CUST-0270,Walk-in,EMP-010,Quetta,2025-01-21,Converted,30
+LEAD-0887,CUST-0292,Referral,EMP-001,Gujranwala,2024-01-29,Quoted,30
+LEAD-0888,CUST-0376,Referral,EMP-013,Lahore,2025-08-20,Converted,5
+LEAD-0889,CUST-0100,Walk-in,EMP-006,Gujranwala,2024-12-31,Quoted,20
+LEAD-0890,CUST-0251,Google Search,EMP-004,Multan,2025-10-25,Converted,15
+LEAD-0891,CUST-0068,Referral,EMP-002,Bahawalpur,2024-12-11,Converted,10
+LEAD-0892,CUST-0039,Walk-in,EMP-011,Lahore,2025-03-08,Quoted,30
+LEAD-0893,CUST-0274,Facebook/Instagram Ads,EMP-012,Quetta,2025-04-25,New,30
+LEAD-0894,CUST-0387,B2B Outreach,EMP-007,Lahore,2024-11-26,New,30
+LEAD-0895,CUST-0103,Google Search,EMP-006,Karachi,2025-05-23,Lost,30
+LEAD-0896,CUST-0307,Referral,EMP-007,Gujranwala,2024-07-25,Quoted,20
+LEAD-0897,CUST-0078,B2B Outreach,EMP-004,Gujranwala,2024-10-21,Lost,15
+LEAD-0898,CUST-0588,Walk-in,EMP-013,Lahore,2024-08-19,Converted,30
+LEAD-0899,CUST-0593,Facebook/Instagram Ads,EMP-010,Sialkot,2024-12-10,New,15
+LEAD-0900,CUST-0544,Walk-in,EMP-007,Karachi,2024-08-02,Quoted,15
+LEAD-0901,CUST-0310,B2B Outreach,EMP-013,Karachi,2024-11-03,Lost,20
+LEAD-0902,CUST-0205,Walk-in,EMP-007,Gujranwala,2024-09-14,Quoted,30
+LEAD-0903,CUST-0561,Google Search,EMP-015,Quetta,2024-01-20,Quoted,50
+LEAD-0904,CUST-0192,B2B Outreach,EMP-008,Sialkot,2024-08-06,Quoted,50
+LEAD-0905,CUST-0275,B2B Outreach,EMP-013,Sialkot,2025-09-21,New,20
+LEAD-0906,CUST-0062,B2B Outreach,EMP-004,Bahawalpur,2025-01-08,Lost,20
+LEAD-0907,CUST-0308,Walk-in,EMP-007,Islamabad,2024-11-22,Converted,5
+LEAD-0908,CUST-0423,Referral,EMP-014,Gujranwala,2024-10-20,Converted,50
+LEAD-0909,CUST-0242,Walk-in,EMP-004,Islamabad,2024-04-26,Converted,10
+LEAD-0910,CUST-0318,Walk-in,EMP-008,Rawalpindi,2025-07-27,Converted,20
+LEAD-0911,CUST-0038,Google Search,EMP-003,Peshawar,2024-10-06,Lost,10
+LEAD-0912,CUST-0285,B2B Outreach,EMP-003,Lahore,2025-10-21,Converted,5
+LEAD-0913,CUST-0021,Facebook/Instagram Ads,EMP-014,Sialkot,2024-03-26,Quoted,15
+LEAD-0914,CUST-0066,Walk-in,EMP-015,Bahawalpur,2025-01-07,Converted,50
+LEAD-0915,CUST-0407,Google Search,EMP-004,Gujranwala,2024-04-24,New,30
+LEAD-0916,CUST-0124,B2B Outreach,EMP-011,Sialkot,2025-08-17,Quoted,30
+LEAD-0917,CUST-0093,Google Search,EMP-010,Faisalabad,2024-05-05,Quoted,15
+LEAD-0918,CUST-0400,Google Search,EMP-015,Multan,2025-03-09,Lost,10
+LEAD-0919,CUST-0220,Referral,EMP-008,Islamabad,2025-02-22,Converted,15
+LEAD-0920,CUST-0547,Referral,EMP-012,Bahawalpur,2024-04-25,Converted,15
+LEAD-0921,CUST-0253,Referral,EMP-015,Quetta,2024-05-28,Quoted,15
+LEAD-0922,CUST-0316,Facebook/Instagram Ads,EMP-011,Hyderabad,2025-09-12,Lost,5
+LEAD-0923,CUST-0056,Google Search,EMP-005,Sialkot,2025-07-19,Lost,20
+LEAD-0924,CUST-0372,Facebook/Instagram Ads,EMP-009,Faisalabad,2024-08-30,Lost,20
+LEAD-0925,CUST-0403,Referral,EMP-005,Peshawar,2024-04-02,Converted,10
+LEAD-0926,CUST-0165,Walk-in,EMP-011,Faisalabad,2024-11-20,Converted,50
+LEAD-0927,CUST-0281,Facebook/Instagram Ads,EMP-014,Peshawar,2025-05-18,Lost,20
+LEAD-0928,CUST-0341,Walk-in,EMP-015,Sialkot,2024-04-12,Quoted,10
+LEAD-0929,CUST-0068,Referral,EMP-007,Sialkot,2025-09-08,Converted,50
+LEAD-0930,CUST-0465,Facebook/Instagram Ads,EMP-013,Quetta,2024-02-23,Lost,50
+LEAD-0931,CUST-0455,Google Search,EMP-001,Gujranwala,2025-02-14,Converted,10
+LEAD-0932,CUST-0590,Facebook/Instagram Ads,EMP-002,Gujranwala,2024-06-10,Converted,10
+LEAD-0933,CUST-0134,B2B Outreach,EMP-011,Quetta,2025-02-24,Lost,15
+LEAD-0934,CUST-0137,Referral,EMP-003,Hyderabad,2025-08-30,Quoted,15
+LEAD-0935,CUST-0425,Referral,EMP-003,Faisalabad,2025-02-06,Converted,20
+LEAD-0936,CUST-0024,B2B Outreach,EMP-011,Bahawalpur,2025-09-18,Converted,50
+LEAD-0937,CUST-0474,Google Search,EMP-005,Rawalpindi,2024-06-21,New,5
+LEAD-0938,CUST-0267,Google Search,EMP-002,Peshawar,2025-01-11,Lost,10
+LEAD-0939,CUST-0539,Walk-in,EMP-013,Bahawalpur,2025-04-09,Converted,50
+LEAD-0940,CUST-0209,Google Search,EMP-014,Hyderabad,2024-09-29,Converted,15
+LEAD-0941,CUST-0134,Walk-in,EMP-014,Sialkot,2024-07-30,Quoted,30
+LEAD-0942,CUST-0290,Google Search,EMP-007,Rawalpindi,2024-07-03,New,20
+LEAD-0943,CUST-0269,Google Search,EMP-010,Islamabad,2025-04-06,Converted,10
+LEAD-0944,CUST-0470,Facebook/Instagram Ads,EMP-001,Multan,2025-04-25,Lost,10
+LEAD-0945,CUST-0408,Google Search,EMP-012,Multan,2025-01-27,New,50
+LEAD-0946,CUST-0263,Facebook/Instagram Ads,EMP-002,Peshawar,2025-07-24,Lost,5
+LEAD-0947,CUST-0241,Walk-in,EMP-015,Lahore,2024-12-28,Quoted,30
+LEAD-0948,CUST-0047,Facebook/Instagram Ads,EMP-005,Gujranwala,2025-05-31,New,30
+LEAD-0949,CUST-0405,Referral,EMP-003,Peshawar,2025-07-26,Converted,5
+LEAD-0950,CUST-0174,B2B Outreach,EMP-008,Bahawalpur,2024-12-13,Converted,20
+LEAD-0951,CUST-0544,Walk-in,EMP-003,Islamabad,2024-09-23,Converted,5
+LEAD-0952,CUST-0131,Walk-in,EMP-014,Multan,2024-10-14,Converted,50
+LEAD-0953,CUST-0290,Referral,EMP-010,Multan,2024-09-27,New,30
+LEAD-0954,CUST-0169,Referral,EMP-012,Multan,2025-05-18,Quoted,10
+LEAD-0955,CUST-0451,Facebook/Instagram Ads,EMP-004,Quetta,2024-06-01,New,5
+LEAD-0956,CUST-0482,Referral,EMP-003,Rawalpindi,2025-04-23,Converted,20
+LEAD-0957,CUST-0507,Facebook/Instagram Ads,EMP-008,Karachi,2024-12-31,New,50
+LEAD-0958,CUST-0505,Facebook/Instagram Ads,EMP-014,Quetta,2024-05-31,Quoted,5
+LEAD-0959,CUST-0291,Google Search,EMP-014,Multan,2024-06-21,Converted,50
+LEAD-0960,CUST-0577,B2B Outreach,EMP-004,Quetta,2025-08-20,Lost,5
+LEAD-0961,CUST-0185,Walk-in,EMP-015,Quetta,2024-03-19,Lost,10
+LEAD-0962,CUST-0337,Facebook/Instagram Ads,EMP-005,Hyderabad,2024-05-04,Lost,20
+LEAD-0963,CUST-0109,Referral,EMP-003,Multan,2024-01-30,Lost,5
+LEAD-0964,CUST-0492,Walk-in,EMP-011,Hyderabad,2024-10-02,Lost,30
+LEAD-0965,CUST-0045,B2B Outreach,EMP-008,Gujranwala,2024-11-28,Converted,50
+LEAD-0966,CUST-0583,Google Search,EMP-004,Sialkot,2024-02-19,New,50
+LEAD-0967,CUST-0057,Facebook/Instagram Ads,EMP-009,Faisalabad,2025-09-08,Converted,20
+LEAD-0968,CUST-0183,Google Search,EMP-013,Karachi,2025-02-12,Quoted,5
+LEAD-0969,CUST-0167,Walk-in,EMP-013,Lahore,2025-02-16,New,15
+LEAD-0970,CUST-0158,Facebook/Instagram Ads,EMP-005,Gujranwala,2025-05-17,Lost,20
+LEAD-0971,CUST-0318,B2B Outreach,EMP-003,Sialkot,2025-01-02,Lost,50
+LEAD-0972,CUST-0525,Google Search,EMP-008,Karachi,2025-04-01,Lost,20
+LEAD-0973,CUST-0434,Facebook/Instagram Ads,EMP-013,Hyderabad,2025-03-08,Converted,15
+LEAD-0974,CUST-0437,Facebook/Instagram Ads,EMP-001,Bahawalpur,2025-06-09,Converted,15
+LEAD-0975,CUST-0159,Walk-in,EMP-009,Hyderabad,2025-10-06,Lost,50
+LEAD-0976,CUST-0480,Walk-in,EMP-002,Quetta,2025-05-04,Converted,15
+LEAD-0977,CUST-0308,Google Search,EMP-009,Islamabad,2025-03-13,New,15
+LEAD-0978,CUST-0079,Facebook/Instagram Ads,EMP-009,Bahawalpur,2024-04-20,Converted,30
+LEAD-0979,CUST-0476,B2B Outreach,EMP-014,Peshawar,2024-09-16,Quoted,15
+LEAD-0980,CUST-0516,Facebook/Instagram Ads,EMP-002,Faisalabad,2025-11-08,Lost,20
+LEAD-0981,CUST-0403,Facebook/Instagram Ads,EMP-002,Islamabad,2025-03-02,Lost,50
+LEAD-0982,CUST-0466,Walk-in,EMP-010,Faisalabad,2024-09-28,Converted,15
+LEAD-0983,CUST-0081,B2B Outreach,EMP-005,Islamabad,2024-04-18,Converted,20
+LEAD-0984,CUST-0405,Facebook/Instagram Ads,EMP-001,Quetta,2024-06-24,Converted,50
+LEAD-0985,CUST-0415,B2B Outreach,EMP-012,Hyderabad,2025-05-13,Quoted,15
+LEAD-0986,CUST-0370,Walk-in,EMP-013,Bahawalpur,2024-11-05,Lost,5
+LEAD-0987,CUST-0196,Facebook/Instagram Ads,EMP-014,Islamabad,2024-01-17,Converted,50
+LEAD-0988,CUST-0215,Walk-in,EMP-011,Rawalpindi,2024-05-28,New,50
+LEAD-0989,CUST-0552,Google Search,EMP-002,Rawalpindi,2024-11-04,Quoted,20
+LEAD-0990,CUST-0023,Facebook/Instagram Ads,EMP-003,Islamabad,2024-06-05,Quoted,50
+LEAD-0991,CUST-0497,Walk-in,EMP-001,Sialkot,2025-04-05,Quoted,30
+LEAD-0992,CUST-0584,Walk-in,EMP-001,Rawalpindi,2024-12-07,Converted,5
+LEAD-0993,CUST-0443,Walk-in,EMP-014,Karachi,2025-05-22,Lost,50
+LEAD-0994,CUST-0568,Referral,EMP-001,Bahawalpur,2025-05-14,Lost,20
+LEAD-0995,CUST-0500,Google Search,EMP-012,Hyderabad,2024-03-03,Quoted,30
+LEAD-0996,CUST-0324,B2B Outreach,EMP-002,Lahore,2024-10-01,Quoted,50
+LEAD-0997,CUST-0120,Walk-in,EMP-010,Peshawar,2025-10-23,New,15
+LEAD-0998,CUST-0022,Google Search,EMP-005,Hyderabad,2024-07-15,Lost,20
+LEAD-0999,CUST-0520,Google Search,EMP-010,Multan,2024-12-13,Quoted,30
+LEAD-1000,CUST-0135,Referral,EMP-012,Sialkot,2025-02-03,Lost,20
+LEAD-1001,CUST-0369,Walk-in,EMP-013,Gujranwala,2024-06-14,Lost,30
+LEAD-1002,CUST-0089,Walk-in,EMP-003,Rawalpindi,2024-06-26,Converted,10
+LEAD-1003,CUST-0104,Walk-in,EMP-008,Islamabad,2024-11-06,Lost,10
+LEAD-1004,CUST-0019,Referral,EMP-015,Rawalpindi,2024-09-24,Quoted,15
+LEAD-1005,CUST-0516,Facebook/Instagram Ads,EMP-013,Gujranwala,2024-03-06,Converted,15
+LEAD-1006,CUST-0233,Facebook/Instagram Ads,EMP-009,Peshawar,2024-08-17,Converted,20
+LEAD-1007,CUST-0364,Facebook/Instagram Ads,EMP-013,Faisalabad,2025-07-24,New,15
+LEAD-1008,CUST-0528,B2B Outreach,EMP-011,Islamabad,2024-04-16,New,50
+LEAD-1009,CUST-0449,Walk-in,EMP-014,Lahore,2024-04-23,New,5
+LEAD-1010,CUST-0105,B2B Outreach,EMP-001,Bahawalpur,2025-06-03,Lost,5
+LEAD-1011,CUST-0211,Referral,EMP-003,Islamabad,2024-10-26,Lost,50
+LEAD-1012,CUST-0511,Facebook/Instagram Ads,EMP-003,Hyderabad,2025-10-24,Lost,15
+LEAD-1013,CUST-0126,Google Search,EMP-008,Multan,2025-03-01,Lost,5
+LEAD-1014,CUST-0486,Referral,EMP-005,Rawalpindi,2025-06-01,Lost,10
+LEAD-1015,CUST-0425,Referral,EMP-011,Karachi,2025-11-11,Converted,10
+LEAD-1016,CUST-0543,Walk-in,EMP-013,Islamabad,2024-08-21,Lost,10
+LEAD-1017,CUST-0420,Walk-in,EMP-014,Peshawar,2025-06-12,Quoted,50
+LEAD-1018,CUST-0454,Google Search,EMP-013,Multan,2024-01-11,New,50
+LEAD-1019,CUST-0087,Referral,EMP-006,Quetta,2025-02-15,New,10
+LEAD-1020,CUST-0038,Google Search,EMP-015,Peshawar,2025-08-11,Converted,5
+LEAD-1021,CUST-0533,Referral,EMP-007,Gujranwala,2025-02-15,New,50
+LEAD-1022,CUST-0312,Referral,EMP-015,Sialkot,2024-12-18,Quoted,5
+LEAD-1023,CUST-0151,Walk-in,EMP-008,Faisalabad,2025-10-21,New,10
+LEAD-1024,CUST-0453,Referral,EMP-015,Quetta,2025-10-26,Lost,20
+LEAD-1025,CUST-0087,Facebook/Instagram Ads,EMP-009,Rawalpindi,2024-12-08,New,20
+LEAD-1026,CUST-0130,B2B Outreach,EMP-009,Sialkot,2024-10-17,Lost,10
+LEAD-1027,CUST-0320,B2B Outreach,EMP-006,Karachi,2025-10-12,Quoted,10
+LEAD-1028,CUST-0553,B2B Outreach,EMP-005,Lahore,2024-09-04,Converted,15
+LEAD-1029,CUST-0518,Facebook/Instagram Ads,EMP-012,Sialkot,2024-03-02,Quoted,15
+LEAD-1030,CUST-0363,Facebook/Instagram Ads,EMP-001,Faisalabad,2025-10-28,Lost,5
+LEAD-1031,CUST-0006,Walk-in,EMP-006,Hyderabad,2024-08-29,Converted,50
+LEAD-1032,CUST-0547,B2B Outreach,EMP-004,Bahawalpur,2024-12-24,Quoted,15
+LEAD-1033,CUST-0587,Google Search,EMP-012,Faisalabad,2025-01-21,Lost,30
+LEAD-1034,CUST-0336,B2B Outreach,EMP-010,Sialkot,2024-07-16,Converted,15
+LEAD-1035,CUST-0436,Walk-in,EMP-002,Hyderabad,2024-04-04,Converted,5
+LEAD-1036,CUST-0488,Google Search,EMP-008,Peshawar,2024-03-20,New,15
+LEAD-1037,CUST-0573,B2B Outreach,EMP-013,Gujranwala,2025-02-08,Quoted,15
+LEAD-1038,CUST-0434,Walk-in,EMP-012,Bahawalpur,2025-05-16,Quoted,50
+LEAD-1039,CUST-0148,B2B Outreach,EMP-003,Peshawar,2025-05-11,Lost,50
+LEAD-1040,CUST-0526,B2B Outreach,EMP-002,Hyderabad,2024-08-05,Converted,20
+LEAD-1041,CUST-0161,B2B Outreach,EMP-006,Hyderabad,2024-05-01,Converted,30
+LEAD-1042,CUST-0379,B2B Outreach,EMP-005,Peshawar,2024-02-11,Converted,30
+LEAD-1043,CUST-0313,Referral,EMP-005,Islamabad,2024-10-28,Converted,20
+LEAD-1044,CUST-0146,B2B Outreach,EMP-007,Lahore,2024-02-19,Lost,15
+LEAD-1045,CUST-0501,Facebook/Instagram Ads,EMP-002,Faisalabad,2025-07-14,Converted,15
+LEAD-1046,CUST-0428,Walk-in,EMP-010,Karachi,2024-11-13,New,30
+LEAD-1047,CUST-0387,Walk-in,EMP-014,Hyderabad,2025-09-12,New,10
+LEAD-1048,CUST-0472,Walk-in,EMP-011,Islamabad,2025-04-04,Quoted,10
+LEAD-1049,CUST-0420,Walk-in,EMP-004,Sialkot,2025-02-08,Converted,15
+LEAD-1050,CUST-0454,Referral,EMP-011,Quetta,2024-03-31,Converted,10
+LEAD-1051,CUST-0317,B2B Outreach,EMP-011,Sialkot,2024-05-06,Converted,50
+LEAD-1052,CUST-0555,B2B Outreach,EMP-013,Quetta,2024-02-24,Converted,30
+LEAD-1053,CUST-0488,B2B Outreach,EMP-015,Quetta,2024-01-20,Converted,5
+LEAD-1054,CUST-0185,Facebook/Instagram Ads,EMP-005,Gujranwala,2024-07-29,New,10
+LEAD-1055,CUST-0594,Walk-in,EMP-002,Sialkot,2025-06-30,Lost,30
+LEAD-1056,CUST-0047,Walk-in,EMP-014,Multan,2024-01-24,Quoted,15
+LEAD-1057,CUST-0025,B2B Outreach,EMP-006,Peshawar,2025-01-26,Converted,15
+LEAD-1058,CUST-0102,B2B Outreach,EMP-003,Karachi,2024-10-19,Converted,10
+LEAD-1059,CUST-0092,Google Search,EMP-005,Islamabad,2025-02-21,Converted,50
+LEAD-1060,CUST-0334,Google Search,EMP-001,Islamabad,2024-02-29,Converted,15
+LEAD-1061,CUST-0146,Walk-in,EMP-015,Peshawar,2024-11-27,Converted,15
+LEAD-1062,CUST-0124,Facebook/Instagram Ads,EMP-004,Peshawar,2024-09-02,New,30
+LEAD-1063,CUST-0521,B2B Outreach,EMP-007,Bahawalpur,2024-04-27,Converted,15
+LEAD-1064,CUST-0567,Walk-in,EMP-002,Lahore,2025-05-10,Converted,5
+LEAD-1065,CUST-0020,Referral,EMP-009,Peshawar,2025-08-23,Lost,50
+LEAD-1066,CUST-0569,Google Search,EMP-005,Karachi,2025-08-04,Converted,20
+LEAD-1067,CUST-0513,Google Search,EMP-013,Hyderabad,2024-05-25,Converted,15
+LEAD-1068,CUST-0252,B2B Outreach,EMP-007,Quetta,2025-07-22,New,20
+LEAD-1069,CUST-0476,B2B Outreach,EMP-005,Lahore,2025-10-30,Converted,10
+LEAD-1070,CUST-0494,Referral,EMP-010,Lahore,2024-09-13,Converted,50
+LEAD-1071,CUST-0218,B2B Outreach,EMP-014,Peshawar,2025-06-06,New,15
+LEAD-1072,CUST-0547,B2B Outreach,EMP-002,Lahore,2024-11-03,Converted,5
+LEAD-1073,CUST-0144,B2B Outreach,EMP-005,Peshawar,2025-03-18,Lost,10
+LEAD-1074,CUST-0326,Referral,EMP-011,Bahawalpur,2024-09-24,Quoted,50
+LEAD-1075,CUST-0330,Referral,EMP-004,Hyderabad,2025-04-15,Converted,30
+LEAD-1076,CUST-0137,Facebook/Instagram Ads,EMP-010,Multan,2025-05-02,Converted,5
+LEAD-1077,CUST-0424,B2B Outreach,EMP-015,Lahore,2025-05-15,Lost,20
+LEAD-1078,CUST-0080,B2B Outreach,EMP-001,Quetta,2025-03-31,Converted,50
+LEAD-1079,CUST-0386,B2B Outreach,EMP-006,Karachi,2025-01-31,Quoted,10
+LEAD-1080,CUST-0128,Walk-in,EMP-006,Sialkot,2024-07-16,New,20
+LEAD-1081,CUST-0021,Referral,EMP-011,Lahore,2025-01-01,Converted,10
+LEAD-1082,CUST-0311,Google Search,EMP-004,Karachi,2025-05-20,Lost,15
+LEAD-1083,CUST-0215,Facebook/Instagram Ads,EMP-004,Lahore,2025-10-15,Converted,20
+LEAD-1084,CUST-0583,B2B Outreach,EMP-008,Karachi,2024-06-23,New,30
+LEAD-1085,CUST-0580,B2B Outreach,EMP-010,Rawalpindi,2024-06-28,Lost,5
+LEAD-1086,CUST-0067,Google Search,EMP-005,Bahawalpur,2025-08-06,Converted,10
+LEAD-1087,CUST-0281,Google Search,EMP-014,Quetta,2024-01-24,Lost,50
+LEAD-1088,CUST-0259,B2B Outreach,EMP-015,Gujranwala,2025-04-09,Quoted,5
+LEAD-1089,CUST-0054,Referral,EMP-007,Peshawar,2025-02-20,Lost,15
+LEAD-1090,CUST-0478,Walk-in,EMP-006,Karachi,2025-06-13,Lost,5
+LEAD-1091,CUST-0285,Walk-in,EMP-009,Sialkot,2025-04-04,Converted,15
+LEAD-1092,CUST-0343,Facebook/Instagram Ads,EMP-015,Lahore,2025-08-08,Quoted,5
+LEAD-1093,CUST-0434,Facebook/Instagram Ads,EMP-015,Sialkot,2024-09-12,Converted,10
+LEAD-1094,CUST-0065,Facebook/Instagram Ads,EMP-001,Islamabad,2025-05-06,Converted,20
+LEAD-1095,CUST-0343,Referral,EMP-004,Lahore,2024-04-20,Lost,20
+LEAD-1096,CUST-0056,Referral,EMP-009,Rawalpindi,2024-08-30,New,5
+LEAD-1097,CUST-0098,Walk-in,EMP-010,Bahawalpur,2024-05-07,Lost,5
+LEAD-1098,CUST-0387,Referral,EMP-015,Lahore,2024-03-07,New,10
+LEAD-1099,CUST-0453,Facebook/Instagram Ads,EMP-005,Lahore,2025-09-17,New,50
+LEAD-1100,CUST-0058,B2B Outreach,EMP-001,Peshawar,2024-10-28,Converted,20
+LEAD-1101,CUST-0421,Google Search,EMP-014,Peshawar,2025-09-05,Converted,50
+LEAD-1102,CUST-0394,Walk-in,EMP-013,Bahawalpur,2025-03-14,Converted,30
+LEAD-1103,CUST-0027,Walk-in,EMP-009,Bahawalpur,2024-12-02,Converted,30
+LEAD-1104,CUST-0013,B2B Outreach,EMP-012,Rawalpindi,2024-03-10,Converted,30
+LEAD-1105,CUST-0130,B2B Outreach,EMP-005,Rawalpindi,2024-12-29,New,20
+LEAD-1106,CUST-0456,Google Search,EMP-004,Hyderabad,2024-05-20,Lost,5
+LEAD-1107,CUST-0599,Walk-in,EMP-009,Lahore,2025-10-29,Converted,15
+LEAD-1108,CUST-0555,Google Search,EMP-003,Faisalabad,2025-04-25,Lost,15
+LEAD-1109,CUST-0378,Facebook/Instagram Ads,EMP-009,Bahawalpur,2025-08-23,Quoted,50
+LEAD-1110,CUST-0244,B2B Outreach,EMP-014,Gujranwala,2025-07-26,Converted,5
+LEAD-1111,CUST-0206,Google Search,EMP-013,Peshawar,2024-03-11,Quoted,15
+LEAD-1112,CUST-0479,B2B Outreach,EMP-012,Rawalpindi,2024-12-05,Lost,30
+LEAD-1113,CUST-0307,Walk-in,EMP-006,Bahawalpur,2024-06-15,New,5
+LEAD-1114,CUST-0044,Walk-in,EMP-004,Hyderabad,2024-01-04,New,50
+LEAD-1115,CUST-0478,B2B Outreach,EMP-004,Rawalpindi,2024-09-01,Lost,20
+LEAD-1116,CUST-0340,Walk-in,EMP-004,Sialkot,2025-02-13,Lost,10
+LEAD-1117,CUST-0076,Referral,EMP-001,Lahore,2025-07-22,Quoted,5
+LEAD-1118,CUST-0200,B2B Outreach,EMP-015,Islamabad,2025-01-03,Converted,5
+LEAD-1119,CUST-0291,Google Search,EMP-004,Lahore,2024-09-25,Converted,50
+LEAD-1120,CUST-0568,Google Search,EMP-003,Islamabad,2024-07-19,Quoted,5
+LEAD-1121,CUST-0104,Facebook/Instagram Ads,EMP-014,Islamabad,2024-05-20,Lost,20
+LEAD-1122,CUST-0114,Referral,EMP-015,Gujranwala,2024-08-03,Lost,15
+LEAD-1123,CUST-0382,Google Search,EMP-009,Hyderabad,2025-09-30,Converted,20
+LEAD-1124,CUST-0148,Google Search,EMP-013,Sialkot,2024-07-13,Converted,10
+LEAD-1125,CUST-0384,Referral,EMP-010,Quetta,2025-03-15,Quoted,50
+LEAD-1126,CUST-0194,B2B Outreach,EMP-005,Rawalpindi,2024-06-01,New,15
+LEAD-1127,CUST-0287,Google Search,EMP-014,Rawalpindi,2025-06-04,Converted,30
+LEAD-1128,CUST-0084,Walk-in,EMP-013,Hyderabad,2025-11-10,Converted,30
+LEAD-1129,CUST-0398,B2B Outreach,EMP-006,Karachi,2025-05-25,Converted,30
+LEAD-1130,CUST-0383,B2B Outreach,EMP-012,Hyderabad,2025-05-09,Converted,50
+LEAD-1131,CUST-0596,Walk-in,EMP-011,Hyderabad,2025-08-20,Quoted,50
+LEAD-1132,CUST-0208,Walk-in,EMP-014,Lahore,2024-08-28,Converted,20
+LEAD-1133,CUST-0387,B2B Outreach,EMP-003,Rawalpindi,2025-01-18,Converted,15
+LEAD-1134,CUST-0087,Referral,EMP-008,Quetta,2025-06-15,Converted,15
+LEAD-1135,CUST-0477,B2B Outreach,EMP-010,Rawalpindi,2024-12-10,Lost,20
+LEAD-1136,CUST-0419,Referral,EMP-013,Hyderabad,2025-05-24,Quoted,15
+LEAD-1137,CUST-0184,Walk-in,EMP-004,Faisalabad,2024-09-28,Quoted,50
+LEAD-1138,CUST-0085,Referral,EMP-014,Karachi,2025-05-28,Quoted,30
+LEAD-1139,CUST-0284,Google Search,EMP-002,Quetta,2024-05-01,Lost,5
+LEAD-1140,CUST-0206,Referral,EMP-004,Multan,2024-12-03,Converted,15
+LEAD-1141,CUST-0282,Google Search,EMP-012,Faisalabad,2025-09-10,Lost,10
+LEAD-1142,CUST-0268,Facebook/Instagram Ads,EMP-013,Sialkot,2024-11-02,Lost,15
+LEAD-1143,CUST-0414,Walk-in,EMP-014,Multan,2025-08-16,Lost,50
+LEAD-1144,CUST-0525,Google Search,EMP-014,Lahore,2025-02-11,Quoted,10
+LEAD-1145,CUST-0215,Walk-in,EMP-004,Rawalpindi,2025-06-12,Lost,30
+LEAD-1146,CUST-0473,Referral,EMP-013,Quetta,2024-03-28,Lost,15
+LEAD-1147,CUST-0428,Google Search,EMP-008,Rawalpindi,2025-04-05,Quoted,30
+LEAD-1148,CUST-0592,Google Search,EMP-005,Lahore,2024-01-10,Quoted,20
+LEAD-1149,CUST-0348,Google Search,EMP-007,Gujranwala,2025-03-11,Lost,50
+LEAD-1150,CUST-0551,Referral,EMP-006,Peshawar,2025-08-24,Lost,5
+LEAD-1151,CUST-0143,Google Search,EMP-006,Bahawalpur,2025-08-04,Lost,50
+LEAD-1152,CUST-0588,Walk-in,EMP-007,Bahawalpur,2024-07-28,New,20
+LEAD-1153,CUST-0193,Walk-in,EMP-002,Karachi,2024-12-02,Quoted,30
+LEAD-1154,CUST-0312,Facebook/Instagram Ads,EMP-003,Hyderabad,2024-04-16,Lost,50
+LEAD-1155,CUST-0501,Facebook/Instagram Ads,EMP-003,Quetta,2024-07-22,Converted,5
+LEAD-1156,CUST-0239,Referral,EMP-011,Peshawar,2025-06-20,Converted,5
+LEAD-1157,CUST-0531,Facebook/Instagram Ads,EMP-003,Hyderabad,2024-11-30,Converted,20
+LEAD-1158,CUST-0114,Google Search,EMP-009,Peshawar,2025-03-04,Converted,20
+LEAD-1159,CUST-0212,Google Search,EMP-014,Sialkot,2024-07-29,Converted,15
+LEAD-1160,CUST-0487,Google Search,EMP-010,Peshawar,2025-08-11,Lost,15
+LEAD-1161,CUST-0470,Referral,EMP-004,Bahawalpur,2024-01-08,Converted,10
+LEAD-1162,CUST-0409,B2B Outreach,EMP-013,Hyderabad,2024-09-09,Converted,30
+LEAD-1163,CUST-0503,Walk-in,EMP-008,Multan,2025-08-12,New,5
+LEAD-1164,CUST-0468,Referral,EMP-012,Sialkot,2024-10-31,Converted,20
+LEAD-1165,CUST-0180,Walk-in,EMP-004,Bahawalpur,2024-07-02,Lost,30
+LEAD-1166,CUST-0394,Google Search,EMP-012,Sialkot,2025-08-05,Quoted,5
+LEAD-1167,CUST-0045,Google Search,EMP-015,Peshawar,2024-06-10,Lost,15
+LEAD-1168,CUST-0069,Google Search,EMP-015,Gujranwala,2025-05-20,Quoted,20
+LEAD-1169,CUST-0378,Facebook/Instagram Ads,EMP-013,Quetta,2024-04-17,Converted,30
+LEAD-1170,CUST-0169,Referral,EMP-004,Multan,2025-06-02,Quoted,5
+LEAD-1171,CUST-0473,Walk-in,EMP-006,Hyderabad,2025-02-12,Converted,10
+LEAD-1172,CUST-0257,Facebook/Instagram Ads,EMP-012,Peshawar,2024-05-19,Converted,15
+LEAD-1173,CUST-0497,Walk-in,EMP-002,Gujranwala,2024-03-25,Lost,30
+LEAD-1174,CUST-0449,Google Search,EMP-008,Gujranwala,2024-10-12,Converted,10
+LEAD-1175,CUST-0103,Google Search,EMP-005,Islamabad,2024-05-07,Lost,30
+LEAD-1176,CUST-0080,Facebook/Instagram Ads,EMP-011,Sialkot,2024-10-06,Quoted,10
+LEAD-1177,CUST-0222,Facebook/Instagram Ads,EMP-015,Hyderabad,2025-06-29,Quoted,10
+LEAD-1178,CUST-0536,Facebook/Instagram Ads,EMP-007,Hyderabad,2024-11-11,Lost,20
+LEAD-1179,CUST-0050,Walk-in,EMP-013,Lahore,2024-07-25,Lost,10
+LEAD-1180,CUST-0205,Facebook/Instagram Ads,EMP-001,Multan,2025-03-07,New,5
+LEAD-1181,CUST-0197,Facebook/Instagram Ads,EMP-004,Lahore,2024-04-08,Quoted,50
+LEAD-1182,CUST-0046,Walk-in,EMP-009,Islamabad,2024-04-20,Lost,15
+LEAD-1183,CUST-0195,B2B Outreach,EMP-004,Multan,2025-07-08,Quoted,20
+LEAD-1184,CUST-0219,Facebook/Instagram Ads,EMP-006,Peshawar,2024-11-27,Converted,10
+LEAD-1185,CUST-0324,Facebook/Instagram Ads,EMP-007,Lahore,2024-08-05,Quoted,20
+LEAD-1186,CUST-0286,B2B Outreach,EMP-006,Rawalpindi,2024-02-14,Converted,5
+LEAD-1187,CUST-0512,Facebook/Instagram Ads,EMP-012,Rawalpindi,2025-07-03,Quoted,30
+LEAD-1188,CUST-0098,B2B Outreach,EMP-006,Islamabad,2025-10-08,Converted,50
+LEAD-1189,CUST-0137,Referral,EMP-003,Peshawar,2025-10-12,Lost,50
+LEAD-1190,CUST-0494,Facebook/Instagram Ads,EMP-006,Multan,2024-01-19,New,30
+LEAD-1191,CUST-0524,Google Search,EMP-009,Bahawalpur,2025-08-24,Quoted,50
+LEAD-1192,CUST-0128,Referral,EMP-004,Lahore,2025-03-14,Converted,10
+LEAD-1193,CUST-0141,Referral,EMP-008,Bahawalpur,2024-10-30,Converted,10
+LEAD-1194,CUST-0039,Google Search,EMP-015,Islamabad,2025-09-04,Quoted,20
+LEAD-1195,CUST-0138,Referral,EMP-006,Sialkot,2025-10-21,New,5
+LEAD-1196,CUST-0425,Referral,EMP-013,Quetta,2024-01-25,Lost,10
+LEAD-1197,CUST-0249,Google Search,EMP-009,Sialkot,2024-02-25,Quoted,50
+LEAD-1198,CUST-0228,B2B Outreach,EMP-014,Rawalpindi,2025-01-25,Lost,30
+LEAD-1199,CUST-0007,Facebook/Instagram Ads,EMP-014,Multan,2025-05-18,Converted,5
+LEAD-1200,CUST-0145,Google Search,EMP-003,Rawalpindi,2024-04-03,Converted,10

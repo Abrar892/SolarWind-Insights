@@ -1,0 +1,9 @@
+crew_id,crew_name,lead_employee_id,city
+CREW-01,Install Crew 1,EMP-016,Karachi
+CREW-02,Install Crew 2,EMP-017,Islamabad
+CREW-03,Install Crew 3,EMP-018,Rawalpindi
+CREW-04,Install Crew 4,EMP-019,Faisalabad
+CREW-05,Install Crew 5,EMP-020,Multan
+CREW-06,Install Crew 6,EMP-021,Peshawar
+CREW-07,Install Crew 7,EMP-022,Hyderabad
+CREW-08,Install Crew 8,EMP-023,Quetta

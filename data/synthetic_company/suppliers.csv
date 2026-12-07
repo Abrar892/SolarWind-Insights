@@ -1,0 +1,13 @@
+supplier_id,supplier_name,city,lead_time_days,rating
+SUP-001,PK Solar Distributor 1,Karachi,9,4.52
+SUP-002,PK Solar Distributor 2,Islamabad,4,4.46
+SUP-003,PK Solar Distributor 3,Rawalpindi,12,4.88
+SUP-004,PK Solar Distributor 4,Faisalabad,10,4.73
+SUP-005,PK Solar Distributor 5,Multan,15,3.96
+SUP-006,PK Solar Distributor 6,Peshawar,14,3.81
+SUP-007,PK Solar Distributor 7,Hyderabad,14,3.87
+SUP-008,PK Solar Distributor 8,Quetta,11,4.51
+SUP-009,PK Solar Distributor 9,Bahawalpur,5,4.39
+SUP-010,PK Solar Distributor 10,Gujranwala,8,4.29
+SUP-011,PK Solar Distributor 11,Sialkot,10,3.81
+SUP-012,PK Solar Distributor 12,Lahore,15,3.95

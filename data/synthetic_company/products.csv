@@ -1,0 +1,17 @@
+product_id,product_name,category,brand,rated_watts,unit_sell_price_pkr,unit_cost_pkr,primary_supplier_id
+PRD-001,LONGi Hi-MO 6 580W Panel,Solar Panel,LONGi,580,34800,29500,SUP-001
+PRD-002,Jinko Tiger Neo 585W Panel,Solar Panel,JinkoSolar,585,35100,29800,SUP-002
+PRD-003,Canadian Solar 580W Bifacial,Solar Panel,Canadian Solar,580,34500,29200,SUP-003
+PRD-004,Huawei SUN2000-10KTL-M1,Grid-Tied Inverter,Huawei,10000,285000,240000,SUP-004
+PRD-005,Sungrow SG15RT 15kW,Grid-Tied Inverter,Sungrow,15000,340000,288000,SUP-005
+PRD-006,GoodWe GW10K-ET Hybrid,Hybrid Inverter,GoodWe,10000,420000,355000,SUP-006
+PRD-007,Inverex Nitrox 8kW Hybrid,Hybrid Inverter,Inverex,8000,395000,335000,SUP-007
+PRD-008,Crown Elektra 5kW Off-Grid,Off-Grid Inverter,Crown,5000,145000,120000,SUP-008
+PRD-009,Pylontech US5000 4.8kWh LiFePO4,Lithium Battery,Pylontech,4800,310000,265000,SUP-009
+PRD-010,Narada 5.12kWh Rack Lithium,Lithium Battery,Narada,5120,295000,250000,SUP-010
+PRD-011,Phoenix TX-2500 Tubular 230Ah,Tubular Battery,Phoenix,2760,68000,57000,SUP-011
+PRD-012,L2 Galvanized Elevated Structure (per kW),Mounting Structure,LocalFab,1000,18000,13500,SUP-012
+PRD-013,6mm Solar DC Cable (100m Roll),DC/AC Cable,Pakistan Cables,0,38000,31000,SUP-001
+PRD-014,AC/DC SPD & Breaker Protection Box,Protection Device,Schneider/Chint,0,45000,36000,SUP-002
+PRD-015,EPC Installation & Net-Metering Service,Installation Service,SolarWind PK,0,85000,55000,SUP-003
+PRD-016,Annual Preventive O&M Package,Maintenance Service,SolarWind PK,0,24000,14000,SUP-004

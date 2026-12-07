@@ -1,0 +1,1601 @@
+milestone_id,project_id,milestone_name,sequence_no,is_delayed,status
+MS-00001,PRJ-0001,Site Survey,1,0,Done
+MS-00002,PRJ-0001,Mounting & Civil,2,0,Done
+MS-00003,PRJ-0001,Electrical & Inverter,3,0,Done
+MS-00004,PRJ-0001,Net-Metering & Commissioning,4,0,Done
+MS-00005,PRJ-0002,Site Survey,1,0,Done
+MS-00006,PRJ-0002,Mounting & Civil,2,0,Done
+MS-00007,PRJ-0002,Electrical & Inverter,3,0,Done
+MS-00008,PRJ-0002,Net-Metering & Commissioning,4,0,Done
+MS-00009,PRJ-0003,Site Survey,1,0,Done
+MS-00010,PRJ-0003,Mounting & Civil,2,0,Done
+MS-00011,PRJ-0003,Electrical & Inverter,3,0,Done
+MS-00012,PRJ-0003,Net-Metering & Commissioning,4,0,Done
+MS-00013,PRJ-0004,Site Survey,1,0,Done
+MS-00014,PRJ-0004,Mounting & Civil,2,0,Done
+MS-00015,PRJ-0004,Electrical & Inverter,3,0,Done
+MS-00016,PRJ-0004,Net-Metering & Commissioning,4,0,Done
+MS-00017,PRJ-0005,Site Survey,1,0,Done
+MS-00018,PRJ-0005,Mounting & Civil,2,0,Done
+MS-00019,PRJ-0005,Electrical & Inverter,3,0,Done
+MS-00020,PRJ-0005,Net-Metering & Commissioning,4,0,Done
+MS-00021,PRJ-0006,Site Survey,1,0,Done
+MS-00022,PRJ-0006,Mounting & Civil,2,0,Done
+MS-00023,PRJ-0006,Electrical & Inverter,3,0,Done
+MS-00024,PRJ-0006,Net-Metering & Commissioning,4,0,Done
+MS-00025,PRJ-0007,Site Survey,1,0,Done
+MS-00026,PRJ-0007,Mounting & Civil,2,0,Done
+MS-00027,PRJ-0007,Electrical & Inverter,3,0,Done
+MS-00028,PRJ-0007,Net-Metering & Commissioning,4,0,Done
+MS-00029,PRJ-0008,Site Survey,1,0,Done
+MS-00030,PRJ-0008,Mounting & Civil,2,0,Done
+MS-00031,PRJ-0008,Electrical & Inverter,3,0,Done
+MS-00032,PRJ-0008,Net-Metering & Commissioning,4,0,Done
+MS-00033,PRJ-0009,Site Survey,1,0,Done
+MS-00034,PRJ-0009,Mounting & Civil,2,0,Done
+MS-00035,PRJ-0009,Electrical & Inverter,3,1,Done
+MS-00036,PRJ-0009,Net-Metering & Commissioning,4,1,Done
+MS-00037,PRJ-0010,Site Survey,1,0,Done
+MS-00038,PRJ-0010,Mounting & Civil,2,0,Done
+MS-00039,PRJ-0010,Electrical & Inverter,3,0,Done
+MS-00040,PRJ-0010,Net-Metering & Commissioning,4,0,Done
+MS-00041,PRJ-0011,Site Survey,1,0,Done
+MS-00042,PRJ-0011,Mounting & Civil,2,0,Done
+MS-00043,PRJ-0011,Electrical & Inverter,3,0,Done
+MS-00044,PRJ-0011,Net-Metering & Commissioning,4,0,Done
+MS-00045,PRJ-0012,Site Survey,1,0,Done
+MS-00046,PRJ-0012,Mounting & Civil,2,0,Done
+MS-00047,PRJ-0012,Electrical & Inverter,3,0,Done
+MS-00048,PRJ-0012,Net-Metering & Commissioning,4,0,Done
+MS-00049,PRJ-0013,Site Survey,1,0,Done
+MS-00050,PRJ-0013,Mounting & Civil,2,0,Done
+MS-00051,PRJ-0013,Electrical & Inverter,3,1,Done
+MS-00052,PRJ-0013,Net-Metering & Commissioning,4,1,Done
+MS-00053,PRJ-0014,Site Survey,1,0,Done
+MS-00054,PRJ-0014,Mounting & Civil,2,0,Done
+MS-00055,PRJ-0014,Electrical & Inverter,3,0,Done
+MS-00056,PRJ-0014,Net-Metering & Commissioning,4,0,Done
+MS-00057,PRJ-0015,Site Survey,1,0,Done
+MS-00058,PRJ-0015,Mounting & Civil,2,0,Done
+MS-00059,PRJ-0015,Electrical & Inverter,3,0,Done
+MS-00060,PRJ-0015,Net-Metering & Commissioning,4,0,Done
+MS-00061,PRJ-0016,Site Survey,1,0,Done
+MS-00062,PRJ-0016,Mounting & Civil,2,0,Done
+MS-00063,PRJ-0016,Electrical & Inverter,3,0,Done
+MS-00064,PRJ-0016,Net-Metering & Commissioning,4,0,Done
+MS-00065,PRJ-0017,Site Survey,1,0,Done
+MS-00066,PRJ-0017,Mounting & Civil,2,0,Done
+MS-00067,PRJ-0017,Electrical & Inverter,3,1,Done
+MS-00068,PRJ-0017,Net-Metering & Commissioning,4,1,Done
+MS-00069,PRJ-0018,Site Survey,1,0,Done
+MS-00070,PRJ-0018,Mounting & Civil,2,0,Done
+MS-00071,PRJ-0018,Electrical & Inverter,3,0,Done
+MS-00072,PRJ-0018,Net-Metering & Commissioning,4,0,Done
+MS-00073,PRJ-0019,Site Survey,1,0,Done
+MS-00074,PRJ-0019,Mounting & Civil,2,0,Done
+MS-00075,PRJ-0019,Electrical & Inverter,3,0,Done
+MS-00076,PRJ-0019,Net-Metering & Commissioning,4,0,Done
+MS-00077,PRJ-0020,Site Survey,1,0,Done
+MS-00078,PRJ-0020,Mounting & Civil,2,0,Done
+MS-00079,PRJ-0020,Electrical & Inverter,3,0,Done
+MS-00080,PRJ-0020,Net-Metering & Commissioning,4,0,Done
+MS-00081,PRJ-0021,Site Survey,1,0,Done
+MS-00082,PRJ-0021,Mounting & Civil,2,0,Done
+MS-00083,PRJ-0021,Electrical & Inverter,3,0,Done
+MS-00084,PRJ-0021,Net-Metering & Commissioning,4,0,Done
+MS-00085,PRJ-0022,Site Survey,1,0,Done
+MS-00086,PRJ-0022,Mounting & Civil,2,0,Done
+MS-00087,PRJ-0022,Electrical & Inverter,3,0,Done
+MS-00088,PRJ-0022,Net-Metering & Commissioning,4,0,Done
+MS-00089,PRJ-0023,Site Survey,1,0,Done
+MS-00090,PRJ-0023,Mounting & Civil,2,0,Done
+MS-00091,PRJ-0023,Electrical & Inverter,3,0,Done
+MS-00092,PRJ-0023,Net-Metering & Commissioning,4,0,Done
+MS-00093,PRJ-0024,Site Survey,1,0,Done
+MS-00094,PRJ-0024,Mounting & Civil,2,0,Done
+MS-00095,PRJ-0024,Electrical & Inverter,3,0,Done
+MS-00096,PRJ-0024,Net-Metering & Commissioning,4,0,Done
+MS-00097,PRJ-0025,Site Survey,1,0,Done
+MS-00098,PRJ-0025,Mounting & Civil,2,0,Done
+MS-00099,PRJ-0025,Electrical & Inverter,3,0,Done
+MS-00100,PRJ-0025,Net-Metering & Commissioning,4,0,Done
+MS-00101,PRJ-0026,Site Survey,1,0,Done
+MS-00102,PRJ-0026,Mounting & Civil,2,0,Done
+MS-00103,PRJ-0026,Electrical & Inverter,3,0,Done
+MS-00104,PRJ-0026,Net-Metering & Commissioning,4,0,Done
+MS-00105,PRJ-0027,Site Survey,1,0,Done
+MS-00106,PRJ-0027,Mounting & Civil,2,0,Done
+MS-00107,PRJ-0027,Electrical & Inverter,3,0,Done
+MS-00108,PRJ-0027,Net-Metering & Commissioning,4,0,Done
+MS-00109,PRJ-0028,Site Survey,1,0,Done
+MS-00110,PRJ-0028,Mounting & Civil,2,0,Done
+MS-00111,PRJ-0028,Electrical & Inverter,3,0,Done
+MS-00112,PRJ-0028,Net-Metering & Commissioning,4,0,Done
+MS-00113,PRJ-0029,Site Survey,1,0,Done
+MS-00114,PRJ-0029,Mounting & Civil,2,0,Done
+MS-00115,PRJ-0029,Electrical & Inverter,3,0,Done
+MS-00116,PRJ-0029,Net-Metering & Commissioning,4,0,Done
+MS-00117,PRJ-0030,Site Survey,1,0,Done
+MS-00118,PRJ-0030,Mounting & Civil,2,0,Done
+MS-00119,PRJ-0030,Electrical & Inverter,3,1,Done
+MS-00120,PRJ-0030,Net-Metering & Commissioning,4,1,Done
+MS-00121,PRJ-0031,Site Survey,1,0,Done
+MS-00122,PRJ-0031,Mounting & Civil,2,0,Done
+MS-00123,PRJ-0031,Electrical & Inverter,3,0,Done
+MS-00124,PRJ-0031,Net-Metering & Commissioning,4,0,Done
+MS-00125,PRJ-0032,Site Survey,1,0,Done
+MS-00126,PRJ-0032,Mounting & Civil,2,0,Done
+MS-00127,PRJ-0032,Electrical & Inverter,3,1,Done
+MS-00128,PRJ-0032,Net-Metering & Commissioning,4,1,Done
+MS-00129,PRJ-0033,Site Survey,1,0,Done
+MS-00130,PRJ-0033,Mounting & Civil,2,0,Done
+MS-00131,PRJ-0033,Electrical & Inverter,3,0,Done
+MS-00132,PRJ-0033,Net-Metering & Commissioning,4,0,Done
+MS-00133,PRJ-0034,Site Survey,1,0,Done
+MS-00134,PRJ-0034,Mounting & Civil,2,0,Done
+MS-00135,PRJ-0034,Electrical & Inverter,3,0,Done
+MS-00136,PRJ-0034,Net-Metering & Commissioning,4,0,Done
+MS-00137,PRJ-0035,Site Survey,1,0,Done
+MS-00138,PRJ-0035,Mounting & Civil,2,0,Done
+MS-00139,PRJ-0035,Electrical & Inverter,3,0,Done
+MS-00140,PRJ-0035,Net-Metering & Commissioning,4,0,Done
+MS-00141,PRJ-0036,Site Survey,1,0,Done
+MS-00142,PRJ-0036,Mounting & Civil,2,0,Done
+MS-00143,PRJ-0036,Electrical & Inverter,3,0,Done
+MS-00144,PRJ-0036,Net-Metering & Commissioning,4,0,Done
+MS-00145,PRJ-0037,Site Survey,1,0,Done
+MS-00146,PRJ-0037,Mounting & Civil,2,0,Done
+MS-00147,PRJ-0037,Electrical & Inverter,3,0,Done
+MS-00148,PRJ-0037,Net-Metering & Commissioning,4,0,Done
+MS-00149,PRJ-0038,Site Survey,1,0,Done
+MS-00150,PRJ-0038,Mounting & Civil,2,0,Done
+MS-00151,PRJ-0038,Electrical & Inverter,3,0,Done
+MS-00152,PRJ-0038,Net-Metering & Commissioning,4,0,Done
+MS-00153,PRJ-0039,Site Survey,1,0,Done
+MS-00154,PRJ-0039,Mounting & Civil,2,0,Done
+MS-00155,PRJ-0039,Electrical & Inverter,3,0,Done
+MS-00156,PRJ-0039,Net-Metering & Commissioning,4,0,Done
+MS-00157,PRJ-0040,Site Survey,1,0,Done
+MS-00158,PRJ-0040,Mounting & Civil,2,0,Done
+MS-00159,PRJ-0040,Electrical & Inverter,3,1,Done
+MS-00160,PRJ-0040,Net-Metering & Commissioning,4,1,Done
+MS-00161,PRJ-0041,Site Survey,1,0,Done
+MS-00162,PRJ-0041,Mounting & Civil,2,0,Done
+MS-00163,PRJ-0041,Electrical & Inverter,3,0,Done
+MS-00164,PRJ-0041,Net-Metering & Commissioning,4,0,Done
+MS-00165,PRJ-0042,Site Survey,1,0,Done
+MS-00166,PRJ-0042,Mounting & Civil,2,0,Done
+MS-00167,PRJ-0042,Electrical & Inverter,3,1,Done
+MS-00168,PRJ-0042,Net-Metering & Commissioning,4,1,Done
+MS-00169,PRJ-0043,Site Survey,1,0,Done
+MS-00170,PRJ-0043,Mounting & Civil,2,0,Done
+MS-00171,PRJ-0043,Electrical & Inverter,3,0,Done
+MS-00172,PRJ-0043,Net-Metering & Commissioning,4,0,Done
+MS-00173,PRJ-0044,Site Survey,1,0,Done
+MS-00174,PRJ-0044,Mounting & Civil,2,0,Done
+MS-00175,PRJ-0044,Electrical & Inverter,3,0,Done
+MS-00176,PRJ-0044,Net-Metering & Commissioning,4,0,Done
+MS-00177,PRJ-0045,Site Survey,1,0,Done
+MS-00178,PRJ-0045,Mounting & Civil,2,0,Done
+MS-00179,PRJ-0045,Electrical & Inverter,3,0,Done
+MS-00180,PRJ-0045,Net-Metering & Commissioning,4,0,Done
+MS-00181,PRJ-0046,Site Survey,1,0,Done
+MS-00182,PRJ-0046,Mounting & Civil,2,0,Done
+MS-00183,PRJ-0046,Electrical & Inverter,3,0,Done
+MS-00184,PRJ-0046,Net-Metering & Commissioning,4,0,Done
+MS-00185,PRJ-0047,Site Survey,1,0,Done
+MS-00186,PRJ-0047,Mounting & Civil,2,0,Done
+MS-00187,PRJ-0047,Electrical & Inverter,3,1,Done
+MS-00188,PRJ-0047,Net-Metering & Commissioning,4,1,Done
+MS-00189,PRJ-0048,Site Survey,1,0,Done
+MS-00190,PRJ-0048,Mounting & Civil,2,0,Done
+MS-00191,PRJ-0048,Electrical & Inverter,3,1,Done
+MS-00192,PRJ-0048,Net-Metering & Commissioning,4,1,Done
+MS-00193,PRJ-0049,Site Survey,1,0,Done
+MS-00194,PRJ-0049,Mounting & Civil,2,0,Done
+MS-00195,PRJ-0049,Electrical & Inverter,3,0,Done
+MS-00196,PRJ-0049,Net-Metering & Commissioning,4,0,Done
+MS-00197,PRJ-0050,Site Survey,1,0,Done
+MS-00198,PRJ-0050,Mounting & Civil,2,0,Done
+MS-00199,PRJ-0050,Electrical & Inverter,3,0,Done
+MS-00200,PRJ-0050,Net-Metering & Commissioning,4,0,Done
+MS-00201,PRJ-0051,Site Survey,1,0,Done
+MS-00202,PRJ-0051,Mounting & Civil,2,0,Done
+MS-00203,PRJ-0051,Electrical & Inverter,3,1,Done
+MS-00204,PRJ-0051,Net-Metering & Commissioning,4,1,Done
+MS-00205,PRJ-0052,Site Survey,1,0,Done
+MS-00206,PRJ-0052,Mounting & Civil,2,0,Done
+MS-00207,PRJ-0052,Electrical & Inverter,3,1,Done
+MS-00208,PRJ-0052,Net-Metering & Commissioning,4,1,Done
+MS-00209,PRJ-0053,Site Survey,1,0,Done
+MS-00210,PRJ-0053,Mounting & Civil,2,0,Done
+MS-00211,PRJ-0053,Electrical & Inverter,3,1,Done
+MS-00212,PRJ-0053,Net-Metering & Commissioning,4,1,Done
+MS-00213,PRJ-0054,Site Survey,1,0,Done
+MS-00214,PRJ-0054,Mounting & Civil,2,0,Done
+MS-00215,PRJ-0054,Electrical & Inverter,3,0,Done
+MS-00216,PRJ-0054,Net-Metering & Commissioning,4,0,Done
+MS-00217,PRJ-0055,Site Survey,1,0,Done
+MS-00218,PRJ-0055,Mounting & Civil,2,0,Done
+MS-00219,PRJ-0055,Electrical & Inverter,3,1,Done
+MS-00220,PRJ-0055,Net-Metering & Commissioning,4,1,Done
+MS-00221,PRJ-0056,Site Survey,1,0,Done
+MS-00222,PRJ-0056,Mounting & Civil,2,0,Done
+MS-00223,PRJ-0056,Electrical & Inverter,3,1,Done
+MS-00224,PRJ-0056,Net-Metering & Commissioning,4,1,Done
+MS-00225,PRJ-0057,Site Survey,1,0,Done
+MS-00226,PRJ-0057,Mounting & Civil,2,0,Done
+MS-00227,PRJ-0057,Electrical & Inverter,3,1,Done
+MS-00228,PRJ-0057,Net-Metering & Commissioning,4,1,Done
+MS-00229,PRJ-0058,Site Survey,1,0,Done
+MS-00230,PRJ-0058,Mounting & Civil,2,0,Done
+MS-00231,PRJ-0058,Electrical & Inverter,3,0,Done
+MS-00232,PRJ-0058,Net-Metering & Commissioning,4,0,Done
+MS-00233,PRJ-0059,Site Survey,1,0,Done
+MS-00234,PRJ-0059,Mounting & Civil,2,0,Done
+MS-00235,PRJ-0059,Electrical & Inverter,3,1,Done
+MS-00236,PRJ-0059,Net-Metering & Commissioning,4,1,Done
+MS-00237,PRJ-0060,Site Survey,1,0,Done
+MS-00238,PRJ-0060,Mounting & Civil,2,0,Done
+MS-00239,PRJ-0060,Electrical & Inverter,3,1,Done
+MS-00240,PRJ-0060,Net-Metering & Commissioning,4,1,Done
+MS-00241,PRJ-0061,Site Survey,1,0,Done
+MS-00242,PRJ-0061,Mounting & Civil,2,0,Done
+MS-00243,PRJ-0061,Electrical & Inverter,3,0,Done
+MS-00244,PRJ-0061,Net-Metering & Commissioning,4,0,Done
+MS-00245,PRJ-0062,Site Survey,1,0,Done
+MS-00246,PRJ-0062,Mounting & Civil,2,0,Done
+MS-00247,PRJ-0062,Electrical & Inverter,3,0,Done
+MS-00248,PRJ-0062,Net-Metering & Commissioning,4,0,Done
+MS-00249,PRJ-0063,Site Survey,1,0,Done
+MS-00250,PRJ-0063,Mounting & Civil,2,0,Done
+MS-00251,PRJ-0063,Electrical & Inverter,3,0,Done
+MS-00252,PRJ-0063,Net-Metering & Commissioning,4,0,Done
+MS-00253,PRJ-0064,Site Survey,1,0,Done
+MS-00254,PRJ-0064,Mounting & Civil,2,0,Done
+MS-00255,PRJ-0064,Electrical & Inverter,3,1,Done
+MS-00256,PRJ-0064,Net-Metering & Commissioning,4,1,Done
+MS-00257,PRJ-0065,Site Survey,1,0,Done
+MS-00258,PRJ-0065,Mounting & Civil,2,0,Done
+MS-00259,PRJ-0065,Electrical & Inverter,3,0,Done
+MS-00260,PRJ-0065,Net-Metering & Commissioning,4,0,Done
+MS-00261,PRJ-0066,Site Survey,1,0,Done
+MS-00262,PRJ-0066,Mounting & Civil,2,0,Done
+MS-00263,PRJ-0066,Electrical & Inverter,3,1,Done
+MS-00264,PRJ-0066,Net-Metering & Commissioning,4,1,Done
+MS-00265,PRJ-0067,Site Survey,1,0,Done
+MS-00266,PRJ-0067,Mounting & Civil,2,0,Done
+MS-00267,PRJ-0067,Electrical & Inverter,3,0,Done
+MS-00268,PRJ-0067,Net-Metering & Commissioning,4,0,Done
+MS-00269,PRJ-0068,Site Survey,1,0,Done
+MS-00270,PRJ-0068,Mounting & Civil,2,0,Done
+MS-00271,PRJ-0068,Electrical & Inverter,3,0,Done
+MS-00272,PRJ-0068,Net-Metering & Commissioning,4,0,Done
+MS-00273,PRJ-0069,Site Survey,1,0,Done
+MS-00274,PRJ-0069,Mounting & Civil,2,0,Done
+MS-00275,PRJ-0069,Electrical & Inverter,3,0,Done
+MS-00276,PRJ-0069,Net-Metering & Commissioning,4,0,Done
+MS-00277,PRJ-0070,Site Survey,1,0,Done
+MS-00278,PRJ-0070,Mounting & Civil,2,0,Done
+MS-00279,PRJ-0070,Electrical & Inverter,3,0,Done
+MS-00280,PRJ-0070,Net-Metering & Commissioning,4,0,Done
+MS-00281,PRJ-0071,Site Survey,1,0,Done
+MS-00282,PRJ-0071,Mounting & Civil,2,0,Done
+MS-00283,PRJ-0071,Electrical & Inverter,3,1,Done
+MS-00284,PRJ-0071,Net-Metering & Commissioning,4,1,Done
+MS-00285,PRJ-0072,Site Survey,1,0,Done
+MS-00286,PRJ-0072,Mounting & Civil,2,0,Done
+MS-00287,PRJ-0072,Electrical & Inverter,3,0,Done
+MS-00288,PRJ-0072,Net-Metering & Commissioning,4,0,Done
+MS-00289,PRJ-0073,Site Survey,1,0,Done
+MS-00290,PRJ-0073,Mounting & Civil,2,0,Done
+MS-00291,PRJ-0073,Electrical & Inverter,3,0,Done
+MS-00292,PRJ-0073,Net-Metering & Commissioning,4,0,Done
+MS-00293,PRJ-0074,Site Survey,1,0,Done
+MS-00294,PRJ-0074,Mounting & Civil,2,0,Done
+MS-00295,PRJ-0074,Electrical & Inverter,3,0,Done
+MS-00296,PRJ-0074,Net-Metering & Commissioning,4,0,Done
+MS-00297,PRJ-0075,Site Survey,1,0,Done
+MS-00298,PRJ-0075,Mounting & Civil,2,0,Done
+MS-00299,PRJ-0075,Electrical & Inverter,3,0,Done
+MS-00300,PRJ-0075,Net-Metering & Commissioning,4,0,Done
+MS-00301,PRJ-0076,Site Survey,1,0,Done
+MS-00302,PRJ-0076,Mounting & Civil,2,0,Done
+MS-00303,PRJ-0076,Electrical & Inverter,3,1,Done
+MS-00304,PRJ-0076,Net-Metering & Commissioning,4,1,Done
+MS-00305,PRJ-0077,Site Survey,1,0,Done
+MS-00306,PRJ-0077,Mounting & Civil,2,0,Done
+MS-00307,PRJ-0077,Electrical & Inverter,3,1,Done
+MS-00308,PRJ-0077,Net-Metering & Commissioning,4,1,Done
+MS-00309,PRJ-0078,Site Survey,1,0,Done
+MS-00310,PRJ-0078,Mounting & Civil,2,0,Done
+MS-00311,PRJ-0078,Electrical & Inverter,3,0,Done
+MS-00312,PRJ-0078,Net-Metering & Commissioning,4,0,Done
+MS-00313,PRJ-0079,Site Survey,1,0,Done
+MS-00314,PRJ-0079,Mounting & Civil,2,0,Done
+MS-00315,PRJ-0079,Electrical & Inverter,3,0,Done
+MS-00316,PRJ-0079,Net-Metering & Commissioning,4,0,Done
+MS-00317,PRJ-0080,Site Survey,1,0,Done
+MS-00318,PRJ-0080,Mounting & Civil,2,0,Done
+MS-00319,PRJ-0080,Electrical & Inverter,3,0,Done
+MS-00320,PRJ-0080,Net-Metering & Commissioning,4,0,Done
+MS-00321,PRJ-0081,Site Survey,1,0,Done
+MS-00322,PRJ-0081,Mounting & Civil,2,0,Done
+MS-00323,PRJ-0081,Electrical & Inverter,3,0,Done
+MS-00324,PRJ-0081,Net-Metering & Commissioning,4,0,Done
+MS-00325,PRJ-0082,Site Survey,1,0,Done
+MS-00326,PRJ-0082,Mounting & Civil,2,0,Done
+MS-00327,PRJ-0082,Electrical & Inverter,3,1,Done
+MS-00328,PRJ-0082,Net-Metering & Commissioning,4,1,Done
+MS-00329,PRJ-0083,Site Survey,1,0,Done
+MS-00330,PRJ-0083,Mounting & Civil,2,0,Done
+MS-00331,PRJ-0083,Electrical & Inverter,3,1,Done
+MS-00332,PRJ-0083,Net-Metering & Commissioning,4,1,Done
+MS-00333,PRJ-0084,Site Survey,1,0,Done
+MS-00334,PRJ-0084,Mounting & Civil,2,0,Done
+MS-00335,PRJ-0084,Electrical & Inverter,3,0,Done
+MS-00336,PRJ-0084,Net-Metering & Commissioning,4,0,Done
+MS-00337,PRJ-0085,Site Survey,1,0,Done
+MS-00338,PRJ-0085,Mounting & Civil,2,0,Done
+MS-00339,PRJ-0085,Electrical & Inverter,3,0,Done
+MS-00340,PRJ-0085,Net-Metering & Commissioning,4,0,Done
+MS-00341,PRJ-0086,Site Survey,1,0,Done
+MS-00342,PRJ-0086,Mounting & Civil,2,0,Done
+MS-00343,PRJ-0086,Electrical & Inverter,3,0,Done
+MS-00344,PRJ-0086,Net-Metering & Commissioning,4,0,Done
+MS-00345,PRJ-0087,Site Survey,1,0,Done
+MS-00346,PRJ-0087,Mounting & Civil,2,0,Done
+MS-00347,PRJ-0087,Electrical & Inverter,3,1,Done
+MS-00348,PRJ-0087,Net-Metering & Commissioning,4,1,Done
+MS-00349,PRJ-0088,Site Survey,1,0,Done
+MS-00350,PRJ-0088,Mounting & Civil,2,0,Done
+MS-00351,PRJ-0088,Electrical & Inverter,3,0,Done
+MS-00352,PRJ-0088,Net-Metering & Commissioning,4,0,Done
+MS-00353,PRJ-0089,Site Survey,1,0,Done
+MS-00354,PRJ-0089,Mounting & Civil,2,0,Done
+MS-00355,PRJ-0089,Electrical & Inverter,3,1,Done
+MS-00356,PRJ-0089,Net-Metering & Commissioning,4,1,Done
+MS-00357,PRJ-0090,Site Survey,1,0,Done
+MS-00358,PRJ-0090,Mounting & Civil,2,0,Done
+MS-00359,PRJ-0090,Electrical & Inverter,3,0,Done
+MS-00360,PRJ-0090,Net-Metering & Commissioning,4,0,Done
+MS-00361,PRJ-0091,Site Survey,1,0,Done
+MS-00362,PRJ-0091,Mounting & Civil,2,0,Done
+MS-00363,PRJ-0091,Electrical & Inverter,3,1,Done
+MS-00364,PRJ-0091,Net-Metering & Commissioning,4,1,Done
+MS-00365,PRJ-0092,Site Survey,1,0,Done
+MS-00366,PRJ-0092,Mounting & Civil,2,0,Done
+MS-00367,PRJ-0092,Electrical & Inverter,3,0,Done
+MS-00368,PRJ-0092,Net-Metering & Commissioning,4,0,Done
+MS-00369,PRJ-0093,Site Survey,1,0,Done
+MS-00370,PRJ-0093,Mounting & Civil,2,0,Done
+MS-00371,PRJ-0093,Electrical & Inverter,3,1,Done
+MS-00372,PRJ-0093,Net-Metering & Commissioning,4,1,Done
+MS-00373,PRJ-0094,Site Survey,1,0,Done
+MS-00374,PRJ-0094,Mounting & Civil,2,0,Done
+MS-00375,PRJ-0094,Electrical & Inverter,3,1,Done
+MS-00376,PRJ-0094,Net-Metering & Commissioning,4,1,Done
+MS-00377,PRJ-0095,Site Survey,1,0,Done
+MS-00378,PRJ-0095,Mounting & Civil,2,0,Done
+MS-00379,PRJ-0095,Electrical & Inverter,3,1,Done
+MS-00380,PRJ-0095,Net-Metering & Commissioning,4,1,Done
+MS-00381,PRJ-0096,Site Survey,1,0,Done
+MS-00382,PRJ-0096,Mounting & Civil,2,0,Done
+MS-00383,PRJ-0096,Electrical & Inverter,3,0,Done
+MS-00384,PRJ-0096,Net-Metering & Commissioning,4,0,Done
+MS-00385,PRJ-0097,Site Survey,1,0,Done
+MS-00386,PRJ-0097,Mounting & Civil,2,0,Done
+MS-00387,PRJ-0097,Electrical & Inverter,3,0,Done
+MS-00388,PRJ-0097,Net-Metering & Commissioning,4,0,Done
+MS-00389,PRJ-0098,Site Survey,1,0,Done
+MS-00390,PRJ-0098,Mounting & Civil,2,0,Done
+MS-00391,PRJ-0098,Electrical & Inverter,3,1,Done
+MS-00392,PRJ-0098,Net-Metering & Commissioning,4,1,Done
+MS-00393,PRJ-0099,Site Survey,1,0,Done
+MS-00394,PRJ-0099,Mounting & Civil,2,0,Done
+MS-00395,PRJ-0099,Electrical & Inverter,3,0,Done
+MS-00396,PRJ-0099,Net-Metering & Commissioning,4,0,Done
+MS-00397,PRJ-0100,Site Survey,1,0,Done
+MS-00398,PRJ-0100,Mounting & Civil,2,0,Done
+MS-00399,PRJ-0100,Electrical & Inverter,3,0,Done
+MS-00400,PRJ-0100,Net-Metering & Commissioning,4,0,Done
+MS-00401,PRJ-0101,Site Survey,1,0,Done
+MS-00402,PRJ-0101,Mounting & Civil,2,0,Done
+MS-00403,PRJ-0101,Electrical & Inverter,3,1,Done
+MS-00404,PRJ-0101,Net-Metering & Commissioning,4,1,Done
+MS-00405,PRJ-0102,Site Survey,1,0,Done
+MS-00406,PRJ-0102,Mounting & Civil,2,0,Done
+MS-00407,PRJ-0102,Electrical & Inverter,3,0,Done
+MS-00408,PRJ-0102,Net-Metering & Commissioning,4,0,Done
+MS-00409,PRJ-0103,Site Survey,1,0,Done
+MS-00410,PRJ-0103,Mounting & Civil,2,0,Done
+MS-00411,PRJ-0103,Electrical & Inverter,3,0,Done
+MS-00412,PRJ-0103,Net-Metering & Commissioning,4,0,Done
+MS-00413,PRJ-0104,Site Survey,1,0,Done
+MS-00414,PRJ-0104,Mounting & Civil,2,0,Done
+MS-00415,PRJ-0104,Electrical & Inverter,3,0,Done
+MS-00416,PRJ-0104,Net-Metering & Commissioning,4,0,Done
+MS-00417,PRJ-0105,Site Survey,1,0,Done
+MS-00418,PRJ-0105,Mounting & Civil,2,0,Done
+MS-00419,PRJ-0105,Electrical & Inverter,3,1,Done
+MS-00420,PRJ-0105,Net-Metering & Commissioning,4,1,Done
+MS-00421,PRJ-0106,Site Survey,1,0,Done
+MS-00422,PRJ-0106,Mounting & Civil,2,0,Done
+MS-00423,PRJ-0106,Electrical & Inverter,3,0,Done
+MS-00424,PRJ-0106,Net-Metering & Commissioning,4,0,Done
+MS-00425,PRJ-0107,Site Survey,1,0,Done
+MS-00426,PRJ-0107,Mounting & Civil,2,0,Done
+MS-00427,PRJ-0107,Electrical & Inverter,3,1,Done
+MS-00428,PRJ-0107,Net-Metering & Commissioning,4,1,Done
+MS-00429,PRJ-0108,Site Survey,1,0,Done
+MS-00430,PRJ-0108,Mounting & Civil,2,0,Done
+MS-00431,PRJ-0108,Electrical & Inverter,3,0,Done
+MS-00432,PRJ-0108,Net-Metering & Commissioning,4,0,Done
+MS-00433,PRJ-0109,Site Survey,1,0,Done
+MS-00434,PRJ-0109,Mounting & Civil,2,0,Done
+MS-00435,PRJ-0109,Electrical & Inverter,3,0,Done
+MS-00436,PRJ-0109,Net-Metering & Commissioning,4,0,Done
+MS-00437,PRJ-0110,Site Survey,1,0,Done
+MS-00438,PRJ-0110,Mounting & Civil,2,0,Done
+MS-00439,PRJ-0110,Electrical & Inverter,3,0,Done
+MS-00440,PRJ-0110,Net-Metering & Commissioning,4,0,Done
+MS-00441,PRJ-0111,Site Survey,1,0,Done
+MS-00442,PRJ-0111,Mounting & Civil,2,0,Done
+MS-00443,PRJ-0111,Electrical & Inverter,3,0,Done
+MS-00444,PRJ-0111,Net-Metering & Commissioning,4,0,Done
+MS-00445,PRJ-0112,Site Survey,1,0,Done
+MS-00446,PRJ-0112,Mounting & Civil,2,0,Done
+MS-00447,PRJ-0112,Electrical & Inverter,3,0,Done
+MS-00448,PRJ-0112,Net-Metering & Commissioning,4,0,Done
+MS-00449,PRJ-0113,Site Survey,1,0,Done
+MS-00450,PRJ-0113,Mounting & Civil,2,0,Done
+MS-00451,PRJ-0113,Electrical & Inverter,3,1,Done
+MS-00452,PRJ-0113,Net-Metering & Commissioning,4,1,Done
+MS-00453,PRJ-0114,Site Survey,1,0,Done
+MS-00454,PRJ-0114,Mounting & Civil,2,0,Done
+MS-00455,PRJ-0114,Electrical & Inverter,3,1,Done
+MS-00456,PRJ-0114,Net-Metering & Commissioning,4,1,Done
+MS-00457,PRJ-0115,Site Survey,1,0,Done
+MS-00458,PRJ-0115,Mounting & Civil,2,0,Done
+MS-00459,PRJ-0115,Electrical & Inverter,3,0,Done
+MS-00460,PRJ-0115,Net-Metering & Commissioning,4,0,Done
+MS-00461,PRJ-0116,Site Survey,1,0,Done
+MS-00462,PRJ-0116,Mounting & Civil,2,0,Done
+MS-00463,PRJ-0116,Electrical & Inverter,3,0,Done
+MS-00464,PRJ-0116,Net-Metering & Commissioning,4,0,Done
+MS-00465,PRJ-0117,Site Survey,1,0,Done
+MS-00466,PRJ-0117,Mounting & Civil,2,0,Done
+MS-00467,PRJ-0117,Electrical & Inverter,3,0,Done
+MS-00468,PRJ-0117,Net-Metering & Commissioning,4,0,Done
+MS-00469,PRJ-0118,Site Survey,1,0,Done
+MS-00470,PRJ-0118,Mounting & Civil,2,0,Done
+MS-00471,PRJ-0118,Electrical & Inverter,3,1,Done
+MS-00472,PRJ-0118,Net-Metering & Commissioning,4,1,Done
+MS-00473,PRJ-0119,Site Survey,1,0,Done
+MS-00474,PRJ-0119,Mounting & Civil,2,0,Done
+MS-00475,PRJ-0119,Electrical & Inverter,3,1,Done
+MS-00476,PRJ-0119,Net-Metering & Commissioning,4,1,Done
+MS-00477,PRJ-0120,Site Survey,1,0,Done
+MS-00478,PRJ-0120,Mounting & Civil,2,0,Done
+MS-00479,PRJ-0120,Electrical & Inverter,3,1,Done
+MS-00480,PRJ-0120,Net-Metering & Commissioning,4,1,Done
+MS-00481,PRJ-0121,Site Survey,1,0,Done
+MS-00482,PRJ-0121,Mounting & Civil,2,0,Done
+MS-00483,PRJ-0121,Electrical & Inverter,3,1,Done
+MS-00484,PRJ-0121,Net-Metering & Commissioning,4,1,Done
+MS-00485,PRJ-0122,Site Survey,1,0,Done
+MS-00486,PRJ-0122,Mounting & Civil,2,0,Done
+MS-00487,PRJ-0122,Electrical & Inverter,3,0,Done
+MS-00488,PRJ-0122,Net-Metering & Commissioning,4,0,Done
+MS-00489,PRJ-0123,Site Survey,1,0,Done
+MS-00490,PRJ-0123,Mounting & Civil,2,0,Done
+MS-00491,PRJ-0123,Electrical & Inverter,3,0,Done
+MS-00492,PRJ-0123,Net-Metering & Commissioning,4,0,Done
+MS-00493,PRJ-0124,Site Survey,1,0,Done
+MS-00494,PRJ-0124,Mounting & Civil,2,0,Done
+MS-00495,PRJ-0124,Electrical & Inverter,3,0,Done
+MS-00496,PRJ-0124,Net-Metering & Commissioning,4,0,Done
+MS-00497,PRJ-0125,Site Survey,1,0,Done
+MS-00498,PRJ-0125,Mounting & Civil,2,0,Done
+MS-00499,PRJ-0125,Electrical & Inverter,3,1,Done
+MS-00500,PRJ-0125,Net-Metering & Commissioning,4,1,Done
+MS-00501,PRJ-0126,Site Survey,1,0,Done
+MS-00502,PRJ-0126,Mounting & Civil,2,0,Done
+MS-00503,PRJ-0126,Electrical & Inverter,3,0,Done
+MS-00504,PRJ-0126,Net-Metering & Commissioning,4,0,Done
+MS-00505,PRJ-0127,Site Survey,1,0,Done
+MS-00506,PRJ-0127,Mounting & Civil,2,0,Done
+MS-00507,PRJ-0127,Electrical & Inverter,3,0,Done
+MS-00508,PRJ-0127,Net-Metering & Commissioning,4,0,Done
+MS-00509,PRJ-0128,Site Survey,1,0,Done
+MS-00510,PRJ-0128,Mounting & Civil,2,0,Done
+MS-00511,PRJ-0128,Electrical & Inverter,3,0,Done
+MS-00512,PRJ-0128,Net-Metering & Commissioning,4,0,Done
+MS-00513,PRJ-0129,Site Survey,1,0,Done
+MS-00514,PRJ-0129,Mounting & Civil,2,0,Done
+MS-00515,PRJ-0129,Electrical & Inverter,3,0,Done
+MS-00516,PRJ-0129,Net-Metering & Commissioning,4,0,Done
+MS-00517,PRJ-0130,Site Survey,1,0,Done
+MS-00518,PRJ-0130,Mounting & Civil,2,0,Done
+MS-00519,PRJ-0130,Electrical & Inverter,3,0,Done
+MS-00520,PRJ-0130,Net-Metering & Commissioning,4,0,Done
+MS-00521,PRJ-0131,Site Survey,1,0,Done
+MS-00522,PRJ-0131,Mounting & Civil,2,0,Done
+MS-00523,PRJ-0131,Electrical & Inverter,3,1,Done
+MS-00524,PRJ-0131,Net-Metering & Commissioning,4,1,Done
+MS-00525,PRJ-0132,Site Survey,1,0,Done
+MS-00526,PRJ-0132,Mounting & Civil,2,0,Done
+MS-00527,PRJ-0132,Electrical & Inverter,3,0,Done
+MS-00528,PRJ-0132,Net-Metering & Commissioning,4,0,Done
+MS-00529,PRJ-0133,Site Survey,1,0,Done
+MS-00530,PRJ-0133,Mounting & Civil,2,0,Done
+MS-00531,PRJ-0133,Electrical & Inverter,3,0,Done
+MS-00532,PRJ-0133,Net-Metering & Commissioning,4,0,Done
+MS-00533,PRJ-0134,Site Survey,1,0,Done
+MS-00534,PRJ-0134,Mounting & Civil,2,0,Done
+MS-00535,PRJ-0134,Electrical & Inverter,3,0,Done
+MS-00536,PRJ-0134,Net-Metering & Commissioning,4,0,Done
+MS-00537,PRJ-0135,Site Survey,1,0,Done
+MS-00538,PRJ-0135,Mounting & Civil,2,0,Done
+MS-00539,PRJ-0135,Electrical & Inverter,3,0,Done
+MS-00540,PRJ-0135,Net-Metering & Commissioning,4,0,Done
+MS-00541,PRJ-0136,Site Survey,1,0,Done
+MS-00542,PRJ-0136,Mounting & Civil,2,0,Done
+MS-00543,PRJ-0136,Electrical & Inverter,3,0,Done
+MS-00544,PRJ-0136,Net-Metering & Commissioning,4,0,Done
+MS-00545,PRJ-0137,Site Survey,1,0,Done
+MS-00546,PRJ-0137,Mounting & Civil,2,0,Done
+MS-00547,PRJ-0137,Electrical & Inverter,3,1,Done
+MS-00548,PRJ-0137,Net-Metering & Commissioning,4,1,Done
+MS-00549,PRJ-0138,Site Survey,1,0,Done
+MS-00550,PRJ-0138,Mounting & Civil,2,0,Done
+MS-00551,PRJ-0138,Electrical & Inverter,3,0,Done
+MS-00552,PRJ-0138,Net-Metering & Commissioning,4,0,Done
+MS-00553,PRJ-0139,Site Survey,1,0,Done
+MS-00554,PRJ-0139,Mounting & Civil,2,0,Done
+MS-00555,PRJ-0139,Electrical & Inverter,3,0,Done
+MS-00556,PRJ-0139,Net-Metering & Commissioning,4,0,Done
+MS-00557,PRJ-0140,Site Survey,1,0,Done
+MS-00558,PRJ-0140,Mounting & Civil,2,0,Done
+MS-00559,PRJ-0140,Electrical & Inverter,3,0,Done
+MS-00560,PRJ-0140,Net-Metering & Commissioning,4,0,Done
+MS-00561,PRJ-0141,Site Survey,1,0,Done
+MS-00562,PRJ-0141,Mounting & Civil,2,0,Done
+MS-00563,PRJ-0141,Electrical & Inverter,3,1,Done
+MS-00564,PRJ-0141,Net-Metering & Commissioning,4,1,Done
+MS-00565,PRJ-0142,Site Survey,1,0,Done
+MS-00566,PRJ-0142,Mounting & Civil,2,0,Done
+MS-00567,PRJ-0142,Electrical & Inverter,3,0,Done
+MS-00568,PRJ-0142,Net-Metering & Commissioning,4,0,Done
+MS-00569,PRJ-0143,Site Survey,1,0,Done
+MS-00570,PRJ-0143,Mounting & Civil,2,0,Done
+MS-00571,PRJ-0143,Electrical & Inverter,3,0,Done
+MS-00572,PRJ-0143,Net-Metering & Commissioning,4,0,Done
+MS-00573,PRJ-0144,Site Survey,1,0,Done
+MS-00574,PRJ-0144,Mounting & Civil,2,0,Done
+MS-00575,PRJ-0144,Electrical & Inverter,3,1,Done
+MS-00576,PRJ-0144,Net-Metering & Commissioning,4,1,Done
+MS-00577,PRJ-0145,Site Survey,1,0,Done
+MS-00578,PRJ-0145,Mounting & Civil,2,0,Done
+MS-00579,PRJ-0145,Electrical & Inverter,3,1,Done
+MS-00580,PRJ-0145,Net-Metering & Commissioning,4,1,Done
+MS-00581,PRJ-0146,Site Survey,1,0,Done
+MS-00582,PRJ-0146,Mounting & Civil,2,0,Done
+MS-00583,PRJ-0146,Electrical & Inverter,3,1,Done
+MS-00584,PRJ-0146,Net-Metering & Commissioning,4,1,Done
+MS-00585,PRJ-0147,Site Survey,1,0,Done
+MS-00586,PRJ-0147,Mounting & Civil,2,0,Done
+MS-00587,PRJ-0147,Electrical & Inverter,3,1,Done
+MS-00588,PRJ-0147,Net-Metering & Commissioning,4,1,Done
+MS-00589,PRJ-0148,Site Survey,1,0,Done
+MS-00590,PRJ-0148,Mounting & Civil,2,0,Done
+MS-00591,PRJ-0148,Electrical & Inverter,3,0,Done
+MS-00592,PRJ-0148,Net-Metering & Commissioning,4,0,Done
+MS-00593,PRJ-0149,Site Survey,1,0,Done
+MS-00594,PRJ-0149,Mounting & Civil,2,0,Done
+MS-00595,PRJ-0149,Electrical & Inverter,3,0,Done
+MS-00596,PRJ-0149,Net-Metering & Commissioning,4,0,Done
+MS-00597,PRJ-0150,Site Survey,1,0,Done
+MS-00598,PRJ-0150,Mounting & Civil,2,0,Done
+MS-00599,PRJ-0150,Electrical & Inverter,3,0,Done
+MS-00600,PRJ-0150,Net-Metering & Commissioning,4,0,Done
+MS-00601,PRJ-0151,Site Survey,1,0,Done
+MS-00602,PRJ-0151,Mounting & Civil,2,0,Done
+MS-00603,PRJ-0151,Electrical & Inverter,3,0,Done
+MS-00604,PRJ-0151,Net-Metering & Commissioning,4,0,Done
+MS-00605,PRJ-0152,Site Survey,1,0,Done
+MS-00606,PRJ-0152,Mounting & Civil,2,0,Done
+MS-00607,PRJ-0152,Electrical & Inverter,3,1,Done
+MS-00608,PRJ-0152,Net-Metering & Commissioning,4,1,Done
+MS-00609,PRJ-0153,Site Survey,1,0,Done
+MS-00610,PRJ-0153,Mounting & Civil,2,0,Done
+MS-00611,PRJ-0153,Electrical & Inverter,3,0,Done
+MS-00612,PRJ-0153,Net-Metering & Commissioning,4,0,Done
+MS-00613,PRJ-0154,Site Survey,1,0,Done
+MS-00614,PRJ-0154,Mounting & Civil,2,0,Done
+MS-00615,PRJ-0154,Electrical & Inverter,3,0,Done
+MS-00616,PRJ-0154,Net-Metering & Commissioning,4,0,Done
+MS-00617,PRJ-0155,Site Survey,1,0,Done
+MS-00618,PRJ-0155,Mounting & Civil,2,0,Done
+MS-00619,PRJ-0155,Electrical & Inverter,3,0,Done
+MS-00620,PRJ-0155,Net-Metering & Commissioning,4,0,Done
+MS-00621,PRJ-0156,Site Survey,1,0,Done
+MS-00622,PRJ-0156,Mounting & Civil,2,0,Done
+MS-00623,PRJ-0156,Electrical & Inverter,3,0,Done
+MS-00624,PRJ-0156,Net-Metering & Commissioning,4,0,Done
+MS-00625,PRJ-0157,Site Survey,1,0,Done
+MS-00626,PRJ-0157,Mounting & Civil,2,0,Done
+MS-00627,PRJ-0157,Electrical & Inverter,3,0,Done
+MS-00628,PRJ-0157,Net-Metering & Commissioning,4,0,Done
+MS-00629,PRJ-0158,Site Survey,1,0,Done
+MS-00630,PRJ-0158,Mounting & Civil,2,0,Done
+MS-00631,PRJ-0158,Electrical & Inverter,3,0,Done
+MS-00632,PRJ-0158,Net-Metering & Commissioning,4,0,Done
+MS-00633,PRJ-0159,Site Survey,1,0,Done
+MS-00634,PRJ-0159,Mounting & Civil,2,0,Done
+MS-00635,PRJ-0159,Electrical & Inverter,3,1,Done
+MS-00636,PRJ-0159,Net-Metering & Commissioning,4,1,Done
+MS-00637,PRJ-0160,Site Survey,1,0,Done
+MS-00638,PRJ-0160,Mounting & Civil,2,0,Done
+MS-00639,PRJ-0160,Electrical & Inverter,3,1,Done
+MS-00640,PRJ-0160,Net-Metering & Commissioning,4,1,Done
+MS-00641,PRJ-0161,Site Survey,1,0,Done
+MS-00642,PRJ-0161,Mounting & Civil,2,0,Done
+MS-00643,PRJ-0161,Electrical & Inverter,3,0,Done
+MS-00644,PRJ-0161,Net-Metering & Commissioning,4,0,Done
+MS-00645,PRJ-0162,Site Survey,1,0,Done
+MS-00646,PRJ-0162,Mounting & Civil,2,0,Done
+MS-00647,PRJ-0162,Electrical & Inverter,3,1,Done
+MS-00648,PRJ-0162,Net-Metering & Commissioning,4,1,Done
+MS-00649,PRJ-0163,Site Survey,1,0,Done
+MS-00650,PRJ-0163,Mounting & Civil,2,0,Done
+MS-00651,PRJ-0163,Electrical & Inverter,3,0,Done
+MS-00652,PRJ-0163,Net-Metering & Commissioning,4,0,Done
+MS-00653,PRJ-0164,Site Survey,1,0,Done
+MS-00654,PRJ-0164,Mounting & Civil,2,0,Done
+MS-00655,PRJ-0164,Electrical & Inverter,3,0,Done
+MS-00656,PRJ-0164,Net-Metering & Commissioning,4,0,Done
+MS-00657,PRJ-0165,Site Survey,1,0,Done
+MS-00658,PRJ-0165,Mounting & Civil,2,0,Done
+MS-00659,PRJ-0165,Electrical & Inverter,3,0,Done
+MS-00660,PRJ-0165,Net-Metering & Commissioning,4,0,Done
+MS-00661,PRJ-0166,Site Survey,1,0,Done
+MS-00662,PRJ-0166,Mounting & Civil,2,0,Done
+MS-00663,PRJ-0166,Electrical & Inverter,3,0,Done
+MS-00664,PRJ-0166,Net-Metering & Commissioning,4,0,Done
+MS-00665,PRJ-0167,Site Survey,1,0,Done
+MS-00666,PRJ-0167,Mounting & Civil,2,0,Done
+MS-00667,PRJ-0167,Electrical & Inverter,3,0,Done
+MS-00668,PRJ-0167,Net-Metering & Commissioning,4,0,Done
+MS-00669,PRJ-0168,Site Survey,1,0,Done
+MS-00670,PRJ-0168,Mounting & Civil,2,0,Done
+MS-00671,PRJ-0168,Electrical & Inverter,3,1,Done
+MS-00672,PRJ-0168,Net-Metering & Commissioning,4,1,Done
+MS-00673,PRJ-0169,Site Survey,1,0,Done
+MS-00674,PRJ-0169,Mounting & Civil,2,0,Done
+MS-00675,PRJ-0169,Electrical & Inverter,3,1,Done
+MS-00676,PRJ-0169,Net-Metering & Commissioning,4,1,Done
+MS-00677,PRJ-0170,Site Survey,1,0,Done
+MS-00678,PRJ-0170,Mounting & Civil,2,0,Done
+MS-00679,PRJ-0170,Electrical & Inverter,3,1,Done
+MS-00680,PRJ-0170,Net-Metering & Commissioning,4,1,Done
+MS-00681,PRJ-0171,Site Survey,1,0,Done
+MS-00682,PRJ-0171,Mounting & Civil,2,0,Done
+MS-00683,PRJ-0171,Electrical & Inverter,3,0,Done
+MS-00684,PRJ-0171,Net-Metering & Commissioning,4,0,Done
+MS-00685,PRJ-0172,Site Survey,1,0,Done
+MS-00686,PRJ-0172,Mounting & Civil,2,0,Done
+MS-00687,PRJ-0172,Electrical & Inverter,3,1,Done
+MS-00688,PRJ-0172,Net-Metering & Commissioning,4,1,Done
+MS-00689,PRJ-0173,Site Survey,1,0,Done
+MS-00690,PRJ-0173,Mounting & Civil,2,0,Done
+MS-00691,PRJ-0173,Electrical & Inverter,3,1,Done
+MS-00692,PRJ-0173,Net-Metering & Commissioning,4,1,Done
+MS-00693,PRJ-0174,Site Survey,1,0,Done
+MS-00694,PRJ-0174,Mounting & Civil,2,0,Done
+MS-00695,PRJ-0174,Electrical & Inverter,3,0,Done
+MS-00696,PRJ-0174,Net-Metering & Commissioning,4,0,Done
+MS-00697,PRJ-0175,Site Survey,1,0,Done
+MS-00698,PRJ-0175,Mounting & Civil,2,0,Done
+MS-00699,PRJ-0175,Electrical & Inverter,3,0,Done
+MS-00700,PRJ-0175,Net-Metering & Commissioning,4,0,Done
+MS-00701,PRJ-0176,Site Survey,1,0,Done
+MS-00702,PRJ-0176,Mounting & Civil,2,0,Done
+MS-00703,PRJ-0176,Electrical & Inverter,3,0,Done
+MS-00704,PRJ-0176,Net-Metering & Commissioning,4,0,Done
+MS-00705,PRJ-0177,Site Survey,1,0,Done
+MS-00706,PRJ-0177,Mounting & Civil,2,0,Done
+MS-00707,PRJ-0177,Electrical & Inverter,3,0,Done
+MS-00708,PRJ-0177,Net-Metering & Commissioning,4,0,Done
+MS-00709,PRJ-0178,Site Survey,1,0,Done
+MS-00710,PRJ-0178,Mounting & Civil,2,0,Done
+MS-00711,PRJ-0178,Electrical & Inverter,3,0,Done
+MS-00712,PRJ-0178,Net-Metering & Commissioning,4,0,Done
+MS-00713,PRJ-0179,Site Survey,1,0,Done
+MS-00714,PRJ-0179,Mounting & Civil,2,0,Done
+MS-00715,PRJ-0179,Electrical & Inverter,3,0,Done
+MS-00716,PRJ-0179,Net-Metering & Commissioning,4,0,Done
+MS-00717,PRJ-0180,Site Survey,1,0,Done
+MS-00718,PRJ-0180,Mounting & Civil,2,0,Done
+MS-00719,PRJ-0180,Electrical & Inverter,3,0,Done
+MS-00720,PRJ-0180,Net-Metering & Commissioning,4,0,Done
+MS-00721,PRJ-0181,Site Survey,1,0,Done
+MS-00722,PRJ-0181,Mounting & Civil,2,0,Done
+MS-00723,PRJ-0181,Electrical & Inverter,3,0,Done
+MS-00724,PRJ-0181,Net-Metering & Commissioning,4,0,Done
+MS-00725,PRJ-0182,Site Survey,1,0,Done
+MS-00726,PRJ-0182,Mounting & Civil,2,0,Done
+MS-00727,PRJ-0182,Electrical & Inverter,3,0,Done
+MS-00728,PRJ-0182,Net-Metering & Commissioning,4,0,Done
+MS-00729,PRJ-0183,Site Survey,1,0,Done
+MS-00730,PRJ-0183,Mounting & Civil,2,0,Done
+MS-00731,PRJ-0183,Electrical & Inverter,3,1,Done
+MS-00732,PRJ-0183,Net-Metering & Commissioning,4,1,Done
+MS-00733,PRJ-0184,Site Survey,1,0,Done
+MS-00734,PRJ-0184,Mounting & Civil,2,0,Done
+MS-00735,PRJ-0184,Electrical & Inverter,3,0,Done
+MS-00736,PRJ-0184,Net-Metering & Commissioning,4,0,Done
+MS-00737,PRJ-0185,Site Survey,1,0,Done
+MS-00738,PRJ-0185,Mounting & Civil,2,0,Done
+MS-00739,PRJ-0185,Electrical & Inverter,3,1,Done
+MS-00740,PRJ-0185,Net-Metering & Commissioning,4,1,Done
+MS-00741,PRJ-0186,Site Survey,1,0,Done
+MS-00742,PRJ-0186,Mounting & Civil,2,0,Done
+MS-00743,PRJ-0186,Electrical & Inverter,3,0,Done
+MS-00744,PRJ-0186,Net-Metering & Commissioning,4,0,Done
+MS-00745,PRJ-0187,Site Survey,1,0,Done
+MS-00746,PRJ-0187,Mounting & Civil,2,0,Done
+MS-00747,PRJ-0187,Electrical & Inverter,3,0,Done
+MS-00748,PRJ-0187,Net-Metering & Commissioning,4,0,Done
+MS-00749,PRJ-0188,Site Survey,1,0,Done
+MS-00750,PRJ-0188,Mounting & Civil,2,0,Done
+MS-00751,PRJ-0188,Electrical & Inverter,3,0,Done
+MS-00752,PRJ-0188,Net-Metering & Commissioning,4,0,Done
+MS-00753,PRJ-0189,Site Survey,1,0,Done
+MS-00754,PRJ-0189,Mounting & Civil,2,0,Done
+MS-00755,PRJ-0189,Electrical & Inverter,3,1,Done
+MS-00756,PRJ-0189,Net-Metering & Commissioning,4,1,Done
+MS-00757,PRJ-0190,Site Survey,1,0,Done
+MS-00758,PRJ-0190,Mounting & Civil,2,0,Done
+MS-00759,PRJ-0190,Electrical & Inverter,3,0,Done
+MS-00760,PRJ-0190,Net-Metering & Commissioning,4,0,Done
+MS-00761,PRJ-0191,Site Survey,1,0,Done
+MS-00762,PRJ-0191,Mounting & Civil,2,0,Done
+MS-00763,PRJ-0191,Electrical & Inverter,3,1,Done
+MS-00764,PRJ-0191,Net-Metering & Commissioning,4,1,Done
+MS-00765,PRJ-0192,Site Survey,1,0,Done
+MS-00766,PRJ-0192,Mounting & Civil,2,0,Done
+MS-00767,PRJ-0192,Electrical & Inverter,3,0,Done
+MS-00768,PRJ-0192,Net-Metering & Commissioning,4,0,Done
+MS-00769,PRJ-0193,Site Survey,1,0,Done
+MS-00770,PRJ-0193,Mounting & Civil,2,0,Done
+MS-00771,PRJ-0193,Electrical & Inverter,3,0,Done
+MS-00772,PRJ-0193,Net-Metering & Commissioning,4,0,Done
+MS-00773,PRJ-0194,Site Survey,1,0,Done
+MS-00774,PRJ-0194,Mounting & Civil,2,0,Done
+MS-00775,PRJ-0194,Electrical & Inverter,3,0,Done
+MS-00776,PRJ-0194,Net-Metering & Commissioning,4,0,Done
+MS-00777,PRJ-0195,Site Survey,1,0,Done
+MS-00778,PRJ-0195,Mounting & Civil,2,0,Done
+MS-00779,PRJ-0195,Electrical & Inverter,3,0,Done
+MS-00780,PRJ-0195,Net-Metering & Commissioning,4,0,Done
+MS-00781,PRJ-0196,Site Survey,1,0,Done
+MS-00782,PRJ-0196,Mounting & Civil,2,0,Done
+MS-00783,PRJ-0196,Electrical & Inverter,3,0,Done
+MS-00784,PRJ-0196,Net-Metering & Commissioning,4,0,Done
+MS-00785,PRJ-0197,Site Survey,1,0,Done
+MS-00786,PRJ-0197,Mounting & Civil,2,0,Done
+MS-00787,PRJ-0197,Electrical & Inverter,3,0,Done
+MS-00788,PRJ-0197,Net-Metering & Commissioning,4,0,Done
+MS-00789,PRJ-0198,Site Survey,1,0,Done
+MS-00790,PRJ-0198,Mounting & Civil,2,0,Done
+MS-00791,PRJ-0198,Electrical & Inverter,3,0,Done
+MS-00792,PRJ-0198,Net-Metering & Commissioning,4,0,Done
+MS-00793,PRJ-0199,Site Survey,1,0,Done
+MS-00794,PRJ-0199,Mounting & Civil,2,0,Done
+MS-00795,PRJ-0199,Electrical & Inverter,3,0,Done
+MS-00796,PRJ-0199,Net-Metering & Commissioning,4,0,Done
+MS-00797,PRJ-0200,Site Survey,1,0,Done
+MS-00798,PRJ-0200,Mounting & Civil,2,0,Done
+MS-00799,PRJ-0200,Electrical & Inverter,3,0,Done
+MS-00800,PRJ-0200,Net-Metering & Commissioning,4,0,Done
+MS-00801,PRJ-0201,Site Survey,1,0,Done
+MS-00802,PRJ-0201,Mounting & Civil,2,0,Done
+MS-00803,PRJ-0201,Electrical & Inverter,3,0,Done
+MS-00804,PRJ-0201,Net-Metering & Commissioning,4,0,Done
+MS-00805,PRJ-0202,Site Survey,1,0,Done
+MS-00806,PRJ-0202,Mounting & Civil,2,0,Done
+MS-00807,PRJ-0202,Electrical & Inverter,3,1,Done
+MS-00808,PRJ-0202,Net-Metering & Commissioning,4,1,Done
+MS-00809,PRJ-0203,Site Survey,1,0,Done
+MS-00810,PRJ-0203,Mounting & Civil,2,0,Done
+MS-00811,PRJ-0203,Electrical & Inverter,3,0,Done
+MS-00812,PRJ-0203,Net-Metering & Commissioning,4,0,Done
+MS-00813,PRJ-0204,Site Survey,1,0,Done
+MS-00814,PRJ-0204,Mounting & Civil,2,0,Done
+MS-00815,PRJ-0204,Electrical & Inverter,3,0,Done
+MS-00816,PRJ-0204,Net-Metering & Commissioning,4,0,Done
+MS-00817,PRJ-0205,Site Survey,1,0,Done
+MS-00818,PRJ-0205,Mounting & Civil,2,0,Done
+MS-00819,PRJ-0205,Electrical & Inverter,3,0,Done
+MS-00820,PRJ-0205,Net-Metering & Commissioning,4,0,Done
+MS-00821,PRJ-0206,Site Survey,1,0,Done
+MS-00822,PRJ-0206,Mounting & Civil,2,0,Done
+MS-00823,PRJ-0206,Electrical & Inverter,3,0,Done
+MS-00824,PRJ-0206,Net-Metering & Commissioning,4,0,Done
+MS-00825,PRJ-0207,Site Survey,1,0,Done
+MS-00826,PRJ-0207,Mounting & Civil,2,0,Done
+MS-00827,PRJ-0207,Electrical & Inverter,3,1,Done
+MS-00828,PRJ-0207,Net-Metering & Commissioning,4,1,Done
+MS-00829,PRJ-0208,Site Survey,1,0,Done
+MS-00830,PRJ-0208,Mounting & Civil,2,0,Done
+MS-00831,PRJ-0208,Electrical & Inverter,3,0,Done
+MS-00832,PRJ-0208,Net-Metering & Commissioning,4,0,Done
+MS-00833,PRJ-0209,Site Survey,1,0,Done
+MS-00834,PRJ-0209,Mounting & Civil,2,0,Done
+MS-00835,PRJ-0209,Electrical & Inverter,3,1,Done
+MS-00836,PRJ-0209,Net-Metering & Commissioning,4,1,Done
+MS-00837,PRJ-0210,Site Survey,1,0,Done
+MS-00838,PRJ-0210,Mounting & Civil,2,0,Done
+MS-00839,PRJ-0210,Electrical & Inverter,3,0,Done
+MS-00840,PRJ-0210,Net-Metering & Commissioning,4,0,Done
+MS-00841,PRJ-0211,Site Survey,1,0,Done
+MS-00842,PRJ-0211,Mounting & Civil,2,0,Done
+MS-00843,PRJ-0211,Electrical & Inverter,3,1,Done
+MS-00844,PRJ-0211,Net-Metering & Commissioning,4,1,Done
+MS-00845,PRJ-0212,Site Survey,1,0,Done
+MS-00846,PRJ-0212,Mounting & Civil,2,0,Done
+MS-00847,PRJ-0212,Electrical & Inverter,3,0,Done
+MS-00848,PRJ-0212,Net-Metering & Commissioning,4,0,Done
+MS-00849,PRJ-0213,Site Survey,1,0,Done
+MS-00850,PRJ-0213,Mounting & Civil,2,0,Done
+MS-00851,PRJ-0213,Electrical & Inverter,3,0,Done
+MS-00852,PRJ-0213,Net-Metering & Commissioning,4,0,Done
+MS-00853,PRJ-0214,Site Survey,1,0,Done
+MS-00854,PRJ-0214,Mounting & Civil,2,0,Done
+MS-00855,PRJ-0214,Electrical & Inverter,3,0,Done
+MS-00856,PRJ-0214,Net-Metering & Commissioning,4,0,Done
+MS-00857,PRJ-0215,Site Survey,1,0,Done
+MS-00858,PRJ-0215,Mounting & Civil,2,0,Done
+MS-00859,PRJ-0215,Electrical & Inverter,3,1,Done
+MS-00860,PRJ-0215,Net-Metering & Commissioning,4,1,Done
+MS-00861,PRJ-0216,Site Survey,1,0,Done
+MS-00862,PRJ-0216,Mounting & Civil,2,0,Done
+MS-00863,PRJ-0216,Electrical & Inverter,3,1,Done
+MS-00864,PRJ-0216,Net-Metering & Commissioning,4,1,Done
+MS-00865,PRJ-0217,Site Survey,1,0,Done
+MS-00866,PRJ-0217,Mounting & Civil,2,0,Done
+MS-00867,PRJ-0217,Electrical & Inverter,3,0,Done
+MS-00868,PRJ-0217,Net-Metering & Commissioning,4,0,Done
+MS-00869,PRJ-0218,Site Survey,1,0,Done
+MS-00870,PRJ-0218,Mounting & Civil,2,0,Done
+MS-00871,PRJ-0218,Electrical & Inverter,3,0,Done
+MS-00872,PRJ-0218,Net-Metering & Commissioning,4,0,Done
+MS-00873,PRJ-0219,Site Survey,1,0,Done
+MS-00874,PRJ-0219,Mounting & Civil,2,0,Done
+MS-00875,PRJ-0219,Electrical & Inverter,3,0,Done
+MS-00876,PRJ-0219,Net-Metering & Commissioning,4,0,Done
+MS-00877,PRJ-0220,Site Survey,1,0,Done
+MS-00878,PRJ-0220,Mounting & Civil,2,0,Done
+MS-00879,PRJ-0220,Electrical & Inverter,3,1,Done
+MS-00880,PRJ-0220,Net-Metering & Commissioning,4,1,Done
+MS-00881,PRJ-0221,Site Survey,1,0,Done
+MS-00882,PRJ-0221,Mounting & Civil,2,0,Done
+MS-00883,PRJ-0221,Electrical & Inverter,3,1,Done
+MS-00884,PRJ-0221,Net-Metering & Commissioning,4,1,Done
+MS-00885,PRJ-0222,Site Survey,1,0,Done
+MS-00886,PRJ-0222,Mounting & Civil,2,0,Done
+MS-00887,PRJ-0222,Electrical & Inverter,3,0,Done
+MS-00888,PRJ-0222,Net-Metering & Commissioning,4,0,Done
+MS-00889,PRJ-0223,Site Survey,1,0,Done
+MS-00890,PRJ-0223,Mounting & Civil,2,0,Done
+MS-00891,PRJ-0223,Electrical & Inverter,3,1,Done
+MS-00892,PRJ-0223,Net-Metering & Commissioning,4,1,Done
+MS-00893,PRJ-0224,Site Survey,1,0,Done
+MS-00894,PRJ-0224,Mounting & Civil,2,0,Done
+MS-00895,PRJ-0224,Electrical & Inverter,3,1,Done
+MS-00896,PRJ-0224,Net-Metering & Commissioning,4,1,Done
+MS-00897,PRJ-0225,Site Survey,1,0,Done
+MS-00898,PRJ-0225,Mounting & Civil,2,0,Done
+MS-00899,PRJ-0225,Electrical & Inverter,3,1,Done
+MS-00900,PRJ-0225,Net-Metering & Commissioning,4,1,Done
+MS-00901,PRJ-0226,Site Survey,1,0,Done
+MS-00902,PRJ-0226,Mounting & Civil,2,0,Done
+MS-00903,PRJ-0226,Electrical & Inverter,3,1,Done
+MS-00904,PRJ-0226,Net-Metering & Commissioning,4,1,Done
+MS-00905,PRJ-0227,Site Survey,1,0,Done
+MS-00906,PRJ-0227,Mounting & Civil,2,0,Done
+MS-00907,PRJ-0227,Electrical & Inverter,3,1,Done
+MS-00908,PRJ-0227,Net-Metering & Commissioning,4,1,Done
+MS-00909,PRJ-0228,Site Survey,1,0,Done
+MS-00910,PRJ-0228,Mounting & Civil,2,0,Done
+MS-00911,PRJ-0228,Electrical & Inverter,3,0,Done
+MS-00912,PRJ-0228,Net-Metering & Commissioning,4,0,Done
+MS-00913,PRJ-0229,Site Survey,1,0,Done
+MS-00914,PRJ-0229,Mounting & Civil,2,0,Done
+MS-00915,PRJ-0229,Electrical & Inverter,3,1,Done
+MS-00916,PRJ-0229,Net-Metering & Commissioning,4,1,Done
+MS-00917,PRJ-0230,Site Survey,1,0,Done
+MS-00918,PRJ-0230,Mounting & Civil,2,0,Done
+MS-00919,PRJ-0230,Electrical & Inverter,3,0,Done
+MS-00920,PRJ-0230,Net-Metering & Commissioning,4,0,Done
+MS-00921,PRJ-0231,Site Survey,1,0,Done
+MS-00922,PRJ-0231,Mounting & Civil,2,0,Done
+MS-00923,PRJ-0231,Electrical & Inverter,3,0,Done
+MS-00924,PRJ-0231,Net-Metering & Commissioning,4,0,Done
+MS-00925,PRJ-0232,Site Survey,1,0,Done
+MS-00926,PRJ-0232,Mounting & Civil,2,0,Done
+MS-00927,PRJ-0232,Electrical & Inverter,3,0,Done
+MS-00928,PRJ-0232,Net-Metering & Commissioning,4,0,Done
+MS-00929,PRJ-0233,Site Survey,1,0,Done
+MS-00930,PRJ-0233,Mounting & Civil,2,0,Done
+MS-00931,PRJ-0233,Electrical & Inverter,3,0,Done
+MS-00932,PRJ-0233,Net-Metering & Commissioning,4,0,Done
+MS-00933,PRJ-0234,Site Survey,1,0,Done
+MS-00934,PRJ-0234,Mounting & Civil,2,0,Done
+MS-00935,PRJ-0234,Electrical & Inverter,3,0,Done
+MS-00936,PRJ-0234,Net-Metering & Commissioning,4,0,Done
+MS-00937,PRJ-0235,Site Survey,1,0,Done
+MS-00938,PRJ-0235,Mounting & Civil,2,0,Done
+MS-00939,PRJ-0235,Electrical & Inverter,3,0,Done
+MS-00940,PRJ-0235,Net-Metering & Commissioning,4,0,Done
+MS-00941,PRJ-0236,Site Survey,1,0,Done
+MS-00942,PRJ-0236,Mounting & Civil,2,0,Done
+MS-00943,PRJ-0236,Electrical & Inverter,3,1,Done
+MS-00944,PRJ-0236,Net-Metering & Commissioning,4,1,Done
+MS-00945,PRJ-0237,Site Survey,1,0,Done
+MS-00946,PRJ-0237,Mounting & Civil,2,0,Done
+MS-00947,PRJ-0237,Electrical & Inverter,3,1,Done
+MS-00948,PRJ-0237,Net-Metering & Commissioning,4,1,Done
+MS-00949,PRJ-0238,Site Survey,1,0,Done
+MS-00950,PRJ-0238,Mounting & Civil,2,0,Done
+MS-00951,PRJ-0238,Electrical & Inverter,3,0,Done
+MS-00952,PRJ-0238,Net-Metering & Commissioning,4,0,Done
+MS-00953,PRJ-0239,Site Survey,1,0,Done
+MS-00954,PRJ-0239,Mounting & Civil,2,0,Done
+MS-00955,PRJ-0239,Electrical & Inverter,3,1,Done
+MS-00956,PRJ-0239,Net-Metering & Commissioning,4,1,Done
+MS-00957,PRJ-0240,Site Survey,1,0,Done
+MS-00958,PRJ-0240,Mounting & Civil,2,0,Done
+MS-00959,PRJ-0240,Electrical & Inverter,3,0,Done
+MS-00960,PRJ-0240,Net-Metering & Commissioning,4,0,Done
+MS-00961,PRJ-0241,Site Survey,1,0,Done
+MS-00962,PRJ-0241,Mounting & Civil,2,0,Done
+MS-00963,PRJ-0241,Electrical & Inverter,3,0,Done
+MS-00964,PRJ-0241,Net-Metering & Commissioning,4,0,Done
+MS-00965,PRJ-0242,Site Survey,1,0,Done
+MS-00966,PRJ-0242,Mounting & Civil,2,0,Done
+MS-00967,PRJ-0242,Electrical & Inverter,3,0,Done
+MS-00968,PRJ-0242,Net-Metering & Commissioning,4,0,Done
+MS-00969,PRJ-0243,Site Survey,1,0,Done
+MS-00970,PRJ-0243,Mounting & Civil,2,0,Done
+MS-00971,PRJ-0243,Electrical & Inverter,3,0,Done
+MS-00972,PRJ-0243,Net-Metering & Commissioning,4,0,Done
+MS-00973,PRJ-0244,Site Survey,1,0,Done
+MS-00974,PRJ-0244,Mounting & Civil,2,0,Done
+MS-00975,PRJ-0244,Electrical & Inverter,3,0,Done
+MS-00976,PRJ-0244,Net-Metering & Commissioning,4,0,Done
+MS-00977,PRJ-0245,Site Survey,1,0,Done
+MS-00978,PRJ-0245,Mounting & Civil,2,0,Done
+MS-00979,PRJ-0245,Electrical & Inverter,3,1,Done
+MS-00980,PRJ-0245,Net-Metering & Commissioning,4,1,Done
+MS-00981,PRJ-0246,Site Survey,1,0,Done
+MS-00982,PRJ-0246,Mounting & Civil,2,0,Done
+MS-00983,PRJ-0246,Electrical & Inverter,3,1,Done
+MS-00984,PRJ-0246,Net-Metering & Commissioning,4,1,Done
+MS-00985,PRJ-0247,Site Survey,1,0,Done
+MS-00986,PRJ-0247,Mounting & Civil,2,0,Done
+MS-00987,PRJ-0247,Electrical & Inverter,3,1,Done
+MS-00988,PRJ-0247,Net-Metering & Commissioning,4,1,Done
+MS-00989,PRJ-0248,Site Survey,1,0,Done
+MS-00990,PRJ-0248,Mounting & Civil,2,0,Done
+MS-00991,PRJ-0248,Electrical & Inverter,3,0,Done
+MS-00992,PRJ-0248,Net-Metering & Commissioning,4,0,Done
+MS-00993,PRJ-0249,Site Survey,1,0,Done
+MS-00994,PRJ-0249,Mounting & Civil,2,0,Done
+MS-00995,PRJ-0249,Electrical & Inverter,3,1,Done
+MS-00996,PRJ-0249,Net-Metering & Commissioning,4,1,Done
+MS-00997,PRJ-0250,Site Survey,1,0,Done
+MS-00998,PRJ-0250,Mounting & Civil,2,0,Done
+MS-00999,PRJ-0250,Electrical & Inverter,3,0,Done
+MS-01000,PRJ-0250,Net-Metering & Commissioning,4,0,Done
+MS-01001,PRJ-0251,Site Survey,1,0,Done
+MS-01002,PRJ-0251,Mounting & Civil,2,0,Done
+MS-01003,PRJ-0251,Electrical & Inverter,3,0,Done
+MS-01004,PRJ-0251,Net-Metering & Commissioning,4,0,Done
+MS-01005,PRJ-0252,Site Survey,1,0,Done
+MS-01006,PRJ-0252,Mounting & Civil,2,0,Done
+MS-01007,PRJ-0252,Electrical & Inverter,3,0,Done
+MS-01008,PRJ-0252,Net-Metering & Commissioning,4,0,Done
+MS-01009,PRJ-0253,Site Survey,1,0,Done
+MS-01010,PRJ-0253,Mounting & Civil,2,0,Done
+MS-01011,PRJ-0253,Electrical & Inverter,3,0,Done
+MS-01012,PRJ-0253,Net-Metering & Commissioning,4,0,Done
+MS-01013,PRJ-0254,Site Survey,1,0,Done
+MS-01014,PRJ-0254,Mounting & Civil,2,0,Done
+MS-01015,PRJ-0254,Electrical & Inverter,3,1,Done
+MS-01016,PRJ-0254,Net-Metering & Commissioning,4,1,Done
+MS-01017,PRJ-0255,Site Survey,1,0,Done
+MS-01018,PRJ-0255,Mounting & Civil,2,0,Done
+MS-01019,PRJ-0255,Electrical & Inverter,3,1,Done
+MS-01020,PRJ-0255,Net-Metering & Commissioning,4,1,Done
+MS-01021,PRJ-0256,Site Survey,1,0,Done
+MS-01022,PRJ-0256,Mounting & Civil,2,0,Done
+MS-01023,PRJ-0256,Electrical & Inverter,3,0,Done
+MS-01024,PRJ-0256,Net-Metering & Commissioning,4,0,Done
+MS-01025,PRJ-0257,Site Survey,1,0,Done
+MS-01026,PRJ-0257,Mounting & Civil,2,0,Done
+MS-01027,PRJ-0257,Electrical & Inverter,3,0,Done
+MS-01028,PRJ-0257,Net-Metering & Commissioning,4,0,Done
+MS-01029,PRJ-0258,Site Survey,1,0,Done
+MS-01030,PRJ-0258,Mounting & Civil,2,0,Done
+MS-01031,PRJ-0258,Electrical & Inverter,3,0,Done
+MS-01032,PRJ-0258,Net-Metering & Commissioning,4,0,Done
+MS-01033,PRJ-0259,Site Survey,1,0,Done
+MS-01034,PRJ-0259,Mounting & Civil,2,0,Done
+MS-01035,PRJ-0259,Electrical & Inverter,3,0,Done
+MS-01036,PRJ-0259,Net-Metering & Commissioning,4,0,Done
+MS-01037,PRJ-0260,Site Survey,1,0,Done
+MS-01038,PRJ-0260,Mounting & Civil,2,0,Done
+MS-01039,PRJ-0260,Electrical & Inverter,3,0,Done
+MS-01040,PRJ-0260,Net-Metering & Commissioning,4,0,Done
+MS-01041,PRJ-0261,Site Survey,1,0,Done
+MS-01042,PRJ-0261,Mounting & Civil,2,0,Done
+MS-01043,PRJ-0261,Electrical & Inverter,3,1,Done
+MS-01044,PRJ-0261,Net-Metering & Commissioning,4,1,Done
+MS-01045,PRJ-0262,Site Survey,1,0,Done
+MS-01046,PRJ-0262,Mounting & Civil,2,0,Done
+MS-01047,PRJ-0262,Electrical & Inverter,3,0,Done
+MS-01048,PRJ-0262,Net-Metering & Commissioning,4,0,Done
+MS-01049,PRJ-0263,Site Survey,1,0,Done
+MS-01050,PRJ-0263,Mounting & Civil,2,0,Done
+MS-01051,PRJ-0263,Electrical & Inverter,3,1,Done
+MS-01052,PRJ-0263,Net-Metering & Commissioning,4,1,Done
+MS-01053,PRJ-0264,Site Survey,1,0,Done
+MS-01054,PRJ-0264,Mounting & Civil,2,0,Done
+MS-01055,PRJ-0264,Electrical & Inverter,3,1,Done
+MS-01056,PRJ-0264,Net-Metering & Commissioning,4,1,Done
+MS-01057,PRJ-0265,Site Survey,1,0,Done
+MS-01058,PRJ-0265,Mounting & Civil,2,0,Done
+MS-01059,PRJ-0265,Electrical & Inverter,3,1,Done
+MS-01060,PRJ-0265,Net-Metering & Commissioning,4,1,Done
+MS-01061,PRJ-0266,Site Survey,1,0,Done
+MS-01062,PRJ-0266,Mounting & Civil,2,0,Done
+MS-01063,PRJ-0266,Electrical & Inverter,3,0,Done
+MS-01064,PRJ-0266,Net-Metering & Commissioning,4,0,Done
+MS-01065,PRJ-0267,Site Survey,1,0,Done
+MS-01066,PRJ-0267,Mounting & Civil,2,0,Done
+MS-01067,PRJ-0267,Electrical & Inverter,3,0,Done
+MS-01068,PRJ-0267,Net-Metering & Commissioning,4,0,Done
+MS-01069,PRJ-0268,Site Survey,1,0,Done
+MS-01070,PRJ-0268,Mounting & Civil,2,0,Done
+MS-01071,PRJ-0268,Electrical & Inverter,3,0,Done
+MS-01072,PRJ-0268,Net-Metering & Commissioning,4,0,Done
+MS-01073,PRJ-0269,Site Survey,1,0,Done
+MS-01074,PRJ-0269,Mounting & Civil,2,0,Done
+MS-01075,PRJ-0269,Electrical & Inverter,3,0,Done
+MS-01076,PRJ-0269,Net-Metering & Commissioning,4,0,Done
+MS-01077,PRJ-0270,Site Survey,1,0,Done
+MS-01078,PRJ-0270,Mounting & Civil,2,0,Done
+MS-01079,PRJ-0270,Electrical & Inverter,3,0,Done
+MS-01080,PRJ-0270,Net-Metering & Commissioning,4,0,Done
+MS-01081,PRJ-0271,Site Survey,1,0,Done
+MS-01082,PRJ-0271,Mounting & Civil,2,0,Done
+MS-01083,PRJ-0271,Electrical & Inverter,3,0,Done
+MS-01084,PRJ-0271,Net-Metering & Commissioning,4,0,Done
+MS-01085,PRJ-0272,Site Survey,1,0,Done
+MS-01086,PRJ-0272,Mounting & Civil,2,0,Done
+MS-01087,PRJ-0272,Electrical & Inverter,3,0,Done
+MS-01088,PRJ-0272,Net-Metering & Commissioning,4,0,Done
+MS-01089,PRJ-0273,Site Survey,1,0,Done
+MS-01090,PRJ-0273,Mounting & Civil,2,0,Done
+MS-01091,PRJ-0273,Electrical & Inverter,3,1,Done
+MS-01092,PRJ-0273,Net-Metering & Commissioning,4,1,Done
+MS-01093,PRJ-0274,Site Survey,1,0,Done
+MS-01094,PRJ-0274,Mounting & Civil,2,0,Done
+MS-01095,PRJ-0274,Electrical & Inverter,3,0,Done
+MS-01096,PRJ-0274,Net-Metering & Commissioning,4,0,Done
+MS-01097,PRJ-0275,Site Survey,1,0,Done
+MS-01098,PRJ-0275,Mounting & Civil,2,0,Done
+MS-01099,PRJ-0275,Electrical & Inverter,3,1,Done
+MS-01100,PRJ-0275,Net-Metering & Commissioning,4,1,Done
+MS-01101,PRJ-0276,Site Survey,1,0,Done
+MS-01102,PRJ-0276,Mounting & Civil,2,0,Done
+MS-01103,PRJ-0276,Electrical & Inverter,3,1,Done
+MS-01104,PRJ-0276,Net-Metering & Commissioning,4,1,Done
+MS-01105,PRJ-0277,Site Survey,1,0,Done
+MS-01106,PRJ-0277,Mounting & Civil,2,0,Done
+MS-01107,PRJ-0277,Electrical & Inverter,3,0,Done
+MS-01108,PRJ-0277,Net-Metering & Commissioning,4,0,Done
+MS-01109,PRJ-0278,Site Survey,1,0,Done
+MS-01110,PRJ-0278,Mounting & Civil,2,0,Done
+MS-01111,PRJ-0278,Electrical & Inverter,3,1,Done
+MS-01112,PRJ-0278,Net-Metering & Commissioning,4,1,Done
+MS-01113,PRJ-0279,Site Survey,1,0,Done
+MS-01114,PRJ-0279,Mounting & Civil,2,0,Done
+MS-01115,PRJ-0279,Electrical & Inverter,3,0,Done
+MS-01116,PRJ-0279,Net-Metering & Commissioning,4,0,Done
+MS-01117,PRJ-0280,Site Survey,1,0,Done
+MS-01118,PRJ-0280,Mounting & Civil,2,0,Done
+MS-01119,PRJ-0280,Electrical & Inverter,3,0,Done
+MS-01120,PRJ-0280,Net-Metering & Commissioning,4,0,Done
+MS-01121,PRJ-0281,Site Survey,1,0,Done
+MS-01122,PRJ-0281,Mounting & Civil,2,0,Done
+MS-01123,PRJ-0281,Electrical & Inverter,3,0,Done
+MS-01124,PRJ-0281,Net-Metering & Commissioning,4,0,Done
+MS-01125,PRJ-0282,Site Survey,1,0,Done
+MS-01126,PRJ-0282,Mounting & Civil,2,0,Done
+MS-01127,PRJ-0282,Electrical & Inverter,3,0,Done
+MS-01128,PRJ-0282,Net-Metering & Commissioning,4,0,Done
+MS-01129,PRJ-0283,Site Survey,1,0,Done
+MS-01130,PRJ-0283,Mounting & Civil,2,0,Done
+MS-01131,PRJ-0283,Electrical & Inverter,3,0,Done
+MS-01132,PRJ-0283,Net-Metering & Commissioning,4,0,Done
+MS-01133,PRJ-0284,Site Survey,1,0,Done
+MS-01134,PRJ-0284,Mounting & Civil,2,0,Done
+MS-01135,PRJ-0284,Electrical & Inverter,3,0,Done
+MS-01136,PRJ-0284,Net-Metering & Commissioning,4,0,Done
+MS-01137,PRJ-0285,Site Survey,1,0,Done
+MS-01138,PRJ-0285,Mounting & Civil,2,0,Done
+MS-01139,PRJ-0285,Electrical & Inverter,3,1,Done
+MS-01140,PRJ-0285,Net-Metering & Commissioning,4,1,Done
+MS-01141,PRJ-0286,Site Survey,1,0,Done
+MS-01142,PRJ-0286,Mounting & Civil,2,0,Done
+MS-01143,PRJ-0286,Electrical & Inverter,3,0,Done
+MS-01144,PRJ-0286,Net-Metering & Commissioning,4,0,Done
+MS-01145,PRJ-0287,Site Survey,1,0,Done
+MS-01146,PRJ-0287,Mounting & Civil,2,0,Done
+MS-01147,PRJ-0287,Electrical & Inverter,3,0,Done
+MS-01148,PRJ-0287,Net-Metering & Commissioning,4,0,Done
+MS-01149,PRJ-0288,Site Survey,1,0,Done
+MS-01150,PRJ-0288,Mounting & Civil,2,0,Done
+MS-01151,PRJ-0288,Electrical & Inverter,3,0,Done
+MS-01152,PRJ-0288,Net-Metering & Commissioning,4,0,Done
+MS-01153,PRJ-0289,Site Survey,1,0,Done
+MS-01154,PRJ-0289,Mounting & Civil,2,0,Done
+MS-01155,PRJ-0289,Electrical & Inverter,3,0,Done
+MS-01156,PRJ-0289,Net-Metering & Commissioning,4,0,Done
+MS-01157,PRJ-0290,Site Survey,1,0,Done
+MS-01158,PRJ-0290,Mounting & Civil,2,0,Done
+MS-01159,PRJ-0290,Electrical & Inverter,3,0,Done
+MS-01160,PRJ-0290,Net-Metering & Commissioning,4,0,Done
+MS-01161,PRJ-0291,Site Survey,1,0,Done
+MS-01162,PRJ-0291,Mounting & Civil,2,0,Done
+MS-01163,PRJ-0291,Electrical & Inverter,3,0,Done
+MS-01164,PRJ-0291,Net-Metering & Commissioning,4,0,Done
+MS-01165,PRJ-0292,Site Survey,1,0,Done
+MS-01166,PRJ-0292,Mounting & Civil,2,0,Done
+MS-01167,PRJ-0292,Electrical & Inverter,3,0,Done
+MS-01168,PRJ-0292,Net-Metering & Commissioning,4,0,Done
+MS-01169,PRJ-0293,Site Survey,1,0,Done
+MS-01170,PRJ-0293,Mounting & Civil,2,0,Done
+MS-01171,PRJ-0293,Electrical & Inverter,3,0,Done
+MS-01172,PRJ-0293,Net-Metering & Commissioning,4,0,Done
+MS-01173,PRJ-0294,Site Survey,1,0,Done
+MS-01174,PRJ-0294,Mounting & Civil,2,0,Done
+MS-01175,PRJ-0294,Electrical & Inverter,3,1,Done
+MS-01176,PRJ-0294,Net-Metering & Commissioning,4,1,Done
+MS-01177,PRJ-0295,Site Survey,1,0,Done
+MS-01178,PRJ-0295,Mounting & Civil,2,0,Done
+MS-01179,PRJ-0295,Electrical & Inverter,3,0,Done
+MS-01180,PRJ-0295,Net-Metering & Commissioning,4,0,Done
+MS-01181,PRJ-0296,Site Survey,1,0,Done
+MS-01182,PRJ-0296,Mounting & Civil,2,0,Done
+MS-01183,PRJ-0296,Electrical & Inverter,3,1,Done
+MS-01184,PRJ-0296,Net-Metering & Commissioning,4,1,Done
+MS-01185,PRJ-0297,Site Survey,1,0,Done
+MS-01186,PRJ-0297,Mounting & Civil,2,0,Done
+MS-01187,PRJ-0297,Electrical & Inverter,3,0,Done
+MS-01188,PRJ-0297,Net-Metering & Commissioning,4,0,Done
+MS-01189,PRJ-0298,Site Survey,1,0,Done
+MS-01190,PRJ-0298,Mounting & Civil,2,0,Done
+MS-01191,PRJ-0298,Electrical & Inverter,3,1,Done
+MS-01192,PRJ-0298,Net-Metering & Commissioning,4,1,Done
+MS-01193,PRJ-0299,Site Survey,1,0,Done
+MS-01194,PRJ-0299,Mounting & Civil,2,0,Done
+MS-01195,PRJ-0299,Electrical & Inverter,3,0,Done
+MS-01196,PRJ-0299,Net-Metering & Commissioning,4,0,Done
+MS-01197,PRJ-0300,Site Survey,1,0,Done
+MS-01198,PRJ-0300,Mounting & Civil,2,0,Done
+MS-01199,PRJ-0300,Electrical & Inverter,3,0,Done
+MS-01200,PRJ-0300,Net-Metering & Commissioning,4,0,Done
+MS-01201,PRJ-0301,Site Survey,1,0,Done
+MS-01202,PRJ-0301,Mounting & Civil,2,0,Done
+MS-01203,PRJ-0301,Electrical & Inverter,3,1,Done
+MS-01204,PRJ-0301,Net-Metering & Commissioning,4,1,Done
+MS-01205,PRJ-0302,Site Survey,1,0,Done
+MS-01206,PRJ-0302,Mounting & Civil,2,0,Done
+MS-01207,PRJ-0302,Electrical & Inverter,3,1,Done
+MS-01208,PRJ-0302,Net-Metering & Commissioning,4,1,Done
+MS-01209,PRJ-0303,Site Survey,1,0,Done
+MS-01210,PRJ-0303,Mounting & Civil,2,0,Done
+MS-01211,PRJ-0303,Electrical & Inverter,3,0,Done
+MS-01212,PRJ-0303,Net-Metering & Commissioning,4,0,Done
+MS-01213,PRJ-0304,Site Survey,1,0,Done
+MS-01214,PRJ-0304,Mounting & Civil,2,0,Done
+MS-01215,PRJ-0304,Electrical & Inverter,3,1,Done
+MS-01216,PRJ-0304,Net-Metering & Commissioning,4,1,Done
+MS-01217,PRJ-0305,Site Survey,1,0,Done
+MS-01218,PRJ-0305,Mounting & Civil,2,0,Done
+MS-01219,PRJ-0305,Electrical & Inverter,3,0,Done
+MS-01220,PRJ-0305,Net-Metering & Commissioning,4,0,Done
+MS-01221,PRJ-0306,Site Survey,1,0,Done
+MS-01222,PRJ-0306,Mounting & Civil,2,0,Done
+MS-01223,PRJ-0306,Electrical & Inverter,3,0,Done
+MS-01224,PRJ-0306,Net-Metering & Commissioning,4,0,Done
+MS-01225,PRJ-0307,Site Survey,1,0,Done
+MS-01226,PRJ-0307,Mounting & Civil,2,0,Done
+MS-01227,PRJ-0307,Electrical & Inverter,3,0,Done
+MS-01228,PRJ-0307,Net-Metering & Commissioning,4,0,Done
+MS-01229,PRJ-0308,Site Survey,1,0,Done
+MS-01230,PRJ-0308,Mounting & Civil,2,0,Done
+MS-01231,PRJ-0308,Electrical & Inverter,3,0,Done
+MS-01232,PRJ-0308,Net-Metering & Commissioning,4,0,Done
+MS-01233,PRJ-0309,Site Survey,1,0,Done
+MS-01234,PRJ-0309,Mounting & Civil,2,0,Done
+MS-01235,PRJ-0309,Electrical & Inverter,3,0,Done
+MS-01236,PRJ-0309,Net-Metering & Commissioning,4,0,Done
+MS-01237,PRJ-0310,Site Survey,1,0,Done
+MS-01238,PRJ-0310,Mounting & Civil,2,0,Done
+MS-01239,PRJ-0310,Electrical & Inverter,3,1,Done
+MS-01240,PRJ-0310,Net-Metering & Commissioning,4,1,Done
+MS-01241,PRJ-0311,Site Survey,1,0,Done
+MS-01242,PRJ-0311,Mounting & Civil,2,0,Done
+MS-01243,PRJ-0311,Electrical & Inverter,3,1,Done
+MS-01244,PRJ-0311,Net-Metering & Commissioning,4,1,Done
+MS-01245,PRJ-0312,Site Survey,1,0,Done
+MS-01246,PRJ-0312,Mounting & Civil,2,0,Done
+MS-01247,PRJ-0312,Electrical & Inverter,3,0,Done
+MS-01248,PRJ-0312,Net-Metering & Commissioning,4,0,Done
+MS-01249,PRJ-0313,Site Survey,1,0,Done
+MS-01250,PRJ-0313,Mounting & Civil,2,0,Done
+MS-01251,PRJ-0313,Electrical & Inverter,3,0,Done
+MS-01252,PRJ-0313,Net-Metering & Commissioning,4,0,Done
+MS-01253,PRJ-0314,Site Survey,1,0,Done
+MS-01254,PRJ-0314,Mounting & Civil,2,0,Done
+MS-01255,PRJ-0314,Electrical & Inverter,3,1,Done
+MS-01256,PRJ-0314,Net-Metering & Commissioning,4,1,Done
+MS-01257,PRJ-0315,Site Survey,1,0,Done
+MS-01258,PRJ-0315,Mounting & Civil,2,0,Done
+MS-01259,PRJ-0315,Electrical & Inverter,3,0,Done
+MS-01260,PRJ-0315,Net-Metering & Commissioning,4,0,Done
+MS-01261,PRJ-0316,Site Survey,1,0,Done
+MS-01262,PRJ-0316,Mounting & Civil,2,0,Done
+MS-01263,PRJ-0316,Electrical & Inverter,3,0,Done
+MS-01264,PRJ-0316,Net-Metering & Commissioning,4,0,Done
+MS-01265,PRJ-0317,Site Survey,1,0,Done
+MS-01266,PRJ-0317,Mounting & Civil,2,0,Done
+MS-01267,PRJ-0317,Electrical & Inverter,3,0,Done
+MS-01268,PRJ-0317,Net-Metering & Commissioning,4,0,Done
+MS-01269,PRJ-0318,Site Survey,1,0,Done
+MS-01270,PRJ-0318,Mounting & Civil,2,0,Done
+MS-01271,PRJ-0318,Electrical & Inverter,3,1,Done
+MS-01272,PRJ-0318,Net-Metering & Commissioning,4,1,Done
+MS-01273,PRJ-0319,Site Survey,1,0,Done
+MS-01274,PRJ-0319,Mounting & Civil,2,0,Done
+MS-01275,PRJ-0319,Electrical & Inverter,3,0,Done
+MS-01276,PRJ-0319,Net-Metering & Commissioning,4,0,Done
+MS-01277,PRJ-0320,Site Survey,1,0,Done
+MS-01278,PRJ-0320,Mounting & Civil,2,0,Done
+MS-01279,PRJ-0320,Electrical & Inverter,3,1,Done
+MS-01280,PRJ-0320,Net-Metering & Commissioning,4,1,Done
+MS-01281,PRJ-0321,Site Survey,1,0,Done
+MS-01282,PRJ-0321,Mounting & Civil,2,0,Done
+MS-01283,PRJ-0321,Electrical & Inverter,3,0,Done
+MS-01284,PRJ-0321,Net-Metering & Commissioning,4,0,Done
+MS-01285,PRJ-0322,Site Survey,1,0,Done
+MS-01286,PRJ-0322,Mounting & Civil,2,0,Done
+MS-01287,PRJ-0322,Electrical & Inverter,3,0,Done
+MS-01288,PRJ-0322,Net-Metering & Commissioning,4,0,Done
+MS-01289,PRJ-0323,Site Survey,1,0,Done
+MS-01290,PRJ-0323,Mounting & Civil,2,0,Done
+MS-01291,PRJ-0323,Electrical & Inverter,3,0,Done
+MS-01292,PRJ-0323,Net-Metering & Commissioning,4,0,Done
+MS-01293,PRJ-0324,Site Survey,1,0,Done
+MS-01294,PRJ-0324,Mounting & Civil,2,0,Done
+MS-01295,PRJ-0324,Electrical & Inverter,3,0,Done
+MS-01296,PRJ-0324,Net-Metering & Commissioning,4,0,Done
+MS-01297,PRJ-0325,Site Survey,1,0,Done
+MS-01298,PRJ-0325,Mounting & Civil,2,0,Done
+MS-01299,PRJ-0325,Electrical & Inverter,3,0,Done
+MS-01300,PRJ-0325,Net-Metering & Commissioning,4,0,Done
+MS-01301,PRJ-0326,Site Survey,1,0,Done
+MS-01302,PRJ-0326,Mounting & Civil,2,0,Done
+MS-01303,PRJ-0326,Electrical & Inverter,3,0,Done
+MS-01304,PRJ-0326,Net-Metering & Commissioning,4,0,Done
+MS-01305,PRJ-0327,Site Survey,1,0,Done
+MS-01306,PRJ-0327,Mounting & Civil,2,0,Done
+MS-01307,PRJ-0327,Electrical & Inverter,3,1,Done
+MS-01308,PRJ-0327,Net-Metering & Commissioning,4,1,Done
+MS-01309,PRJ-0328,Site Survey,1,0,Done
+MS-01310,PRJ-0328,Mounting & Civil,2,0,Done
+MS-01311,PRJ-0328,Electrical & Inverter,3,0,Done
+MS-01312,PRJ-0328,Net-Metering & Commissioning,4,0,Done
+MS-01313,PRJ-0329,Site Survey,1,0,Done
+MS-01314,PRJ-0329,Mounting & Civil,2,0,Done
+MS-01315,PRJ-0329,Electrical & Inverter,3,1,Done
+MS-01316,PRJ-0329,Net-Metering & Commissioning,4,1,Done
+MS-01317,PRJ-0330,Site Survey,1,0,Done
+MS-01318,PRJ-0330,Mounting & Civil,2,0,Done
+MS-01319,PRJ-0330,Electrical & Inverter,3,0,Done
+MS-01320,PRJ-0330,Net-Metering & Commissioning,4,0,Done
+MS-01321,PRJ-0331,Site Survey,1,0,Done
+MS-01322,PRJ-0331,Mounting & Civil,2,0,Done
+MS-01323,PRJ-0331,Electrical & Inverter,3,0,Done
+MS-01324,PRJ-0331,Net-Metering & Commissioning,4,0,Done
+MS-01325,PRJ-0332,Site Survey,1,0,Done
+MS-01326,PRJ-0332,Mounting & Civil,2,0,Done
+MS-01327,PRJ-0332,Electrical & Inverter,3,1,Done
+MS-01328,PRJ-0332,Net-Metering & Commissioning,4,1,Done
+MS-01329,PRJ-0333,Site Survey,1,0,Done
+MS-01330,PRJ-0333,Mounting & Civil,2,0,Done
+MS-01331,PRJ-0333,Electrical & Inverter,3,1,Done
+MS-01332,PRJ-0333,Net-Metering & Commissioning,4,1,Done
+MS-01333,PRJ-0334,Site Survey,1,0,Done
+MS-01334,PRJ-0334,Mounting & Civil,2,0,Done
+MS-01335,PRJ-0334,Electrical & Inverter,3,1,Done
+MS-01336,PRJ-0334,Net-Metering & Commissioning,4,1,Done
+MS-01337,PRJ-0335,Site Survey,1,0,Done
+MS-01338,PRJ-0335,Mounting & Civil,2,0,Done
+MS-01339,PRJ-0335,Electrical & Inverter,3,0,Done
+MS-01340,PRJ-0335,Net-Metering & Commissioning,4,0,Done
+MS-01341,PRJ-0336,Site Survey,1,0,Done
+MS-01342,PRJ-0336,Mounting & Civil,2,0,Done
+MS-01343,PRJ-0336,Electrical & Inverter,3,0,Done
+MS-01344,PRJ-0336,Net-Metering & Commissioning,4,0,Done
+MS-01345,PRJ-0337,Site Survey,1,0,Done
+MS-01346,PRJ-0337,Mounting & Civil,2,0,Done
+MS-01347,PRJ-0337,Electrical & Inverter,3,0,Done
+MS-01348,PRJ-0337,Net-Metering & Commissioning,4,0,Done
+MS-01349,PRJ-0338,Site Survey,1,0,Done
+MS-01350,PRJ-0338,Mounting & Civil,2,0,Done
+MS-01351,PRJ-0338,Electrical & Inverter,3,0,Done
+MS-01352,PRJ-0338,Net-Metering & Commissioning,4,0,Done
+MS-01353,PRJ-0339,Site Survey,1,0,Done
+MS-01354,PRJ-0339,Mounting & Civil,2,0,Done
+MS-01355,PRJ-0339,Electrical & Inverter,3,0,Done
+MS-01356,PRJ-0339,Net-Metering & Commissioning,4,0,Done
+MS-01357,PRJ-0340,Site Survey,1,0,Done
+MS-01358,PRJ-0340,Mounting & Civil,2,0,Done
+MS-01359,PRJ-0340,Electrical & Inverter,3,0,Done
+MS-01360,PRJ-0340,Net-Metering & Commissioning,4,0,Done
+MS-01361,PRJ-0341,Site Survey,1,0,Done
+MS-01362,PRJ-0341,Mounting & Civil,2,0,Done
+MS-01363,PRJ-0341,Electrical & Inverter,3,1,Pending
+MS-01364,PRJ-0341,Net-Metering & Commissioning,4,1,Pending
+MS-01365,PRJ-0342,Site Survey,1,0,Done
+MS-01366,PRJ-0342,Mounting & Civil,2,0,Done
+MS-01367,PRJ-0342,Electrical & Inverter,3,0,Pending
+MS-01368,PRJ-0342,Net-Metering & Commissioning,4,0,Pending
+MS-01369,PRJ-0343,Site Survey,1,0,Done
+MS-01370,PRJ-0343,Mounting & Civil,2,0,Done
+MS-01371,PRJ-0343,Electrical & Inverter,3,0,Pending
+MS-01372,PRJ-0343,Net-Metering & Commissioning,4,0,Pending
+MS-01373,PRJ-0344,Site Survey,1,0,Done
+MS-01374,PRJ-0344,Mounting & Civil,2,0,Done
+MS-01375,PRJ-0344,Electrical & Inverter,3,1,Pending
+MS-01376,PRJ-0344,Net-Metering & Commissioning,4,1,Pending
+MS-01377,PRJ-0345,Site Survey,1,0,Done
+MS-01378,PRJ-0345,Mounting & Civil,2,0,Done
+MS-01379,PRJ-0345,Electrical & Inverter,3,1,Pending
+MS-01380,PRJ-0345,Net-Metering & Commissioning,4,1,Pending
+MS-01381,PRJ-0346,Site Survey,1,0,Done
+MS-01382,PRJ-0346,Mounting & Civil,2,0,Done
+MS-01383,PRJ-0346,Electrical & Inverter,3,0,Pending
+MS-01384,PRJ-0346,Net-Metering & Commissioning,4,0,Pending
+MS-01385,PRJ-0347,Site Survey,1,0,Done
+MS-01386,PRJ-0347,Mounting & Civil,2,0,Done
+MS-01387,PRJ-0347,Electrical & Inverter,3,0,Pending
+MS-01388,PRJ-0347,Net-Metering & Commissioning,4,0,Pending
+MS-01389,PRJ-0348,Site Survey,1,0,Done
+MS-01390,PRJ-0348,Mounting & Civil,2,0,Done
+MS-01391,PRJ-0348,Electrical & Inverter,3,0,Pending
+MS-01392,PRJ-0348,Net-Metering & Commissioning,4,0,Pending
+MS-01393,PRJ-0349,Site Survey,1,0,Done
+MS-01394,PRJ-0349,Mounting & Civil,2,0,Done
+MS-01395,PRJ-0349,Electrical & Inverter,3,1,Pending
+MS-01396,PRJ-0349,Net-Metering & Commissioning,4,1,Pending
+MS-01397,PRJ-0350,Site Survey,1,0,Done
+MS-01398,PRJ-0350,Mounting & Civil,2,0,Done
+MS-01399,PRJ-0350,Electrical & Inverter,3,0,Pending
+MS-01400,PRJ-0350,Net-Metering & Commissioning,4,0,Pending
+MS-01401,PRJ-0351,Site Survey,1,0,Done
+MS-01402,PRJ-0351,Mounting & Civil,2,0,Done
+MS-01403,PRJ-0351,Electrical & Inverter,3,0,Pending
+MS-01404,PRJ-0351,Net-Metering & Commissioning,4,0,Pending
+MS-01405,PRJ-0352,Site Survey,1,0,Done
+MS-01406,PRJ-0352,Mounting & Civil,2,0,Done
+MS-01407,PRJ-0352,Electrical & Inverter,3,0,Pending
+MS-01408,PRJ-0352,Net-Metering & Commissioning,4,0,Pending
+MS-01409,PRJ-0353,Site Survey,1,0,Done
+MS-01410,PRJ-0353,Mounting & Civil,2,0,Done
+MS-01411,PRJ-0353,Electrical & Inverter,3,1,Pending
+MS-01412,PRJ-0353,Net-Metering & Commissioning,4,1,Pending
+MS-01413,PRJ-0354,Site Survey,1,0,Done
+MS-01414,PRJ-0354,Mounting & Civil,2,0,Done
+MS-01415,PRJ-0354,Electrical & Inverter,3,1,Pending
+MS-01416,PRJ-0354,Net-Metering & Commissioning,4,1,Pending
+MS-01417,PRJ-0355,Site Survey,1,0,Done
+MS-01418,PRJ-0355,Mounting & Civil,2,0,Done
+MS-01419,PRJ-0355,Electrical & Inverter,3,0,Pending
+MS-01420,PRJ-0355,Net-Metering & Commissioning,4,0,Pending
+MS-01421,PRJ-0356,Site Survey,1,0,Done
+MS-01422,PRJ-0356,Mounting & Civil,2,0,Done
+MS-01423,PRJ-0356,Electrical & Inverter,3,0,Pending
+MS-01424,PRJ-0356,Net-Metering & Commissioning,4,0,Pending
+MS-01425,PRJ-0357,Site Survey,1,0,Done
+MS-01426,PRJ-0357,Mounting & Civil,2,0,Done
+MS-01427,PRJ-0357,Electrical & Inverter,3,0,Pending
+MS-01428,PRJ-0357,Net-Metering & Commissioning,4,0,Pending
+MS-01429,PRJ-0358,Site Survey,1,0,Done
+MS-01430,PRJ-0358,Mounting & Civil,2,0,Done
+MS-01431,PRJ-0358,Electrical & Inverter,3,0,Pending
+MS-01432,PRJ-0358,Net-Metering & Commissioning,4,0,Pending
+MS-01433,PRJ-0359,Site Survey,1,0,Done
+MS-01434,PRJ-0359,Mounting & Civil,2,0,Done
+MS-01435,PRJ-0359,Electrical & Inverter,3,0,Pending
+MS-01436,PRJ-0359,Net-Metering & Commissioning,4,0,Pending
+MS-01437,PRJ-0360,Site Survey,1,0,Done
+MS-01438,PRJ-0360,Mounting & Civil,2,0,Done
+MS-01439,PRJ-0360,Electrical & Inverter,3,0,Pending
+MS-01440,PRJ-0360,Net-Metering & Commissioning,4,0,Pending
+MS-01441,PRJ-0361,Site Survey,1,0,Done
+MS-01442,PRJ-0361,Mounting & Civil,2,0,Done
+MS-01443,PRJ-0361,Electrical & Inverter,3,1,Pending
+MS-01444,PRJ-0361,Net-Metering & Commissioning,4,1,Pending
+MS-01445,PRJ-0362,Site Survey,1,0,Done
+MS-01446,PRJ-0362,Mounting & Civil,2,0,Done
+MS-01447,PRJ-0362,Electrical & Inverter,3,1,Pending
+MS-01448,PRJ-0362,Net-Metering & Commissioning,4,1,Pending
+MS-01449,PRJ-0363,Site Survey,1,0,Done
+MS-01450,PRJ-0363,Mounting & Civil,2,0,Done
+MS-01451,PRJ-0363,Electrical & Inverter,3,0,Pending
+MS-01452,PRJ-0363,Net-Metering & Commissioning,4,0,Pending
+MS-01453,PRJ-0364,Site Survey,1,0,Done
+MS-01454,PRJ-0364,Mounting & Civil,2,0,Done
+MS-01455,PRJ-0364,Electrical & Inverter,3,1,Pending
+MS-01456,PRJ-0364,Net-Metering & Commissioning,4,1,Pending
+MS-01457,PRJ-0365,Site Survey,1,0,Done
+MS-01458,PRJ-0365,Mounting & Civil,2,0,Done
+MS-01459,PRJ-0365,Electrical & Inverter,3,0,Pending
+MS-01460,PRJ-0365,Net-Metering & Commissioning,4,0,Pending
+MS-01461,PRJ-0366,Site Survey,1,0,Done
+MS-01462,PRJ-0366,Mounting & Civil,2,0,Done
+MS-01463,PRJ-0366,Electrical & Inverter,3,0,Pending
+MS-01464,PRJ-0366,Net-Metering & Commissioning,4,0,Pending
+MS-01465,PRJ-0367,Site Survey,1,0,Done
+MS-01466,PRJ-0367,Mounting & Civil,2,0,Done
+MS-01467,PRJ-0367,Electrical & Inverter,3,0,Pending
+MS-01468,PRJ-0367,Net-Metering & Commissioning,4,0,Pending
+MS-01469,PRJ-0368,Site Survey,1,0,Done
+MS-01470,PRJ-0368,Mounting & Civil,2,0,Done
+MS-01471,PRJ-0368,Electrical & Inverter,3,0,Pending
+MS-01472,PRJ-0368,Net-Metering & Commissioning,4,0,Pending
+MS-01473,PRJ-0369,Site Survey,1,0,Done
+MS-01474,PRJ-0369,Mounting & Civil,2,0,Done
+MS-01475,PRJ-0369,Electrical & Inverter,3,0,Pending
+MS-01476,PRJ-0369,Net-Metering & Commissioning,4,0,Pending
+MS-01477,PRJ-0370,Site Survey,1,0,Done
+MS-01478,PRJ-0370,Mounting & Civil,2,0,Done
+MS-01479,PRJ-0370,Electrical & Inverter,3,1,Pending
+MS-01480,PRJ-0370,Net-Metering & Commissioning,4,1,Pending
+MS-01481,PRJ-0371,Site Survey,1,0,Done
+MS-01482,PRJ-0371,Mounting & Civil,2,0,Done
+MS-01483,PRJ-0371,Electrical & Inverter,3,0,Pending
+MS-01484,PRJ-0371,Net-Metering & Commissioning,4,0,Pending
+MS-01485,PRJ-0372,Site Survey,1,0,Done
+MS-01486,PRJ-0372,Mounting & Civil,2,0,Done
+MS-01487,PRJ-0372,Electrical & Inverter,3,0,Pending
+MS-01488,PRJ-0372,Net-Metering & Commissioning,4,0,Pending
+MS-01489,PRJ-0373,Site Survey,1,0,Done
+MS-01490,PRJ-0373,Mounting & Civil,2,0,Done
+MS-01491,PRJ-0373,Electrical & Inverter,3,1,Pending
+MS-01492,PRJ-0373,Net-Metering & Commissioning,4,1,Pending
+MS-01493,PRJ-0374,Site Survey,1,0,Done
+MS-01494,PRJ-0374,Mounting & Civil,2,0,Done
+MS-01495,PRJ-0374,Electrical & Inverter,3,0,Pending
+MS-01496,PRJ-0374,Net-Metering & Commissioning,4,0,Pending
+MS-01497,PRJ-0375,Site Survey,1,0,Done
+MS-01498,PRJ-0375,Mounting & Civil,2,0,Done
+MS-01499,PRJ-0375,Electrical & Inverter,3,0,Pending
+MS-01500,PRJ-0375,Net-Metering & Commissioning,4,0,Pending
+MS-01501,PRJ-0376,Site Survey,1,0,Done
+MS-01502,PRJ-0376,Mounting & Civil,2,0,Done
+MS-01503,PRJ-0376,Electrical & Inverter,3,0,Pending
+MS-01504,PRJ-0376,Net-Metering & Commissioning,4,0,Pending
+MS-01505,PRJ-0377,Site Survey,1,0,Done
+MS-01506,PRJ-0377,Mounting & Civil,2,0,Done
+MS-01507,PRJ-0377,Electrical & Inverter,3,0,Pending
+MS-01508,PRJ-0377,Net-Metering & Commissioning,4,0,Pending
+MS-01509,PRJ-0378,Site Survey,1,0,Done
+MS-01510,PRJ-0378,Mounting & Civil,2,0,Done
+MS-01511,PRJ-0378,Electrical & Inverter,3,1,Pending
+MS-01512,PRJ-0378,Net-Metering & Commissioning,4,1,Pending
+MS-01513,PRJ-0379,Site Survey,1,0,Done
+MS-01514,PRJ-0379,Mounting & Civil,2,0,Done
+MS-01515,PRJ-0379,Electrical & Inverter,3,0,Pending
+MS-01516,PRJ-0379,Net-Metering & Commissioning,4,0,Pending
+MS-01517,PRJ-0380,Site Survey,1,0,Done
+MS-01518,PRJ-0380,Mounting & Civil,2,0,Done
+MS-01519,PRJ-0380,Electrical & Inverter,3,1,Pending
+MS-01520,PRJ-0380,Net-Metering & Commissioning,4,1,Pending
+MS-01521,PRJ-0381,Site Survey,1,0,Done
+MS-01522,PRJ-0381,Mounting & Civil,2,0,Done
+MS-01523,PRJ-0381,Electrical & Inverter,3,1,Pending
+MS-01524,PRJ-0381,Net-Metering & Commissioning,4,1,Pending
+MS-01525,PRJ-0382,Site Survey,1,0,Done
+MS-01526,PRJ-0382,Mounting & Civil,2,0,Done
+MS-01527,PRJ-0382,Electrical & Inverter,3,0,Pending
+MS-01528,PRJ-0382,Net-Metering & Commissioning,4,0,Pending
+MS-01529,PRJ-0383,Site Survey,1,0,Done
+MS-01530,PRJ-0383,Mounting & Civil,2,0,Done
+MS-01531,PRJ-0383,Electrical & Inverter,3,0,Pending
+MS-01532,PRJ-0383,Net-Metering & Commissioning,4,0,Pending
+MS-01533,PRJ-0384,Site Survey,1,0,Done
+MS-01534,PRJ-0384,Mounting & Civil,2,0,Done
+MS-01535,PRJ-0384,Electrical & Inverter,3,0,Pending
+MS-01536,PRJ-0384,Net-Metering & Commissioning,4,0,Pending
+MS-01537,PRJ-0385,Site Survey,1,0,Done
+MS-01538,PRJ-0385,Mounting & Civil,2,0,Done
+MS-01539,PRJ-0385,Electrical & Inverter,3,0,Pending
+MS-01540,PRJ-0385,Net-Metering & Commissioning,4,0,Pending
+MS-01541,PRJ-0386,Site Survey,1,0,Done
+MS-01542,PRJ-0386,Mounting & Civil,2,0,Done
+MS-01543,PRJ-0386,Electrical & Inverter,3,0,Pending
+MS-01544,PRJ-0386,Net-Metering & Commissioning,4,0,Pending
+MS-01545,PRJ-0387,Site Survey,1,0,Done
+MS-01546,PRJ-0387,Mounting & Civil,2,0,Done
+MS-01547,PRJ-0387,Electrical & Inverter,3,0,Pending
+MS-01548,PRJ-0387,Net-Metering & Commissioning,4,0,Pending
+MS-01549,PRJ-0388,Site Survey,1,0,Done
+MS-01550,PRJ-0388,Mounting & Civil,2,0,Done
+MS-01551,PRJ-0388,Electrical & Inverter,3,1,Pending
+MS-01552,PRJ-0388,Net-Metering & Commissioning,4,1,Pending
+MS-01553,PRJ-0389,Site Survey,1,0,Done
+MS-01554,PRJ-0389,Mounting & Civil,2,0,Done
+MS-01555,PRJ-0389,Electrical & Inverter,3,0,Pending
+MS-01556,PRJ-0389,Net-Metering & Commissioning,4,0,Pending
+MS-01557,PRJ-0390,Site Survey,1,0,Done
+MS-01558,PRJ-0390,Mounting & Civil,2,0,Done
+MS-01559,PRJ-0390,Electrical & Inverter,3,0,Pending
+MS-01560,PRJ-0390,Net-Metering & Commissioning,4,0,Pending
+MS-01561,PRJ-0391,Site Survey,1,0,Done
+MS-01562,PRJ-0391,Mounting & Civil,2,0,Done
+MS-01563,PRJ-0391,Electrical & Inverter,3,0,Pending
+MS-01564,PRJ-0391,Net-Metering & Commissioning,4,0,Pending
+MS-01565,PRJ-0392,Site Survey,1,0,Done
+MS-01566,PRJ-0392,Mounting & Civil,2,0,Done
+MS-01567,PRJ-0392,Electrical & Inverter,3,0,Pending
+MS-01568,PRJ-0392,Net-Metering & Commissioning,4,0,Pending
+MS-01569,PRJ-0393,Site Survey,1,0,Done
+MS-01570,PRJ-0393,Mounting & Civil,2,0,Done
+MS-01571,PRJ-0393,Electrical & Inverter,3,1,Pending
+MS-01572,PRJ-0393,Net-Metering & Commissioning,4,1,Pending
+MS-01573,PRJ-0394,Site Survey,1,0,Done
+MS-01574,PRJ-0394,Mounting & Civil,2,0,Done
+MS-01575,PRJ-0394,Electrical & Inverter,3,0,Pending
+MS-01576,PRJ-0394,Net-Metering & Commissioning,4,0,Pending
+MS-01577,PRJ-0395,Site Survey,1,0,Done
+MS-01578,PRJ-0395,Mounting & Civil,2,0,Done
+MS-01579,PRJ-0395,Electrical & Inverter,3,0,Pending
+MS-01580,PRJ-0395,Net-Metering & Commissioning,4,0,Pending
+MS-01581,PRJ-0396,Site Survey,1,0,Done
+MS-01582,PRJ-0396,Mounting & Civil,2,0,Done
+MS-01583,PRJ-0396,Electrical & Inverter,3,1,Pending
+MS-01584,PRJ-0396,Net-Metering & Commissioning,4,1,Pending
+MS-01585,PRJ-0397,Site Survey,1,0,Done
+MS-01586,PRJ-0397,Mounting & Civil,2,0,Done
+MS-01587,PRJ-0397,Electrical & Inverter,3,1,Pending
+MS-01588,PRJ-0397,Net-Metering & Commissioning,4,1,Pending
+MS-01589,PRJ-0398,Site Survey,1,0,Done
+MS-01590,PRJ-0398,Mounting & Civil,2,0,Done
+MS-01591,PRJ-0398,Electrical & Inverter,3,0,Pending
+MS-01592,PRJ-0398,Net-Metering & Commissioning,4,0,Pending
+MS-01593,PRJ-0399,Site Survey,1,0,Done
+MS-01594,PRJ-0399,Mounting & Civil,2,0,Done
+MS-01595,PRJ-0399,Electrical & Inverter,3,0,Pending
+MS-01596,PRJ-0399,Net-Metering & Commissioning,4,0,Pending
+MS-01597,PRJ-0400,Site Survey,1,0,Done
+MS-01598,PRJ-0400,Mounting & Civil,2,0,Done
+MS-01599,PRJ-0400,Electrical & Inverter,3,0,Pending
+MS-01600,PRJ-0400,Net-Metering & Commissioning,4,0,Pending
