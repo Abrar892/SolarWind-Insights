@@ -1,0 +1,84 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [ 5 0 R 7 0 R ] /Count 2 >>
+endobj
+4 0 obj
+<< /Length 1242 >>
+stream
+0.055 0.169 0.361 rg 0 680 612 112 re f
+0.063 0.400 0.231 rg 0 672 612 8 re f
+1 1 1 rg BT /F2 22 Tf 48 742 Td (SolarWind Insights) Tj ET
+0.85 0.92 0.88 rg BT /F1 11 Tf 48 718 Td (Pakistan Solar Company BI & Energy Market Intelligence Platform) Tj ET
+0.055 0.169 0.361 rg BT /F2 18 Tf 48 610 Td (Data Quality & Source Report) Tj ET
+0.2 0.2 0.2 rg BT /F1 11 Tf 48 575 Td (Reporting Period: 2024-01-01 to 2026-12-31) Tj ET
+BT /F1 11 Tf 48 555 Td (Filters Applied: City=All | Segment=All) Tj ET
+BT /F1 11 Tf 48 535 Td (Generated On: 2026-12-06 13:06 UTC) Tj ET
+0.063 0.400 0.231 rg BT /F2 13 Tf 48 485 Td (Executive Summary & Data Provenance) Tj ET
+0.15 0.15 0.15 rg BT /F1 10 Tf 48 462 Td (Source Attribution: Warehouse Metadata & Provenance Registry \(Dim_Data_Source, Dim_Regulatory_Document\)) Tj ET
+BT /F1 10 Tf 48 442 Td (Disclosure: Company CRM/ERP/Asset telemetry are synthetic demonstration records.) Tj ET
+BT /F1 10 Tf 48 424 Td (NASA POWER, SBP, EDGAR, and NEPRA records represent external/official sources.) Tj ET
+BT /F1 10 Tf 48 406 Td (Methodology: Queries executed read-only against Kimball Star Schema SQLite DW.) Tj ET
+0.45 0.45 0.45 rg BT /F1 9 Tf 48 36 Td (SolarWind Insights | DWBI & HCI Academic Platform | Page 1 of 2) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 1716 >>
+stream
+0.055 0.169 0.361 rg 0 740 612 52 re f
+1 1 1 rg BT /F2 14 Tf 48 760 Td (Data Quality & Source Report - Key Metrics & Detail) Tj ET
+0.063 0.400 0.231 rg BT /F2 12 Tf 48 710 Td (KPI Summary) Tj ET
+0.1 0.1 0.1 rg BT /F2 10 Tf 48 688 Td (Registered External Sources:) Tj ET
+0.055 0.169 0.361 rg BT /F1 10 Tf 260 688 Td (4) Tj ET
+0.1 0.1 0.1 rg BT /F2 10 Tf 48 670 Td (NEPRA Documents Indexed:) Tj ET
+0.055 0.169 0.361 rg BT /F1 10 Tf 260 670 Td (97) Tj ET
+0.063 0.400 0.231 rg BT /F2 12 Tf 48 636 Td (Detailed Breakdown) Tj ET
+0.92 0.94 0.97 rg 44 612 524 16 re f
+0.055 0.169 0.361 rg BT /F2 9 Tf 48 616 Td (Source Name) Tj ET
+0.055 0.169 0.361 rg BT /F2 9 Tf 210 616 Td (Data Type) Tj ET
+0.055 0.169 0.361 rg BT /F2 9 Tf 340 616 Td (License) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 598 Td (NASA POWER Daily API) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 598 Td (Satellite/Reanalysis) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 598 Td (Public Domain \(NASA\)) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 582 Td (State Bank of Pakistan \() Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 582 Td (Official Reported Statis) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 582 Td (GPL-3.0 / SBP Public) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 566 Td (EC JRC EDGAR \(via Repo B) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 566 Td (Official/International I) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 566 Td (CC BY 4.0 \(EC JRC\)) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 550 Td (NEPRA / DISCO Tariff Sch) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 550 Td (Provisional/Documented E) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 550 Td (Public Regulatory) Tj ET
+0.45 0.45 0.45 rg BT /F1 9 Tf 48 36 Td (SolarWind Insights | DWBI & HCI Academic Platform | Page 2 of 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000219 00000 n 
+0000001513 00000 n 
+0000001649 00000 n 
+0000003417 00000 n 
+0000003553 00000 n 
+trailer
+<< /Size 9 /Root 8 0 R >>
+startxref
+3602
+%%EOF

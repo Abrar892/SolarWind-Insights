@@ -1,0 +1,129 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [ 5 0 R 7 0 R ] /Count 2 >>
+endobj
+4 0 obj
+<< /Length 1224 >>
+stream
+0.055 0.169 0.361 rg 0 680 612 112 re f
+0.063 0.400 0.231 rg 0 672 612 8 re f
+1 1 1 rg BT /F2 22 Tf 48 742 Td (SolarWind Insights) Tj ET
+0.85 0.92 0.88 rg BT /F1 11 Tf 48 718 Td (Pakistan Solar Company BI & Energy Market Intelligence Platform) Tj ET
+0.055 0.169 0.361 rg BT /F2 18 Tf 48 610 Td (Procurement & Inventory Report) Tj ET
+0.2 0.2 0.2 rg BT /F1 11 Tf 48 575 Td (Reporting Period: 2024-01-01 to 2026-12-31) Tj ET
+BT /F1 11 Tf 48 555 Td (Filters Applied: City=All | Segment=All) Tj ET
+BT /F1 11 Tf 48 535 Td (Generated On: 2026-12-06 13:05 UTC) Tj ET
+0.063 0.400 0.231 rg BT /F2 13 Tf 48 485 Td (Executive Summary & Data Provenance) Tj ET
+0.15 0.15 0.15 rg BT /F1 10 Tf 48 462 Td (Source Attribution: Synthetic Demo Warehouse \(Fact_Inventory_Snapshot, Dim_Product\)) Tj ET
+BT /F1 10 Tf 48 442 Td (Disclosure: Company CRM/ERP/Asset telemetry are synthetic demonstration records.) Tj ET
+BT /F1 10 Tf 48 424 Td (NASA POWER, SBP, EDGAR, and NEPRA records represent external/official sources.) Tj ET
+BT /F1 10 Tf 48 406 Td (Methodology: Queries executed read-only against Kimball Star Schema SQLite DW.) Tj ET
+0.45 0.45 0.45 rg BT /F1 9 Tf 48 36 Td (SolarWind Insights | DWBI & HCI Academic Platform | Page 1 of 2) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 4296 >>
+stream
+0.055 0.169 0.361 rg 0 740 612 52 re f
+1 1 1 rg BT /F2 14 Tf 48 760 Td (Procurement & Inventory Report - Key Metrics & Detail) Tj ET
+0.063 0.400 0.231 rg BT /F2 12 Tf 48 710 Td (KPI Summary) Tj ET
+0.1 0.1 0.1 rg BT /F2 10 Tf 48 688 Td (Total Inventory Value:) Tj ET
+0.055 0.169 0.361 rg BT /F1 10 Tf 260 688 Td (PKR 1,296,661,400) Tj ET
+0.1 0.1 0.1 rg BT /F2 10 Tf 48 670 Td (Low-Stock SKUs:) Tj ET
+0.055 0.169 0.361 rg BT /F1 10 Tf 260 670 Td (3) Tj ET
+0.063 0.400 0.231 rg BT /F2 12 Tf 48 636 Td (Detailed Breakdown) Tj ET
+0.92 0.94 0.97 rg 44 612 524 16 re f
+0.055 0.169 0.361 rg BT /F2 9 Tf 48 616 Td (Product) Tj ET
+0.055 0.169 0.361 rg BT /F2 9 Tf 210 616 Td (On Hand) Tj ET
+0.055 0.169 0.361 rg BT /F2 9 Tf 340 616 Td (Reorder Level) Tj ET
+0.055 0.169 0.361 rg BT /F2 9 Tf 470 616 Td (Value \(PKR\)) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 598 Td (GoodWe GW10K-ET Hybrid) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 598 Td (668.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 598 Td (25.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 598 Td (237140000.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 582 Td (Sungrow SG15RT 15kW) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 582 Td (722.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 582 Td (25.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 582 Td (207936000.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 566 Td (Inverex Nitrox 8kW Hybri) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 566 Td (566.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 566 Td (25.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 566 Td (189610000.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 550 Td (Huawei SUN2000-10KTL-M1) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 550 Td (745.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 550 Td (25.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 550 Td (178800000.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 534 Td (Narada 5.12kWh Rack Lith) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 534 Td (694.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 534 Td (25.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 534 Td (173500000.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 518 Td (Pylontech US5000 4.8kWh ) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 518 Td (646.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 518 Td (25.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 518 Td (171190000.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 502 Td (Crown Elektra 5kW Off-Gr) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 502 Td (568.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 502 Td (25.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 502 Td (68160000.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 486 Td (Phoenix TX-2500 Tubular ) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 486 Td (436.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 486 Td (25.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 486 Td (24852000.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 470 Td (AC/DC SPD & Breaker Prot) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 470 Td (572.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 470 Td (25.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 470 Td (20592000.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 454 Td (6mm Solar DC Cable \(100m) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 454 Td (643.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 454 Td (25.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 454 Td (19933000.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 438 Td (Canadian Solar 580W Bifa) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 438 Td (157.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 438 Td (25.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 438 Td (4584400.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 422 Td (Jinko Tiger Neo 585W Pan) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 422 Td (5.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 422 Td (25.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 422 Td (149000.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 406 Td (LONGi Hi-MO 6 580W Panel) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 406 Td (5.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 406 Td (25.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 406 Td (147500.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 390 Td (L2 Galvanized Elevated S) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 390 Td (5.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 390 Td (25.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 390 Td (67500.0) Tj ET
+0.45 0.45 0.45 rg BT /F1 9 Tf 48 36 Td (SolarWind Insights | DWBI & HCI Academic Platform | Page 2 of 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000219 00000 n 
+0000001495 00000 n 
+0000001631 00000 n 
+0000005979 00000 n 
+0000006115 00000 n 
+trailer
+<< /Size 9 /Root 8 0 R >>
+startxref
+6164
+%%EOF

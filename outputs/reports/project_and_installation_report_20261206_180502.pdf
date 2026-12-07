@@ -1,0 +1,135 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [ 5 0 R 7 0 R ] /Count 2 >>
+endobj
+4 0 obj
+<< /Length 1225 >>
+stream
+0.055 0.169 0.361 rg 0 680 612 112 re f
+0.063 0.400 0.231 rg 0 672 612 8 re f
+1 1 1 rg BT /F2 22 Tf 48 742 Td (SolarWind Insights) Tj ET
+0.85 0.92 0.88 rg BT /F1 11 Tf 48 718 Td (Pakistan Solar Company BI & Energy Market Intelligence Platform) Tj ET
+0.055 0.169 0.361 rg BT /F2 18 Tf 48 610 Td (Project & Installation Report) Tj ET
+0.2 0.2 0.2 rg BT /F1 11 Tf 48 575 Td (Reporting Period: 2024-01-01 to 2026-12-31) Tj ET
+BT /F1 11 Tf 48 555 Td (Filters Applied: City=All | Segment=All) Tj ET
+BT /F1 11 Tf 48 535 Td (Generated On: 2026-12-06 13:05 UTC) Tj ET
+0.063 0.400 0.231 rg BT /F2 13 Tf 48 485 Td (Executive Summary & Data Provenance) Tj ET
+0.15 0.15 0.15 rg BT /F1 10 Tf 48 462 Td (Source Attribution: Synthetic Demo Company Warehouse \(Dim_Project, Fact_Project_Cost\)) Tj ET
+BT /F1 10 Tf 48 442 Td (Disclosure: Company CRM/ERP/Asset telemetry are synthetic demonstration records.) Tj ET
+BT /F1 10 Tf 48 424 Td (NASA POWER, SBP, EDGAR, and NEPRA records represent external/official sources.) Tj ET
+BT /F1 10 Tf 48 406 Td (Methodology: Queries executed read-only against Kimball Star Schema SQLite DW.) Tj ET
+0.45 0.45 0.45 rg BT /F1 9 Tf 48 36 Td (SolarWind Insights | DWBI & HCI Academic Platform | Page 1 of 2) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 4458 >>
+stream
+0.055 0.169 0.361 rg 0 740 612 52 re f
+1 1 1 rg BT /F2 14 Tf 48 760 Td (Project & Installation Report - Key Metrics & Detail) Tj ET
+0.063 0.400 0.231 rg BT /F2 12 Tf 48 710 Td (KPI Summary) Tj ET
+0.1 0.1 0.1 rg BT /F2 10 Tf 48 688 Td (Total Projects:) Tj ET
+0.055 0.169 0.361 rg BT /F1 10 Tf 260 688 Td (400) Tj ET
+0.1 0.1 0.1 rg BT /F2 10 Tf 48 670 Td (Completed Projects:) Tj ET
+0.055 0.169 0.361 rg BT /F1 10 Tf 260 670 Td (340) Tj ET
+0.1 0.1 0.1 rg BT /F2 10 Tf 48 652 Td (Total Capacity \(kW\):) Tj ET
+0.055 0.169 0.361 rg BT /F1 10 Tf 260 652 Td (5,065.0) Tj ET
+0.063 0.400 0.231 rg BT /F2 12 Tf 48 618 Td (Detailed Breakdown) Tj ET
+0.92 0.94 0.97 rg 44 594 524 16 re f
+0.055 0.169 0.361 rg BT /F2 9 Tf 48 598 Td (Project ID) Tj ET
+0.055 0.169 0.361 rg BT /F2 9 Tf 210 598 Td (City) Tj ET
+0.055 0.169 0.361 rg BT /F2 9 Tf 340 598 Td (Capacity kW) Tj ET
+0.055 0.169 0.361 rg BT /F2 9 Tf 470 598 Td (Cost Variance \(PKR\)) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 580 Td (PRJ-0034) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 580 Td (Islamabad) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 580 Td (20.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 580 Td (230643.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 564 Td (PRJ-0277) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 564 Td (Hyderabad) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 564 Td (20.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 564 Td (222156.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 548 Td (PRJ-0156) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 548 Td (Rawalpindi) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 548 Td (20.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 548 Td (220507.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 532 Td (PRJ-0208) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 532 Td (Hyderabad) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 532 Td (20.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 532 Td (220432.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 516 Td (PRJ-0227) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 516 Td (Karachi) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 516 Td (20.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 516 Td (207468.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 500 Td (PRJ-0294) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 500 Td (Bahawalpur) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 500 Td (20.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 500 Td (201983.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 484 Td (PRJ-0357) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 484 Td (Faisalabad) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 484 Td (20.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 484 Td (182900.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 468 Td (PRJ-0325) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 468 Td (Gujranwala) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 468 Td (15.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 468 Td (180998.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 452 Td (PRJ-0040) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 452 Td (Bahawalpur) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 452 Td (20.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 452 Td (180971.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 436 Td (PRJ-0397) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 436 Td (Lahore) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 436 Td (15.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 436 Td (179770.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 420 Td (PRJ-0088) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 420 Td (Islamabad) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 420 Td (20.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 420 Td (174267.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 404 Td (PRJ-0258) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 404 Td (Sialkot) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 404 Td (15.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 404 Td (173305.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 388 Td (PRJ-0057) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 388 Td (Gujranwala) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 388 Td (20.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 388 Td (172489.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 372 Td (PRJ-0074) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 372 Td (Peshawar) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 372 Td (15.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 372 Td (171889.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 356 Td (PRJ-0329) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 356 Td (Lahore) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 356 Td (20.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 356 Td (169587.0) Tj ET
+0.45 0.45 0.45 rg BT /F1 9 Tf 48 36 Td (SolarWind Insights | DWBI & HCI Academic Platform | Page 2 of 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000219 00000 n 
+0000001496 00000 n 
+0000001632 00000 n 
+0000006142 00000 n 
+0000006278 00000 n 
+trailer
+<< /Size 9 /Root 8 0 R >>
+startxref
+6327
+%%EOF

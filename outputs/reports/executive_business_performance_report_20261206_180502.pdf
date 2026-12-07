@@ -1,0 +1,127 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [ 5 0 R 7 0 R ] /Count 2 >>
+endobj
+4 0 obj
+<< /Length 1242 >>
+stream
+0.055 0.169 0.361 rg 0 680 612 112 re f
+0.063 0.400 0.231 rg 0 672 612 8 re f
+1 1 1 rg BT /F2 22 Tf 48 742 Td (SolarWind Insights) Tj ET
+0.85 0.92 0.88 rg BT /F1 11 Tf 48 718 Td (Pakistan Solar Company BI & Energy Market Intelligence Platform) Tj ET
+0.055 0.169 0.361 rg BT /F2 18 Tf 48 610 Td (Executive Business Performance Report) Tj ET
+0.2 0.2 0.2 rg BT /F1 11 Tf 48 575 Td (Reporting Period: 2024-01-01 to 2026-12-31) Tj ET
+BT /F1 11 Tf 48 555 Td (Filters Applied: City=All | Segment=All) Tj ET
+BT /F1 11 Tf 48 535 Td (Generated On: 2026-12-06 13:05 UTC) Tj ET
+0.063 0.400 0.231 rg BT /F2 13 Tf 48 485 Td (Executive Summary & Data Provenance) Tj ET
+0.15 0.15 0.15 rg BT /F1 10 Tf 48 462 Td (Source Attribution: Synthetic Demo Company Warehouse \(Fact_Sales, Fact_Payments, Dim_Customer\)) Tj ET
+BT /F1 10 Tf 48 442 Td (Disclosure: Company CRM/ERP/Asset telemetry are synthetic demonstration records.) Tj ET
+BT /F1 10 Tf 48 424 Td (NASA POWER, SBP, EDGAR, and NEPRA records represent external/official sources.) Tj ET
+BT /F1 10 Tf 48 406 Td (Methodology: Queries executed read-only against Kimball Star Schema SQLite DW.) Tj ET
+0.45 0.45 0.45 rg BT /F1 9 Tf 48 36 Td (SolarWind Insights | DWBI & HCI Academic Platform | Page 1 of 2) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 4078 >>
+stream
+0.055 0.169 0.361 rg 0 740 612 52 re f
+1 1 1 rg BT /F2 14 Tf 48 760 Td (Executive Business Performance Report - Key Metrics & Detail) Tj ET
+0.063 0.400 0.231 rg BT /F2 12 Tf 48 710 Td (KPI Summary) Tj ET
+0.1 0.1 0.1 rg BT /F2 10 Tf 48 688 Td (Total Revenue \(Excl. Tax\):) Tj ET
+0.055 0.169 0.361 rg BT /F1 10 Tf 260 688 Td (PKR 600,392,200) Tj ET
+0.1 0.1 0.1 rg BT /F2 10 Tf 48 670 Td (Gross Profit:) Tj ET
+0.055 0.169 0.361 rg BT /F1 10 Tf 260 670 Td (PKR 107,233,900) Tj ET
+0.1 0.1 0.1 rg BT /F2 10 Tf 48 652 Td (Gross Margin:) Tj ET
+0.055 0.169 0.361 rg BT /F1 10 Tf 260 652 Td (17.86%) Tj ET
+0.1 0.1 0.1 rg BT /F2 10 Tf 48 634 Td (Cash Collected:) Tj ET
+0.055 0.169 0.361 rg BT /F1 10 Tf 260 634 Td (PKR 533,780,300) Tj ET
+0.1 0.1 0.1 rg BT /F2 10 Tf 48 616 Td (Sales Tax Collected:) Tj ET
+0.055 0.169 0.361 rg BT /F1 10 Tf 260 616 Td (PKR 54,703,800) Tj ET
+0.063 0.400 0.231 rg BT /F2 12 Tf 48 582 Td (Detailed Breakdown) Tj ET
+0.92 0.94 0.97 rg 44 558 524 16 re f
+0.055 0.169 0.361 rg BT /F2 9 Tf 48 562 Td (City) Tj ET
+0.055 0.169 0.361 rg BT /F2 9 Tf 210 562 Td (Orders) Tj ET
+0.055 0.169 0.361 rg BT /F2 9 Tf 340 562 Td (Revenue \(PKR\)) Tj ET
+0.055 0.169 0.361 rg BT /F2 9 Tf 470 562 Td (Gross Profit \(PKR\)) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 544 Td (Gujranwala) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 544 Td (44) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 544 Td (70030000.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 544 Td (12498600.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 528 Td (Hyderabad) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 528 Td (40) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 528 Td (62893700.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 528 Td (11172700.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 512 Td (Sialkot) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 512 Td (39) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 512 Td (56561100.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 512 Td (10114600.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 496 Td (Karachi) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 496 Td (36) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 496 Td (54659300.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 496 Td (9797400.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 480 Td (Multan) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 480 Td (32) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 480 Td (49632500.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 480 Td (8821700.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 464 Td (Rawalpindi) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 464 Td (33) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 464 Td (47191000.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 464 Td (8458000.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 448 Td (Peshawar) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 448 Td (32) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 448 Td (46161500.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 448 Td (8327700.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 432 Td (Faisalabad) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 432 Td (32) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 432 Td (45754000.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 432 Td (8220200.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 416 Td (Islamabad) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 416 Td (29) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 416 Td (43961200.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 416 Td (7837300.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 400 Td (Lahore) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 400 Td (28) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 400 Td (43077500.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 400 Td (7649700.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 384 Td (Bahawalpur) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 384 Td (29) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 384 Td (41421800.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 384 Td (7390600.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 368 Td (Quetta) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 368 Td (26) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 368 Td (39048600.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 368 Td (6945400.0) Tj ET
+0.45 0.45 0.45 rg BT /F1 9 Tf 48 36 Td (SolarWind Insights | DWBI & HCI Academic Platform | Page 2 of 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000219 00000 n 
+0000001513 00000 n 
+0000001649 00000 n 
+0000005779 00000 n 
+0000005915 00000 n 
+trailer
+<< /Size 9 /Root 8 0 R >>
+startxref
+5964
+%%EOF

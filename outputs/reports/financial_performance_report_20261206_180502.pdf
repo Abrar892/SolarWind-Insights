@@ -1,0 +1,93 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [ 5 0 R 7 0 R ] /Count 2 >>
+endobj
+4 0 obj
+<< /Length 1228 >>
+stream
+0.055 0.169 0.361 rg 0 680 612 112 re f
+0.063 0.400 0.231 rg 0 672 612 8 re f
+1 1 1 rg BT /F2 22 Tf 48 742 Td (SolarWind Insights) Tj ET
+0.85 0.92 0.88 rg BT /F1 11 Tf 48 718 Td (Pakistan Solar Company BI & Energy Market Intelligence Platform) Tj ET
+0.055 0.169 0.361 rg BT /F2 18 Tf 48 610 Td (Financial Performance Report) Tj ET
+0.2 0.2 0.2 rg BT /F1 11 Tf 48 575 Td (Reporting Period: 2024-01-01 to 2026-12-31) Tj ET
+BT /F1 11 Tf 48 555 Td (Filters Applied: City=All | Segment=All) Tj ET
+BT /F1 11 Tf 48 535 Td (Generated On: 2026-12-06 13:05 UTC) Tj ET
+0.063 0.400 0.231 rg BT /F2 13 Tf 48 485 Td (Executive Summary & Data Provenance) Tj ET
+0.15 0.15 0.15 rg BT /F1 10 Tf 48 462 Td (Source Attribution: Synthetic Demo Company Warehouse \(Fact_Sales, Fact_Operating_Expense\)) Tj ET
+BT /F1 10 Tf 48 442 Td (Disclosure: Company CRM/ERP/Asset telemetry are synthetic demonstration records.) Tj ET
+BT /F1 10 Tf 48 424 Td (NASA POWER, SBP, EDGAR, and NEPRA records represent external/official sources.) Tj ET
+BT /F1 10 Tf 48 406 Td (Methodology: Queries executed read-only against Kimball Star Schema SQLite DW.) Tj ET
+0.45 0.45 0.45 rg BT /F1 9 Tf 48 36 Td (SolarWind Insights | DWBI & HCI Academic Platform | Page 1 of 2) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 2162 >>
+stream
+0.055 0.169 0.361 rg 0 740 612 52 re f
+1 1 1 rg BT /F2 14 Tf 48 760 Td (Financial Performance Report - Key Metrics & Detail) Tj ET
+0.063 0.400 0.231 rg BT /F2 12 Tf 48 710 Td (KPI Summary) Tj ET
+0.1 0.1 0.1 rg BT /F2 10 Tf 48 688 Td (Revenue \(PKR\):) Tj ET
+0.055 0.169 0.361 rg BT /F1 10 Tf 260 688 Td (600,392,200) Tj ET
+0.1 0.1 0.1 rg BT /F2 10 Tf 48 670 Td (COGS \(PKR\):) Tj ET
+0.055 0.169 0.361 rg BT /F1 10 Tf 260 670 Td (493,158,300) Tj ET
+0.1 0.1 0.1 rg BT /F2 10 Tf 48 652 Td (Gross Profit \(PKR\):) Tj ET
+0.055 0.169 0.361 rg BT /F1 10 Tf 260 652 Td (107,233,900) Tj ET
+0.1 0.1 0.1 rg BT /F2 10 Tf 48 634 Td (Total OpEx \(PKR\):) Tj ET
+0.055 0.169 0.361 rg BT /F1 10 Tf 260 634 Td (109,217,590) Tj ET
+0.063 0.400 0.231 rg BT /F2 12 Tf 48 600 Td (Detailed Breakdown) Tj ET
+0.92 0.94 0.97 rg 44 576 524 16 re f
+0.055 0.169 0.361 rg BT /F2 9 Tf 48 580 Td (Segment) Tj ET
+0.055 0.169 0.361 rg BT /F2 9 Tf 210 580 Td (Revenue \(PKR\)) Tj ET
+0.055 0.169 0.361 rg BT /F2 9 Tf 340 580 Td (COGS \(PKR\)) Tj ET
+0.055 0.169 0.361 rg BT /F2 9 Tf 470 580 Td (Gross Profit \(PKR\)) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 562 Td (Agricultural) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 562 Td (155213400.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 562 Td (127513700.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 562 Td (27699700.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 546 Td (Commercial) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 546 Td (143689600.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 546 Td (118120400.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 546 Td (25569200.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 530 Td (Industrial) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 530 Td (159615700.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 530 Td (131055300.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 530 Td (28560400.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 48 514 Td (Residential) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 210 514 Td (141873500.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 340 514 Td (116468900.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9 Tf 470 514 Td (25404600.0) Tj ET
+0.45 0.45 0.45 rg BT /F1 9 Tf 48 36 Td (SolarWind Insights | DWBI & HCI Academic Platform | Page 2 of 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000219 00000 n 
+0000001499 00000 n 
+0000001635 00000 n 
+0000003849 00000 n 
+0000003985 00000 n 
+trailer
+<< /Size 9 /Root 8 0 R >>
+startxref
+4034
+%%EOF
