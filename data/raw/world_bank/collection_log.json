@@ -1,0 +1,61 @@
+{
+  "source": "World Bank Open Data API v2",
+  "country": "PAK",
+  "run_at": "2026-12-02T10:21:26.307297+00:00",
+  "results": [
+    {
+      "indicator": "EG.ELC.ACCS.ZS",
+      "name": "Access to electricity (% of population)",
+      "status": "success",
+      "file": "data\\raw\\world_bank\\wb_PAK_EG.ELC.ACCS.ZS.json",
+      "size_kb": 8.98,
+      "url": "https://api.worldbank.org/v2/country/PAK/indicator/EG.ELC.ACCS.ZS?date=2000:2024&format=json&per_page=100",
+      "retrieved_at": "2026-12-02T10:21:11.343111+00:00"
+    },
+    {
+      "indicator": "EG.ELC.RNEW.ZS",
+      "name": "Renewable electricity output (% of total electricity output)",
+      "status": "success",
+      "file": "data\\raw\\world_bank\\wb_PAK_EG.ELC.RNEW.ZS.json",
+      "size_kb": 9.75,
+      "url": "https://api.worldbank.org/v2/country/PAK/indicator/EG.ELC.RNEW.ZS?date=2000:2024&format=json&per_page=100",
+      "retrieved_at": "2026-12-02T10:21:14.789866+00:00"
+    },
+    {
+      "indicator": "EG.ELC.RNWX.ZS",
+      "name": "Electricity production from renewable sources, excluding hydro (%)",
+      "status": "success",
+      "file": "data\\raw\\world_bank\\wb_PAK_EG.ELC.RNWX.ZS.json",
+      "size_kb": 10.32,
+      "url": "https://api.worldbank.org/v2/country/PAK/indicator/EG.ELC.RNWX.ZS?date=2000:2024&format=json&per_page=100",
+      "retrieved_at": "2026-12-02T10:21:17.648157+00:00"
+    },
+    {
+      "indicator": "EG.USE.ELEC.KH.PC",
+      "name": "Electric power consumption (kWh per capita)",
+      "status": "success",
+      "file": "data\\raw\\world_bank\\wb_PAK_EG.USE.ELEC.KH.PC.json",
+      "size_kb": 9.45,
+      "url": "https://api.worldbank.org/v2/country/PAK/indicator/EG.USE.ELEC.KH.PC?date=2000:2024&format=json&per_page=100",
+      "retrieved_at": "2026-12-02T10:21:20.051751+00:00"
+    },
+    {
+      "indicator": "SP.POP.TOTL",
+      "name": "Population, total",
+      "status": "success",
+      "file": "data\\raw\\world_bank\\wb_PAK_SP.POP.TOTL.json",
+      "size_kb": 8.5,
+      "url": "https://api.worldbank.org/v2/country/PAK/indicator/SP.POP.TOTL?date=2000:2024&format=json&per_page=100",
+      "retrieved_at": "2026-12-02T10:21:22.190831+00:00"
+    },
+    {
+      "indicator": "NY.GDP.PCAP.CD",
+      "name": "GDP per capita (current US$)",
+      "status": "success",
+      "file": "data\\raw\\world_bank\\wb_PAK_NY.GDP.PCAP.CD.json",
+      "size_kb": 9.01,
+      "url": "https://api.worldbank.org/v2/country/PAK/indicator/NY.GDP.PCAP.CD?date=2000:2024&format=json&per_page=100",
+      "retrieved_at": "2026-12-02T10:21:25.806337+00:00"
+    }
+  ]
+}
