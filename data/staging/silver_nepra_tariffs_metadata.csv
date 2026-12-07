@@ -1,0 +1,29 @@
+source_document_id,original_filename,disco,adjustment_type,applicable_billing_month,document_date,extracted_rate_pkr_per_kwh,status,extraction_method
+NEPRA-022,D-20276-94_Decision_FCA_for_XW-DISCOs_August_2026_07.10.2026.PDF,Unknown,FCA,,07-10-2026,8.8265,Approved/Final,zlib_stream_text
+NEPRA-024,FCA_Sep-26_Sent_to_NEPRA_15-Oct-2026.pdf,Unknown,FCA,SEP-26,,,Application/Petition,zlib_stream_text
+NEPRA-025,FESCO.pdf,FESCO,Tariff Schedule,,,,Approved/Final (Verify Effective Date),zlib_stream_text
+NEPRA-027,GEPCO.pdf,GEPCO,Tariff Schedule,,,,Approved/Final (Verify Effective Date),zlib_stream_text
+NEPRA-030,HESCO.pdf,HESCO,Tariff Schedule,,,,Approved/Final (Verify Effective Date),zlib_stream_text
+NEPRA-032,HNDS_-_Tariff_Modification_Petition_-_Submitted.pdf,Unknown,Tariff Schedule,,,,Unknown — requires manual verification,zlib_stream_text
+NEPRA-033,Helios_-_Tariff_Modification_Petition_-_Submitted.pdf,Unknown,Tariff Schedule,,,,Unknown — requires manual verification,zlib_stream_text
+NEPRA-034,IESCO.pdf,IESCO,Tariff Schedule,,,,Approved/Final (Verify Effective Date),zlib_stream_text
+NEPRA-058,LESCO.pdf,LESCO,Tariff Schedule,,,,Approved/Final (Verify Effective Date),zlib_stream_text
+NEPRA-063,Letter_of_MoE_-_Petition_for_Forward_lookng_FCA_from_Oct_to_Dec_2026_27-11-2026.pdf,Unknown,FCA,DEC-2026,27-11-2026,,Unknown — requires manual verification,zlib_stream_text
+NEPRA-065,MEPCO.PDF,MEPCO,Tariff Schedule,,,,Approved/Final (Verify Effective Date),zlib_stream_text
+NEPRA-066,Meridian_-_Tariff_Modification_Petition_-_Submitted_(1).pdf,Unknown,Tariff Schedule,,,,Unknown — requires manual verification,zlib_stream_text
+NEPRA-069,PESCO.pdf,PESCO,Tariff Schedule,,,,Approved/Final (Verify Effective Date),zlib_stream_text
+NEPRA-073,QESCO.pdf,QESCO,Tariff Schedule,,,,Approved/Final (Verify Effective Date),zlib_stream_text
+NEPRA-074,SEPCO.pdf,SEPCO,Tariff Schedule,,,,Approved/Final (Verify Effective Date),zlib_stream_text
+NEPRA-075,SEPCO_Revised_QTA_Apr-26_to_Jun-26.pdf,SEPCO,QTA,APR-26,,,Approved/Final,unreadable_requires_pdfplumber
+NEPRA-085,TESCO_Adjustment_and_Indexation_of_Consumer-End_Tariff_for_CY-2027_Full.pdf,TESCO,QTA,,,,Unknown — requires manual verification,zlib_stream_text
+NEPRA-086,TESCO_REVISED_Quarterly_Adjustment_CY_26_Qr-3rd.pdf,TESCO,QTA,,,,Approved/Final,zlib_stream_text
+NEPRA-087,TESCO_Revised_QTA_2nd_Quarter_CY_2026_New_(1).pdf,TESCO,QTA,,,,Approved/Final,zlib_stream_text
+NEPRA-088,TRF-100_DISCOS_REQUEST_BY_XWDISCOS_FOR_ADJ_2ND_QUARTER_OF_CY_2026_04-09-2026_18362-78.PDF,National/XWDISCOs,QTA,,04-09-2026,22.98,Application/Petition,zlib_stream_text
+NEPRA-089,TRF-100_Decision_i.r.o._Use_of_System_Charges_07-09-2026_18389-18406.pdf,Unknown,Tariff Schedule,,07-09-2026,,Approved/Final,zlib_stream_text
+NEPRA-090,TRF-100_MFPA_FOR_THE_MONTH_OF_JULY_2026_EX-WAPDA_DISCOS_04-09-2026_18342-60.PDF,Unknown,MFPA,JULY-2026,04-09-2026,7.0929,Approved/Final,zlib_stream_text
+NEPRA-091,TRF-100_XWDISCOS_FCA_JUN_2026_07-08-2026_17536-54.pdf,National/XWDISCOs,FCA,JUN-2026,07-08-2026,,Approved/Final,zlib_stream_text
+NEPRA-092,TRF-100_XWDISCOs_&_K-Electric_Semi_Annual_Review_Incremental_Consumption_Package_06-11-2026_21805-22.PDF,K-Electric,Tariff Schedule,,06-11-2026,22.98,Approved/Final,zlib_stream_text
+NEPRA-093,TRF-100_XWDISCOs_FCA_Sept-2026_06-11-2026_21785-804.PDF,National/XWDISCOs,FCA,SEPT-2026,06-11-2026,10.0220,Approved/Final,zlib_stream_text
+NEPRA-094,TRF-116_GULPUR_COD_ADJUSTMENT_OF_102_MW_GULPUR_HYDRO_POWER_KOTLI_07-08-2026_15775-79.pdf,Unknown,QTA,,07-08-2026,,Unknown — requires manual verification,zlib_stream_text
+NEPRA-095,XWDISCOS_ENERGY_PURCHASE_DATA_FOR_MONTH_OF_OCTOBER_2026.PDF,National/XWDISCOs,Tariff Schedule,,,,Unknown — requires manual verification,zlib_stream_text
+NEPRA-096,XWDISCOs_FCA_-_Jul-26_-_Request_Jul_2026.pdf,National/XWDISCOs,FCA,JUL-26,,,Application/Petition,zlib_stream_text
