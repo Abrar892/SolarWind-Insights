@@ -1,0 +1,156 @@
+{
+  "sha": "783763a3796be256a57831acd9e028fe8d7814ec",
+  "url": "https://api.github.com/repos/TBO22/Renewable_vs_Non_Renewable_Datafest_Pakistan/git/trees/783763a3796be256a57831acd9e028fe8d7814ec",
+  "tree": [
+    {
+      "path": "DATASET",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2d16c65f0f174c042f9c888e4ef0f468dcdb8fb4",
+      "url": "https://api.github.com/repos/TBO22/Renewable_vs_Non_Renewable_Datafest_Pakistan/git/trees/2d16c65f0f174c042f9c888e4ef0f468dcdb8fb4"
+    },
+    {
+      "path": "DATASET/EDGAR_CO2.xlsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "07cb7f15edbeb7f9abf4cc96082e1b139f465b77",
+      "size": 1457238,
+      "url": "https://api.github.com/repos/TBO22/Renewable_vs_Non_Renewable_Datafest_Pakistan/git/blobs/07cb7f15edbeb7f9abf4cc96082e1b139f465b77"
+    },
+    {
+      "path": "DATASET/dataset.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fbdf1591ec953a5b36fdcd416be7d3cfe27394ab",
+      "size": 382287,
+      "url": "https://api.github.com/repos/TBO22/Renewable_vs_Non_Renewable_Datafest_Pakistan/git/blobs/fbdf1591ec953a5b36fdcd416be7d3cfe27394ab"
+    },
+    {
+      "path": "DATASET/forecast_15_years.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7565bf82e278de7e93eb9ad5dd8bbf13a444fa31",
+      "size": 5375,
+      "url": "https://api.github.com/repos/TBO22/Renewable_vs_Non_Renewable_Datafest_Pakistan/git/blobs/7565bf82e278de7e93eb9ad5dd8bbf13a444fa31"
+    },
+    {
+      "path": "DATASET/placeholder.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "size": 1,
+      "url": "https://api.github.com/repos/TBO22/Renewable_vs_Non_Renewable_Datafest_Pakistan/git/blobs/8b137891791fe96927ad78e64b0aad7bded08bdc"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "size": 35149,
+      "url": "https://api.github.com/repos/TBO22/Renewable_vs_Non_Renewable_Datafest_Pakistan/git/blobs/f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+    },
+    {
+      "path": "Pakistan_Energy_Dashboard.pbix",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "37b618dd305d2eca96498d34a39f3a73ff3e7d3c",
+      "size": 402846,
+      "url": "https://api.github.com/repos/TBO22/Renewable_vs_Non_Renewable_Datafest_Pakistan/git/blobs/37b618dd305d2eca96498d34a39f3a73ff3e7d3c"
+    },
+    {
+      "path": "Presentation_Solar.pptx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3baff33e9ff33958b916f2632cb398db9b41059b",
+      "size": 25351768,
+      "url": "https://api.github.com/repos/TBO22/Renewable_vs_Non_Renewable_Datafest_Pakistan/git/blobs/3baff33e9ff33958b916f2632cb398db9b41059b"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b44b1b0e5a543c986e55e448b27f06df0dc47516",
+      "size": 6875,
+      "url": "https://api.github.com/repos/TBO22/Renewable_vs_Non_Renewable_Datafest_Pakistan/git/blobs/b44b1b0e5a543c986e55e448b27f06df0dc47516"
+    },
+    {
+      "path": "SARIMA Model",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a2e4832e2e5b5e5db9c079bec4e7cb129c3d5852",
+      "url": "https://api.github.com/repos/TBO22/Renewable_vs_Non_Renewable_Datafest_Pakistan/git/trees/a2e4832e2e5b5e5db9c079bec4e7cb129c3d5852"
+    },
+    {
+      "path": "SARIMA Model/Load_Model_To_Use_Script.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8a15787d16c94872e8f2314c28aa055e330b6e3e",
+      "size": 1633,
+      "url": "https://api.github.com/repos/TBO22/Renewable_vs_Non_Renewable_Datafest_Pakistan/git/blobs/8a15787d16c94872e8f2314c28aa055e330b6e3e"
+    },
+    {
+      "path": "SARIMA Model/Model_Training.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a2eb5b248d00383f1fa0a3bca6b9915935d55dc",
+      "size": 5114,
+      "url": "https://api.github.com/repos/TBO22/Renewable_vs_Non_Renewable_Datafest_Pakistan/git/blobs/1a2eb5b248d00383f1fa0a3bca6b9915935d55dc"
+    },
+    {
+      "path": "SARIMA Model/Solar_Prediction_SARIMA.joblib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c68dc62c5dcd9e746c40a6e2d41d8077a7f568bf",
+      "size": 20791346,
+      "url": "https://api.github.com/repos/TBO22/Renewable_vs_Non_Renewable_Datafest_Pakistan/git/blobs/c68dc62c5dcd9e746c40a6e2d41d8077a7f568bf"
+    },
+    {
+      "path": "images",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "eab4eab5fc9f64ddb735a52ebd0400f54ca99d8f",
+      "url": "https://api.github.com/repos/TBO22/Renewable_vs_Non_Renewable_Datafest_Pakistan/git/trees/eab4eab5fc9f64ddb735a52ebd0400f54ca99d8f"
+    },
+    {
+      "path": "images/dashboard0.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "47b5c06e78f0cbbc3bb32c29e03707864765423c",
+      "size": 197837,
+      "url": "https://api.github.com/repos/TBO22/Renewable_vs_Non_Renewable_Datafest_Pakistan/git/blobs/47b5c06e78f0cbbc3bb32c29e03707864765423c"
+    },
+    {
+      "path": "images/dashboard1.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac1dff3efe0895bbc1d5cc43e498595d3edcfe41",
+      "size": 226954,
+      "url": "https://api.github.com/repos/TBO22/Renewable_vs_Non_Renewable_Datafest_Pakistan/git/blobs/ac1dff3efe0895bbc1d5cc43e498595d3edcfe41"
+    },
+    {
+      "path": "images/dashboard2.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f1bd28c307074643096aa337f20b39b542edb83",
+      "size": 205888,
+      "url": "https://api.github.com/repos/TBO22/Renewable_vs_Non_Renewable_Datafest_Pakistan/git/blobs/3f1bd28c307074643096aa337f20b39b542edb83"
+    },
+    {
+      "path": "images/dashboard3.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c2dbcb085f3b0392f11f4cba685339916ba4b48f",
+      "size": 201966,
+      "url": "https://api.github.com/repos/TBO22/Renewable_vs_Non_Renewable_Datafest_Pakistan/git/blobs/c2dbcb085f3b0392f11f4cba685339916ba4b48f"
+    },
+    {
+      "path": "images/placeholder.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "size": 1,
+      "url": "https://api.github.com/repos/TBO22/Renewable_vs_Non_Renewable_Datafest_Pakistan/git/blobs/8b137891791fe96927ad78e64b0aad7bded08bdc"
+    }
+  ],
+  "truncated": false
+}
