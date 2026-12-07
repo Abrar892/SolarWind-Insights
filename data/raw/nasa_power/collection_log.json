@@ -1,0 +1,89 @@
+{
+  "source": "NASA POWER Daily API",
+  "base_url": "https://power.larc.nasa.gov/api/temporal/daily/point",
+  "parameters": [
+    "ALLSKY_SFC_SW_DWN",
+    "CLRSKY_SFC_SW_DWN",
+    "T2M",
+    "T2M_MAX",
+    "T2M_MIN",
+    "RH2M",
+    "WS10M",
+    "PRECTOTCORR"
+  ],
+  "date_range": "20190101-20241231",
+  "run_at": "2026-12-02T12:17:18.420369+00:00",
+  "results": [
+    {
+      "city": "lahore",
+      "status": "skipped_existing",
+      "file": "data\\raw\\nasa_power\\nasa_power_lahore_20190101_20241231.json"
+    },
+    {
+      "city": "karachi",
+      "status": "skipped_existing",
+      "file": "data\\raw\\nasa_power\\nasa_power_karachi_20190101_20241231.json"
+    },
+    {
+      "city": "islamabad",
+      "status": "skipped_existing",
+      "file": "data\\raw\\nasa_power\\nasa_power_islamabad_20190101_20241231.json"
+    },
+    {
+      "city": "faisalabad",
+      "status": "skipped_existing",
+      "file": "data\\raw\\nasa_power\\nasa_power_faisalabad_20190101_20241231.json"
+    },
+    {
+      "city": "multan",
+      "status": "skipped_existing",
+      "file": "data\\raw\\nasa_power\\nasa_power_multan_20190101_20241231.json"
+    },
+    {
+      "city": "peshawar",
+      "status": "skipped_existing",
+      "file": "data\\raw\\nasa_power\\nasa_power_peshawar_20190101_20241231.json"
+    },
+    {
+      "city": "quetta",
+      "status": "skipped_existing",
+      "file": "data\\raw\\nasa_power\\nasa_power_quetta_20190101_20241231.json"
+    },
+    {
+      "city": "sialkot",
+      "status": "failed"
+    },
+    {
+      "city": "gujranwala",
+      "status": "failed"
+    },
+    {
+      "city": "sargodha",
+      "status": "failed"
+    },
+    {
+      "city": "hyderabad",
+      "status": "failed"
+    },
+    {
+      "city": "sukkur",
+      "status": "failed"
+    },
+    {
+      "city": "bahawalpur",
+      "status": "failed"
+    },
+    {
+      "city": "abbottabad",
+      "status": "failed"
+    },
+    {
+      "city": "gilgit",
+      "status": "failed"
+    },
+    {
+      "city": "muzaffarabad",
+      "status": "failed"
+    }
+  ]
+}
