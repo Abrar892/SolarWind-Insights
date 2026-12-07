@@ -1,0 +1,10 @@
+﻿Source group,Official NEPRA starting page,Project use,What to extract
+Tariff history,https://nepra.org.pk/consumer%20affairs/Electricity%20Bill.php,Historical consumer tariff structure,"Consumer classes, slabs, fixed charges, variable charges, effective dates"
+XWDISCO tariffs,https://nepra.org.pk/tariff/Distribution%20IESCO.php (same pattern for other DISCOs),Tariff decisions and adjustments,"Base tariff, FCA, quarterly adjustments, rebasing, notifications"
+K-Electric tariffs,https://nepra.org.pk/tariff/Distribution%20K-Electric.php,Karachi-specific tariff and adjustments,"KE consumer tariff, FCA, quarterly adjustments, effective dates"
+Solar rules,https://nepra.org.pk/Legal.php,On-grid solar eligibility and export treatment,"Prosumer/net-metering regulations, amendments, interconnection, grid standards"
+Consumer billing,https://nepra.org.pk/Legal.php (Consumer Service Manual links),Billing and consumer category logic,Consumer Service Manual and amendments
+Sector overview,https://nepra.org.pk/publications/State%20of%20Industry%20Reports.php,National power-sector metrics,"Generation mix, capacity, demand, transmission, distribution, losses"
+Performance reports,https://nepra.org.pk/publications/Performance%20Reports.php,DISCO and power-plant performance,"T&D losses, SAIFI/SAIDI, recovery, billing, plant availability/performance"
+Distributed generation register,https://nepra.org.pk/licensing/Generation%20Distributed%20Generation.php,Registered/licensed distributed generation examples,"Plant, technology, capacity, licence number and licence documents"
+Annual reports/news,https://nepra.org.pk/,Context and dated official decisions,"Annual reports, notifications and current publications"
